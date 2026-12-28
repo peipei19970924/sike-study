@@ -1,4 +1,4 @@
-<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#10271f"><title>魔方健身 · 会员训练手册</title><meta name="description" content="用馆内器械安排四周训练，查找训练动作、饮食示例和五门知识课。"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2062%22%20fill%3D%22none%22%20stroke%3D%22%2323563e%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M32%203%2059%2017V46L32%2059%205%2046V17Z%20M32%203V31L5%2046M32%2031%2059%2046%22/%3E%3C/svg%3E"><style>
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#10271f"><title>魔方健身 · 会员训练手册</title><meta name="description" content="用馆内器械安排四周训练，查找训练动作、饮食示例及 12 个实用专题、284 张知识卡。"><link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2062%22%20fill%3D%22none%22%20stroke%3D%22%2323563e%22%20stroke-width%3D%224%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M32%203%2059%2017V46L32%2059%205%2046V17Z%20M32%203V31L5%2046M32%2031%2059%2046%22/%3E%3C/svg%3E"><style>
 :root{
   --bg:#0e1116; --bg2:#151a22; --card:#1b222c; --line:#28313d;
   --fg:#e8edf4; --dim:#93a1b3; --dim2:#6b7a8d;
@@ -495,12 +495,75 @@ body{background:var(--bg);font-size:16px;overflow-wrap:anywhere}button,input,sel
 #mf .weekstrip button{padding:6px;font-size:14px}
 #mf #smsg{color:var(--lime);white-space:pre-wrap}
 @media(max-width:540px){#learn .calc{grid-template-columns:minmax(0,1fr)}#learn .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}#learn .crow{flex-wrap:wrap}#learn .crow.full select{flex-basis:100%;width:100%}#learn .crow .seg{flex:1 auto;width:auto}#learn .tabs{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}#learn .tab{min-width:0;padding:7px 0}}
+#learn .tabs{justify-content:center;max-width:880px;margin:auto}
+#learn .wrap{padding-top:12px}
+.b31{padding:5px 0 8px}.b31 h1{margin:10px 0 15px;font-size:clamp(23px,5vw,32px);line-height:1.36;letter-spacing:-.8px}
+.b31spread,.b31tag,.b31chips,.b31search,.b31entry{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.b31spread{font-weight:700;font-size:13px;color:var(--dim)}.b31spread button,.b31next{font-size:15px;font-weight:700;color:var(--lime);padding:7px 0}
+.b31search{border-radius:15px;border:1px solid #4b6b5d;background:#18372c;padding:0 14px;color:var(--lime);margin-bottom:16px}
+.b31search input{width:100%;min-width:0;padding:13px 0;border:none;background:none;color:var(--fg);font-size:16px;border-radius:6px}
+.b31search input::placeholder{color:#abc5b9}.b31search:focus-within{outline:2px solid var(--lime)}.b31search input:focus{outline:none}
+.b31chips{justify-content:flex-start;flex-wrap:wrap}.b31chips button{border-radius:30px;padding:7px 16px;border:1px solid var(--line);font-size:14px;color:var(--dim)}
+.b31chips .sel31{background:var(--lime);color:#10291f;font-weight:800}
+.b31grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.b31tile{border-radius:16px;border:1px solid var(--line);padding:19px;background:var(--card);text-align:left;color:var(--fg);display:flex;flex-direction:column;gap:6px}
+.b31tile:hover,.b31entry:hover{background:#24483b}
+.b31tag{font-weight:bold;font-size:13px;letter-spacing:.5px;color:var(--lime);width:100%}.b31tile:nth-child(4n+2) .b31tag,.b31tile:nth-child(4n+3) .b31tag{color:#ffb588}
+.b31tag i{font-style:normal;color:var(--dim);font-size:12px}.b31tile b{font-size:19px;line-height:1.45}.b31tile small,.b31entry small{display:block;color:var(--dim);font-size:13px}
+.b31bar{margin-top:auto;padding-top:6px;width:100%}.b31bar span{position:relative;display:block;height:3px;background:var(--lime);border-radius:10px}
+.b31focus{margin-top:9px;background:#f7efd9;color:#123226;border-radius:18px;padding:21px}.b31focus>div{font-size:13px;letter-spacing:1px;color:#65502a;font-weight:700}
+.b31focus h1{margin:8px 0}.b31 p{color:var(--dim);font-size:14px}.b31focus p{margin:0 0 16px;color:#355344;font-size:16px}
+#learn .b31focus .btn.primary{background:#12372a;color:#e3ff97;border:0;border-radius:12px;min-height:46px}
+.b31hits{border-radius:16px;background:var(--card);margin:14px 0;overflow:hidden}.b31hits p{padding:15px}
+.b31entry{width:100%;padding:14px;text-align:left;border-bottom:1px solid var(--line);gap:14px}.b31entry i{font:bold 15px Arial;color:#dafa92}.b31entry span{flex:1}.b31entry b{display:block;font-size:16px;line-height:1.5}.b31entry em{font:24px Arial;color:var(--dim)}
+.b31next{display:block;text-align:left;width:100%;border-top:1px solid var(--line);padding:13px 0 4px;margin-top:12px}
+.b31ref{font-size:13px;color:var(--dim);line-height:1.75;margin-top:16px}.b31ref a{color:var(--lime);text-underline-offset:3px}.b31ex{margin:15px 0 7px;font-size:13px;color:#ffbd8b}
+.b31move{padding:10px 13px;border-radius:12px;background:#102b22;margin:6px 0;font-size:15px}.b31move summary,.b31test summary{cursor:pointer;color:var(--lime);font-weight:bold}.b31move ol{padding-left:20px;line-height:1.8}.b31test{margin:14px 0;padding:12px;background:#102b22;border-radius:10px}.b31test p{margin:4px 0;color:var(--dim)}
+#learn .sheet-in{background:var(--card);max-height:88vh;overflow-y:auto;overscroll-behavior:contain}
+#learn .sheet-in .title,#learn .study .title{line-height:1.45}
+#learn .sheet-in .body,#learn .study .body{font-size:16px;line-height:1.88;color:var(--fg)}
+#learn .sheet-in textarea{font-size:16px}
+#mf .b31mini{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:21px}
+#mf .b31mini button{border-radius:12px;padding:9px 13px;color:var(--lime);background:#1c392e;font-weight:700;font-size:15px}
+#mf .b31mini button:nth-child(2n){color:#ffbb8b}
+@media(max-width:630px){.b31grid{grid-template-columns:1fr;gap:10px}.b31tile{padding:15px 16px;gap:4px}.b31tile b{font-size:18px}.b31chips{gap:6px}.b31chips button{flex:1;padding:7px 0;font-size:14px}.b31entry{gap:10px}.b31entry b{font-size:15px}#learn .tabs{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:1px;padding:6px 5px}#learn .tab{padding:8px 0;font-size:13px}#mf .b31mini{display:grid;grid-template-columns:1fr 1fr;gap:8px}#mf .b31mini button{padding:11px 3px;font-size:14px}}
+@media(max-width:355px){#learn .tab{font-size:12px}.b31chips button{font-size:13px}}
+#motion31{padding:18px;border-radius:22px;border:1px solid #537567;color:var(--fg);background:#18382d;width:min(94vw,440px);max-width:96vw;max-height:92vh;overflow:auto;overscroll-behavior:contain}
+#motion31::backdrop{background:rgba(3,16,10,.85);backdrop-filter:blur(3px)}
+#motion31 h2{font-size:21px;margin:0}#motion31 p{font-size:15px;line-height:1.68}#motion31 .ms,#motion31 .mb{min-height:42px;padding:8px 15px;font-size:15px}
+#cue31{color:var(--lime);font-weight:bold;margin:6px 0 10px}#phase31{text-align:center;font-size:13px;color:var(--dim);margin-top:4px}#drawing31{display:block;border-radius:16px;width:100%;height:auto}
+#slider31{width:100%;height:24px;accent-color:var(--lime)}#motion31 small{color:var(--dim);font-size:12px}#bad31{color:#ffbd8b}
+#mf .stage31{margin:14px 0;border-top:1px solid var(--line);padding-top:12px}
+#mf .stage31 h3{display:flex;align-items:center;justify-content:space-between;gap:8px;color:#ffe0ae;font-size:17px}
+#mf .stage31 p{font-size:14px;margin:7px 0}
+#mf .end31{margin:10px 0;padding:12px;border-radius:13px;background:#102d22;font-size:15px}
+.btn31,.row31{display:flex;gap:7px;align-items:center;flex-wrap:wrap}.row31{margin:9px 0 0 31px}
+.animBtn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:38px;background:#345038;color:#dcf9a1;font-size:14px;font-weight:bold;border-radius:11px;padding:7px 10px}
+.animBtn span{font-size:10px}.b31move .animBtn{margin-top:8px}
+#mf .mline details.log31{margin:0;flex:1}#mf .mline details.log31 summary{font-size:13px;padding:5px 0;color:var(--dim)}
+#mf .mline details.log31[open]{flex-basis:100%;background:#102d21;padding:10px;border-radius:12px}
+#mf .log31 div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+#mf .mline .log31 label{display:block;font-size:12px;color:var(--dim)}#mf .log31 input{display:block;width:100%;font-size:16px;border:1px solid #456257;background:var(--card);border-radius:9px;height:42px;padding:5px;margin:4px 0}
+#mf .log31 p{font-size:14px}
+#rest31{position:fixed;bottom:calc(85px + env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);border-radius:12px;background:#d9fc8e;color:#183223;display:flex;align-items:center;justify-content:space-between;gap:15px;padding:9px 16px;width:min(92vw,370px);font-size:15px;font-weight:bold;z-index:39;box-shadow:0 4px 25px #09221270}
+#rest31 button{padding:4px 9px;background:#17372a;color:white;border-radius:8px}
+#mf .weekstrip .mchip{white-space:nowrap}#mf .mdays h2{font-size:18px}
+@media print{.stage31,.end31{break-inside:avoid}.mdays{break-inside:auto!important}.row31{margin:0}.animBtn,#rest31{display:none!important}}
+
+#mf .mline .animBtn span{min-width:0!important;font-size:10px}#mf .row31 .animBtn{font-size:13px;white-space:normal}#mf .row31{margin-left:0}#mf .mline details.log31{min-width:95px}
+#mf .log31 input:invalid{border-color:#fb9d69}#mf .stage31 h3{flex-wrap:wrap}.b31ref{word-break:break-word}
+#mf .mline>details>button:first-of-type{display:none}#mf .mline .log31 small{margin-top:5px}#mf .stage31 .mchip{min-width:78px}
+#mf .weekstrip{grid-template-columns:repeat(auto-fit,minmax(65px,1fr))}
 </style></head><body>
 <header id="mast"><button data-m="nav:0"><svg viewBox="0 0 64 62" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round"><path d="M32 3 59 17V46L32 59 5 46V17Z M32 3V31L5 46M32 31 59 46"/></svg>魔方健身</button><small>临淄　/　方正 2009　4F</small></header>
-<main id="mf"></main><section id="learn" hidden><nav class="tabs">
+<dialog id="motion31" aria-labelledby="title31"><div class="mbetween"><h2 id="title31"></h2><button class="ms" type="button" id="close31">关闭 ×</button></div>
+<p id="cue31"></p><canvas id="drawing31" width="640" height="420" aria-label="动作轨迹示意，操作步骤见下方文字"></canvas><div id="phase31"></div>
+<input type="range" min="0" max="1000" value="0" aria-label="动作进度" id="slider31"><div class="mbtns"><button class="mb" type="button" id="play31">暂停</button><button type="button" class="ms" id="speed31">慢放 ½</button></div>
+<p id="coach31"></p><p id="bad31"></p><small>示意动作路线，左右侧可交替。示范节奏不代表处方速度。器械结构以现场为准，首次使用请教练检查，不带痛模仿。</small></dialog>
+<div id="rest31" hidden class="noprint"><span id="clock31"></span><button data-m="clock:0">结束</button></div><main id="mf"></main><section id="learn" hidden><nav class="tabs"><button class="tab" data-act="tab" data-tab="topics">专题</button>
     <button class="tab on" data-act="tab" data-tab="home">今日</button>
     <button class="tab" data-act="tab" data-tab="study">学习</button>
-    <button class="tab" data-act="tab" data-tab="lib">卡片库</button>
+    <button class="tab" data-act="tab" data-tab="lib">卡库</button>
     <button class="tab" data-act="tab" data-tab="skim">速览</button>
     <button class="tab" data-act="tab" data-tab="tools">工具</button>
     <button class="tab" data-act="tab" data-tab="stats">数据</button>
@@ -1324,6 +1387,18 @@ if(j>=0){if(window.CARDS[j].age)c.age=window.CARDS[j].age;window.CARDS[j]=c;}els
 for(let key of ['EX','HOOK','UPD','EVID'])if(window[key])delete window[key][c.id];}
 window.VER={v:"会员版 1.0",d:"2026-12-28"};
 window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四周计划、59 个动作和 12 张实用卡。更新新手入门、头部冲击、儿童与补剂等内容。"},...(window.UPDLOG||[])];})();
+
+window.MFthemes=[{"name":"初次进馆","title":"第一次来，先练什么？","sub":"先认安全装置，再学推、拉、蹲。","keys":"新手 小白 热身 初学 入门 第一天","cat":"力量","ids":["club-01-1","club-01-2","club-01-3","club-01-4","club-01-5"]},{"name":"忙时换练","title":"器械被占了，怎么换？","sub":"先看动作方向，再选空着的机位。","keys":"高峰 替代 替换 排队 换机","cat":"力量","ids":["club-02-1","club-02-2","club-02-3","club-02-4","club-02-5"]},{"name":"重量和进阶","title":"我该用多重？","sub":"用一组真实记录学会判断余力。","keys":"公斤 加重量 进阶 力竭 RIR 负荷 多重","cat":"力量","ids":["club-03-1","club-03-2","club-03-3","club-03-4","club-03-5"]},{"name":"训练排期","title":"漏练一次，要补吗？","sub":"看剩余时间，调整下一次到馆安排。","keys":"加班 漏练 断练 出差 复训 补课","cat":"生活","ids":["club-04-1","club-04-2","club-04-3","club-04-4","club-04-5"]},{"name":"增肌复盘","title":"练了一阵，怎么没变化？","sub":"把动作质量、训练量和吃饭放在一起看。","keys":"增肌 瓶颈 平台期 围度 长肌肉","cat":"力量","ids":["club-05-1","club-05-2","club-05-3","club-05-4","club-05-5"]},{"name":"减脂与有氧","title":"想减脂，一周来几次？","sub":"把快走、抗阻和日常活动排进同一周。","keys":"减肥 掉秤 有氧 快走 体脂 爬楼机","cat":"体能","ids":["club-06-1","club-06-2","club-06-3","club-06-4","club-06-5"]},{"name":"外食和标签","title":"平时吃外卖，怎么点？","sub":"用临淄常见餐食练习搭配，再学会看整瓶。","keys":"饮食 早餐 午餐 晚餐 外卖 点单 烧烤 食堂 标签","cat":"吃饭","ids":["club-07-1","club-07-2","club-07-3","club-07-4","club-07-5"]},{"name":"拳击基础","title":"刚开始练拳，先学哪一步？","sub":"不用打人，先把脚步、视线和回防练清楚。","keys":"拳击 空击 脚步 刺拳 沙袋 沙包 护手","cat":"体能","ids":["club-08-1","club-08-2","club-08-3","club-08-4","club-08-5"]},{"name":"动作与发力","title":"练背手臂先累，哪里要改？","sub":"先看关节在怎么动，再找肌肉感觉。","keys":"发力感 找不到感觉 手臂酸 代偿 练背 肩颈","cat":"力量","ids":["club-09-1","club-09-2","club-09-3","club-09-4","club-09-5"]},{"name":"女生初练","title":"第一次进力量区，从哪开始？","sub":"选合身的器械，也给自己留出调整空间。","keys":"女生 女性 经期 生理期 练臀 尴尬 隐私","cat":"生活","ids":["club-10-1","club-10-2","club-10-3","club-10-4","club-10-5"]},{"name":"久坐与长辈","title":"坐得久、年纪大，怎么开始动？","sub":"从椅子、墙面和短距离步行开始。","keys":"老人 父母 中老年 退休 65岁 坐班 平衡","cat":"生活","ids":["club-11-1","club-11-2","club-11-3","club-11-4","club-11-5"]},{"name":"亲子运动","title":"想和孩子一起运动，练什么好？","sub":"先选安全场地，用游戏练协调和力量。","keys":"儿童 少儿 亲子 家长 青少年 小孩","cat":"生活","ids":["club-12-1","club-12-2","club-12-3","club-12-4","club-12-5"]}];
+window.MFactions=[["箱式深蹲","大腿前侧","长凳","1","膝主导","背对稳固长凳，双脚约肩宽","髋膝一起弯，臀部轻触凳面","脚掌踩稳，站回起点","别坐下后借惯性弹起"],["徒手深蹲","大腿前侧","徒手","1","膝主导","脚尖自然外展，脚掌三点踩地","让膝盖跟脚尖同向，蹲到舒适深度","起身时髋肩一起向上","脚跟抬起时先缩短幅度"],["高脚杯深蹲","大腿前侧","哑铃","2","膝主导","双手托紧一只哑铃靠近胸口","吸气撑稳躯干，髋膝一起下沉","全脚掌发力站起","重量离开胸前容易前倒"],["坐姿腿屈伸","大腿前侧","08 腿屈伸","1","伸膝","膝关节对准转轴，滚垫在小腿下段","握好把手，平稳伸膝","缓慢放回，配重不撞击","别甩腿或抬臀"],["挂片腿屈伸","大腿前侧","24 挂片腿屈伸","2","伸膝","确认片锁和起始角度，膝对转轴","控制抬小腿至舒适末端","两秒慢放还原","别靠上身后仰带动"],["45° 倒蹬","大腿前侧","17 倒蹬机","2","膝主导","先学保险挡位，背和骨盆贴垫","双脚踩实踏板，屈膝到臀部仍贴垫","均匀推回，收尾锁好保险","别让膝盖猛锁或下背卷起"],["挂片斜蹲","大腿前侧","20 斜蹲机","2","膝主导","空载确认限位，肩背贴垫","膝盖顺着脚尖缓慢屈曲","踏实脚掌站起，归位再离机","先熟悉解锁，别盲目下到底"],["后撤分腿蹲","臀部","徒手","2","膝主导","双脚与髋同宽，可扶稳固支撑","一脚后撤，躯干稳定下沉","前脚踩地还原，换边","别把两脚排成一条直线"],["杠铃深蹲","大腿前侧","27/28 深蹲架","3","膝主导","先让教练调安全杆，在架内试空杆","上背承托，撑稳躯干再下蹲","脚下用力，站稳再回架","无保护或不熟练时改杯式"],["史密斯深蹲","大腿前侧","31 小飞鸟史密斯","2","膝主导","调安全挡，先摸清旋转回钩","找能让全脚掌受力的站位下蹲","站稳后确保两端都挂好","别照搬别人的脚距"],["徒手髋铰链","大腿后侧","徒手","1","髋主导","背对墙站一小步，膝微屈","臀部向后找墙，保持躯干稳定","髋向前伸至自然站直","别用弯腰够地代替屈髋"],["哑铃罗马尼亚硬拉","大腿后侧","哑铃","2","髋主导","哑铃贴腿，膝微屈，肩背稳定","向后送髋，腿后有牵拉即停","伸髋站起，哑铃仍靠近腿","不追求哑铃触地"],["坐姿腿弯举","大腿后侧","06 腿弯举","1","屈膝","按机型调靠背与压垫，膝对准轴","脚跟向后下方卷，骨盆稳定","慢慢伸回，留住张力","别借抬臀冲重量"],["自重臀桥","臀部","徒手","1","髋主导","仰卧屈膝，脚掌踩地","呼气抬臀到肩髋膝近一线","臀部慢落，轻触地面","不要用腰过度后仰"],["挂片臀推","臀部","21 臀推机","2","髋主导","调整贴髋软垫与脚位，试空载","上背靠稳，发力伸髋","顶端收肋，缓慢下放回位","不要压腹部或过度挺腰"],["坐姿髋外展","臀部","16 大腿外侧机","1","外展","外侧膝上方贴垫，先调小开度","坐稳后向两边分开大腿","保持控制合回","避免晃上身或硬压幅度"],["侧卧抬腿","臀部","徒手","1","外展","侧躺，下腿弯曲，骨盆叠齐","上腿伸直，脚尖朝前抬起","缓慢放下，换边","骨盆后倒就把腿抬低一点"],["站姿提踵","小腿","徒手","1","提踵","双脚踩平地，手轻扶固定物","脚跟缓慢抬高，重心居中","停一下再慢落","避免踝向外翻和弹跳"],["哑铃提踵","小腿","哑铃","2","提踵","一手扶稳，一手拿轻哑铃","双脚前掌均匀压地抬脚跟","慢慢落回平地","先保证平衡再加重"],["墙面俯卧撑","胸部","徒手","1","水平推","双手撑墙略宽于肩，向后走半步","身体保持一条线，胸部向墙靠近","双手推墙还原","不要塌腰或耸肩"],["上斜俯卧撑","胸部","长凳","1","水平推","确认支撑面不滑动，双手撑稳","肘向后外侧弯，胸部靠近支撑","躯干和骨盆一起推离","支撑越高越容易"],["标准俯卧撑","胸部","徒手","2","水平推","双手略宽于肩，脚尖稳定","收腹，胸髋同速下降","推地回到直臂支撑","肘别外展成一条直线"],["坐姿推胸","胸部","05 平推胸","1","水平推","椅高调到握把与胸中部齐平","肩背贴垫，顺轨迹推远","控制回到肩前舒适处","别耸肩探头或让肩向前滚"],["分动上斜推胸","胸部","12 上斜推胸","2","水平推","调座位使握把在上胸两侧","两臂同步沿轨迹推起","慢慢回到起始位","别用腰部大幅拱起借力"],["分动下斜推胸","胸部","14 下斜推胸","2","水平推","双脚稳踩，手腕与前臂对齐","按机臂方向向前下推","不耸肩，均匀收回","别用过大的回程拉扯肩前"],["蝴蝶机夹胸","胸部","07/19 蝴蝶机","1","夹胸","选夹胸挡，坐高使手柄约胸高","肘微屈，双臂向胸前合拢","缓慢打开至舒适位置","避免向后过度牵拉"],["哑铃卧推","胸部","哑铃＋长凳","2","水平推","稳定平凳，先用轻哑铃，双脚着地","腕肘上下对齐，哑铃落在胸两侧","向上推回，稳住再收哑铃","别撞铃，结束不甩铃"],["杠铃卧推","胸部","29/30 卧推架","3","水平推","确认保护人和限位，全握空杆试行程","双脚踩牢，控制降至胸前","沿稳定轨迹推回，确认两侧入钩","无人保护时改器械推胸"],["俯卧 W 后收","背部","徒手","1","水平拉","俯卧，前额轻垫毛巾，屈肘成 W","肩胛轻向后，手肘轻离地","停一秒再放下","不要抬头或挺腰，属于控肩练习"],["坐姿绳索划船","背部","10 八站龙门架","1","水平拉","使用低位划船站，双脚抵稳，脊柱自然","肘向身后拉，手柄靠近下肋","双臂慢伸，躯干不晃","别借大幅后仰拉重，低位站未装就换器械"],["分动划船","背部","11 分动划艇拉背","1","水平拉","胸贴垫，调到手能自然前伸","肘沿身体两侧向后带","慢慢还原并保持胸部接触","别用耸肩缩短行程"],["T 型划船","背部","04 T 型划船","2","水平拉","有胸垫先贴稳，无胸垫先做髋铰链","肘向身后拉，手柄靠近躯干","慢放，保持躯干角度","不要甩腰借力"],["挂片俯身划船","背部","25 小型划船机","2","水平拉","踩稳踏板，髋向后，先空载","拉手柄至腹部附近","伸肘还原，腰背角度不变","别追重量起身甩动"],["单臂哑铃划船","背部","哑铃＋长凳","2","水平拉","一手撑稳凳面，双脚站牢","持铃手的肘拉向髋旁","手臂慢伸再换侧","胸口别随手肘转向天花板"],["高位下拉","背部","10 八站龙门架","1","垂直拉","选高拉站，固定大腿，握距舒适","肘向下收，手柄接近上胸","慢慢伸臂还原","不做颈后下拉，不甩腰"],["分动前高拉","背部","13 前高拉力","2","垂直拉","调节坐垫和压腿垫，双手握稳","肩放松，肘向下靠近身体","两侧同速回程","不要靠后仰变成划船"],["鹰式拉背","背部","03 鹰拉背","2","垂直拉","核对机身图示，调整支撑和握距","沿轨道把手肘带向躯干","慢放，感受背部伸展","机型不同先试最低阻力"],["墙面滑臂","肩部","徒手","1","肩控","面对墙，前臂贴墙，双脚稍后退","轻推墙，双臂向上滑到舒适处","保持肋骨稳定，缓慢滑回","不要挺腰换高度"],["器械侧平举","肩部","09 侧平举","1","侧举","上臂贴垫，肩与转轴大致对齐","沿弧线抬至舒适高度","慢慢放下，肩颈放松","不要弹起或耸肩"],["哑铃侧平举","肩部","哑铃","1","侧举","轻铃置于身体两侧，肘略屈","手臂略向前外展开至舒适高度","平稳下放","别甩动身体或强行高举"],["反向飞鸟","肩部","07/19 蝴蝶机","1","后肩","调反向挡，胸贴垫面向机身","肘微屈，向左右打开双臂","控制回到前方","不要用力向后夹到肩不适"],["器械推肩","肩部","15 举肩机","2","垂直推","握把约在肩上方，背贴垫","手腕在肘上方，沿轨道上推","慢放到无痛位置","别拱腰硬推或憋气"],["挂片推肩","肩部","26 挂片推肩","2","垂直推","空载确认行程与起始位，锁好片","双侧均匀向上推","控制还原，确认停稳","别用冲击过起点"],["器械弯举","手臂","01 二头弯举","1","屈肘","肘对准转轴，上臂贴稳垫","弯肘把手柄带向肩前","缓慢还原","不要用肩膀往上提"],["哑铃锤式弯举","手臂","哑铃","1","屈肘","掌心相对，肘在体侧","前臂带哑铃靠近肩膀","慢慢伸肘","保持手腕中立，不向后仰"],["器械臂屈伸","手臂","02 三头训练器","1","伸肘","按图示调座椅，肩肘位置稳定","用伸肘的力量推动手柄","慢慢屈肘回位","避免耸肩或推到肘反张"],["绳索下压","手臂","10 八站龙门架","1","伸肘","确认高位绳索扣紧，肘在体侧","下压至手臂接近伸直","小臂慢回，肘不乱跑","不借体重向下砸"],["死虫式","核心","徒手","1","抗伸展","仰卧，屈髋屈膝，双手向上","呼气对侧手脚慢慢伸远","回中换边，腰背保持稳定","腰部拱起就缩短幅度"],["鸟狗式","核心","徒手","1","抗旋转","四点跪姿，手在肩下，膝在髋下","对侧手脚分别向远处伸展","短暂停留再换边","不要一侧骨盆翻起"],["平板支撑","核心","徒手","1","抗伸展","前臂着地，肘在肩下，可先屈膝","足尖或双膝支撑，臀腹收紧","均匀呼吸，姿势松掉就停","不塌腰，时间不必攀比"],["侧桥","核心","徒手","2","抗侧屈","侧卧，肘在肩下，双膝先弯曲","抬髋，让肩髋膝排成直线","短暂停留，慢落再换边","不要把头埋进肩膀"],["绳索抗旋转推","核心","10 八站龙门架","2","抗旋转","滑轮调胸高，侧身站稳，用轻阻力","双手从胸前推直，不让躯干转向机器","慢收回胸前再换侧","别用很重的配重拉歪身体"],["平地快走","有氧","徒手","1","心肺","穿稳固鞋，在安全平路慢走","逐渐加到能说完整句子的速度","最后几分钟放慢","不要在器械间来回穿行"],["跑步机快走","有氧","北侧跑步机","1","心肺","找到停止键，按机型夹好安全夹","低速启动，适应后逐步加速","先降速，停稳后下机","不要跳上跳下运行中的跑带"],["楼梯机踏步","有氧","东入口楼梯机","2","心肺","认清急停，扶稳后低挡启动","脚掌踩实，身体直立，小步连续","减速、停稳再下机","别把身体重量压在扶手上"],["基础站架与滑步","拳击","徒手","1","技术","双脚前后错开，膝微弯，双手护脸","向哪边移动就先迈那一侧的脚","另一脚跟回原间距，保持平衡","不交叉脚，周围留出安全距离"],["刺拳空击","拳击","徒手","1","技术","站架稳定，后手保护面部","前手沿直线轻快送出，短呼气","原路收回，恢复站架","不锁死肘，不对着他人出拳"],["一二直拳空击","拳击","徒手","2","技术","前手刺拳后及时回收","后脚轻转，髋肩带后手直拳","收回双手，重新站稳","不追求打远而失去平衡"],["沙袋轻触练习","拳击","西北沙袋","2","技术","教练确认吊点和净空，戴好缠手和拳套","轻触袋面，腕和前臂一线","收手回防，观察袋体摆动","未经带教不打重拳，不与拉伸共用同一时段"]];
+for(const c of [{"id":"fit-10","s":"健身","lv":1,"t":"怎样看每周训练量？","b":"把同一肌群一周的正式组加起来，再看组内动作质量和恢复。增肌可以逐步探索较多有效训练量，研究中的平均参考量并非每个人的起步线。","p":["先看能否规律训练","工作组与热身组分开","一次只增加一项"],"m":"","q":{"a":"新手起步一定要每肌群十组以上吗？","o":["不用，按能力逐步增加","必须第一周就做足","每次都应做到失败"],"i":0,"w":"有规律、能掌握动作的计划更容易长期执行。"},"move":[],"machines":"","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/"},{"id":"fit-39","s":"健身","lv":1,"t":"女性训练如何根据当天状态调整？","b":"力量训练的基本动作可以按目标、经验和身体反应选择。经期如果不舒服，可以改轻活动或休息；症状严重、加重或影响正常生活，请及时就医。","p":["不按性别规定哑铃重量","记录个人反应","调整后看恢复"],"m":"","q":{"a":"经期不舒服，第一步是什么？","o":["按症状调整或休息","固定增加训练量","照搬别人的课表"],"i":0,"w":"同一个人在不同周期里的感受也可能不同。"},"move":[],"machines":"","ref":"NHS · 经期不适","refUrl":"https://www.nhs.uk/symptoms/period-pain/"},{"id":"box-21","s":"拳击","lv":1,"t":"有护具，还要管头部撞击吗？","b":"缠手、合适的拳套与护齿各有用途。不能把护具当作防止脑震荡的保证。馆内自助练习不安排对抗。","p":["缠手请教练示范","手指出现麻木就停下检查","可疑头部症状立即离场评估"],"m":"","q":{"a":"戴着护具撞头后头晕怎么办？","o":["立即停训并尽快就医","换厚手套继续","休息几分钟再打"],"i":0,"w":"怀疑脑震荡当天不能回场。"},"move":[],"machines":"","ref":"CDC · 疑似脑震荡的处理","refUrl":"https://www.cdc.gov/heads-up/response/index.html"},{"id":"nut-26","s":"营养","lv":1,"t":"看懂供能比，先把总数加一遍","b":"用一道算术题练习看表。假设一份记录只统计碳水、蛋白质和脂肪，它们分别贡献 55%、20%、25% 的能量，相加正好是 100%。这只是一道示例题。","p":["先分清能量与重量","检查有没有漏算","个体目标另作评估"],"m":"","q":{"a":"只有三类供能时，50%、15%、25% 合计多少？","o":["90%，还需核对","100%，刚好","95%，差一点"],"i":0,"w":"三个数字直接相加是 90%，不能当成完整配比。"},"move":[],"machines":"","ref":"FDA · 看懂份量和营养标签","refUrl":"https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label"},{"id":"nut-39","s":"营养","lv":1,"t":"三餐和加餐怎样放进同一天？","b":"一日饮食可以灵活安排。记账时，加餐也属于全天摄入。比如三餐已合计 2000 千卡，再吃 150 千卡点心，全天就是 2150 千卡。数值只演示算法。","p":["不必照搬固定比例","训练时段会影响用餐安排","加餐也要算在内"],"m":"","q":{"a":"正餐共 1900 千卡，加餐 100 千卡，一天是多少？","o":["2000 千卡","1900 千卡","1800 千卡"],"i":0,"w":"按全天统计时，要把实际吃下去的食物都算进去。"},"move":[],"machines":"","ref":"NHS · 均衡膳食","refUrl":"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"},{"id":"nut-56","s":"营养","lv":1,"t":"工作日示范餐单，按手边食物替换","b":"早餐选燕麦、牛奶和水果，午餐选杂粮饭、鱼和蔬菜，晚餐选面条、豆腐、鸡蛋和青菜。具体份量看活动、饥饿感和健康需要。","p":["食物可以替换","没有重量和用油量很难精算能量","有特殊饮食需求请咨询专业人员"],"m":"","q":{"a":"只看“一碗米饭”能知道准确热量吗？","o":["不能，还要看实际份量","能，所有碗一样","能，只看用餐时间"],"i":0,"w":"碗的大小、盛装量和烹饪方式都会带来差异。"},"move":[],"machines":"","ref":"NHS · 均衡膳食","refUrl":"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/"},{"id":"kid-17","s":"儿童","lv":1,"t":"青少年想学拳，如何避开头部风险？","b":"优先考虑有专业指导的非接触步法、协调与空击。儿童青少年不参加本自助训练表的成人练习。避免安排互相击打头部。","p":["确认监护与场地","不把护具当作无风险保证","疑似脑震荡当天不回场"],"m":"","q":{"a":"孩子想体验拳击，优先考虑什么？","o":["有合适监督的非接触练习","戴头盔互相试拳","模仿成人实战"],"i":0,"w":"即使戴护具也无法消除头部碰撞风险。"},"move":[],"machines":"","ref":"CDC · 疑似脑震荡的处理","refUrl":"https://www.cdc.gov/heads-up/response/index.html"},{"id":"fit-01","s":"健身","lv":1,"t":"这周没加重量，还算进步吗？","b":"同一台推胸机，上周最后两次要靠耸肩，这周能平稳做完，动作控制就进步了。用相同座椅档位、动作范围和节奏比较，记录才有用。","p":["先把动作做稳","一次只试一个变化","有时维持原量更合适"],"m":"","q":{"a":"同一重量下，可以用哪个变化判断进步？","o":["动作更稳，做完仍有余力","速度越快越好","每次练完都要酸痛"],"i":0,"w":"同样条件下，动作质量也值得记录。"},"move":[23],"machines":"坐姿推胸 05 平推胸","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/"},{"id":"fit-04","s":"健身","lv":1,"t":"末组的「余力」怎么填？","b":"推胸做了 8 次，估计姿势不变还能做 2 次，次数填 8，余力填 2。它是估计值。刚开始拿不准，可以先空着，别用故意做到失败的方法验证。","p":["只算能做标准的次数","记录最后一个正式组","不确定就留空"],"m":"","q":{"a":"做完 8 次还能稳做 2 次，余力填多少？","o":["2","8","10"],"i":0,"w":"余力是估计还能规范完成的次数。"},"move":[23,31],"machines":"坐姿推胸 05 平推胸 分动划船 11 分动划艇拉背","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/"},{"id":"fit-08","s":"健身","lv":1,"t":"从进场到离场，时间怎么分？","b":"以 45 分钟为例，先走一走，逐步加快，再试做当天的首个动作，约 10 分钟。主练约 27 分钟，最后留 8 分钟慢走、轻柔拉伸。不同训练日按课表调整。","p":["慢慢提高强度","赶时间先减辅助项","拉伸不弹震也不忍痛"],"m":"","q":{"a":"快结束时还剩一项辅助动作，时间不够怎么办？","o":["删掉辅助项，留时间放松","加速完成全部组数","取消组间休息"],"i":0,"w":"这是一次到馆的安排示例，课表里有对应示范。"},"move":[53,2],"machines":"平地快走 徒手 徒手深蹲 徒手","ref":"AHA · 热身与放松","refUrl":"https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down"},{"id":"fit-09","s":"健身","lv":1,"t":"本周只有两天，怎么排？","b":"例如周一练蹲、推、划船，周四练臀桥、下拉、推胸。两天都能练到上肢和下肢。分化只是分配动作的一种方法，次数不稳定时，全身课更容易照顾到多个部位。","p":["先标出能到馆的两天","给相同肌群留恢复时间","本周漏练不连补"],"m":"","q":{"a":"这周只能来两天，又想覆盖全身，优先怎么排？","o":["两次全身训练","只练胸和手臂","把五天的量塞进两天"],"i":0,"w":"先按能稳定完成的时间排表。"},"move":[23,35],"machines":"坐姿推胸 05 平推胸 高位下拉 10 八站龙门架","ref":"全身与分化训练比较 · 2024 系统综述","refUrl":"https://pubmed.ncbi.nlm.nih.gov/38595233/"},{"id":"fit-11","s":"健身","lv":1,"t":"怎样知道这一组该停了？","b":"划船时，一开始躯干稳定，后来要猛往后仰才能把手柄拉回来，就先停下。下一组多休息一会儿，或降低阻力。普通自主训练可以保留余力。","p":["先稳住躯干","回程能控制","疼痛时停止"],"m":"","q":{"a":"最后几下只能靠甩动完成，怎么办？","o":["结束这一组，再调整","继续借力凑次数","马上再加一片"],"i":0,"w":"不必每组都做到再也拉不动。"},"move":[31],"machines":"分动划船 11 分动划艇拉背","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/"},{"id":"fit-14","s":"健身","lv":1,"t":"腿屈伸从 8 次练到 10 次，接着做什么？","b":"假设表上写着 8 到 10 次。做 8 次很稳就先试 9 次。两次训练都能在目标组数内稳定做到 10 次，仍有余力，再考虑加最小一档，回到下限。档位跨度太大可继续维持。","p":["动作和座椅档位一致","先加次数再看重量","每次只改一项"],"m":"","q":{"a":"刚能稳定做到 8 次，先选哪项？","o":["下次试做 9 次","同时加组加重量","改成甩腿加速"],"i":0,"w":"这是本馆的一种进阶例子，不要求每周都增加。"},"move":[4],"machines":"坐姿腿屈伸 08 腿屈伸","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/"},{"id":"fit-24","s":"健身","lv":1,"t":"第 4、8、12 周分别看什么？","b":"第四周看自己能否独立调节器械，动作是否稳定。第八周看最近四周实际来过几次，训练后能否恢复。第十二周对照第一周的次数和控制感，再定下一轮目标。每轮都可以保持原安排。","p":["每四周复评","需要时退回基础练习","状态变化重新做问卷"],"m":"","q":{"a":"第四周出勤不稳，是否一定要分化？","o":["先把到馆节奏练稳","强制进入五分化","把落下的组数一次补齐"],"i":0,"w":"打开「我的计划」的第 4 周即可做本轮复评。"},"move":[2,23],"machines":"徒手深蹲 徒手 坐姿推胸 05 平推胸","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/"},{"id":"fit-26","s":"健身","lv":1,"t":"三分化和五分化怎么选？","b":"推、拉、腿是三分化的一个例子。胸、背、腿、肩、臂属于五分化。周训练量相近时，研究未显示分化对力量和增肌有普遍优势。本站五分化供有经验、恢复稳定、每周能练五天且主动选择的会员试用。","p":["按真实出勤安排","先预览再启用","忙起来可回到全身表"],"m":"","q":{"a":"有人每周来三天，练全身进展很好，要换吗？","o":["可以继续练全身","必须升到五分化","停止练腿"],"i":0,"w":"分化方式由目标、出勤和恢复共同决定。"},"move":[23,35,6],"machines":"坐姿推胸 05 平推胸 高位下拉 10 八站龙门架 45° 倒蹬 17 倒蹬机","ref":"全身与分化训练比较 · 2024 系统综述","refUrl":"https://pubmed.ncbi.nlm.nih.gov/38595233/"},{"id":"fit-33","s":"健身","lv":1,"t":"练背时，下拉和划船有什么区别？","b":"下拉是从上方往下拉，划船是把手柄向躯干拉近。初次练习先分清两个方向，选能稳稳控制回程的阻力。想做引体向上，可请教练帮你选合适的辅助方式。","p":["先确定拉的方向","不靠后仰甩动","记录器械和档位"],"m":"","q":{"a":"馆里想练水平拉，先找哪个动作？","o":["分动划船","推肩","高位下拉"],"i":0,"w":"两个方向都可以练背，选动作要看今天的训练目标。"},"move":[35,31],"machines":"高位下拉 10 八站龙门架 分动划船 11 分动划艇拉背","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/"}]){
+ let i=window.CARDS.findIndex(x=>x.id===c.id);
+ if(i<0)throw Error(c.id);
+ let old=window.CARDS[i];if(old.age)c.age=old.age;c.lv=old.lv;window.CARDS[i]=c;
+ for(let k of ['HOOK','EX','EVID','UPD'])if(window[k])delete window[k][c.id];
+}
+window.CARDS.push(...[{"id":"club-01-1","s":"健身","lv":1,"t":"跑步机空着，能直接按开始吗？","b":"站到北侧跑步机旁，先认停止键和急停夹。第一次用，请人演示如何停机。热身时选能从容交谈的速度，逐步走快。","p":["有夹子先夹稳","轻松走约 5 到 10 分钟","换器械前等跑带停稳"],"m":"","q":{"a":"上机第一件事是什么？","o":["确认怎样停机","输入目标热量","复制上次速度"],"i":0,"w":"先知道怎么停，遇到异常才不用临时找按钮。"},"move":[54],"machines":"跑步机快走 北侧跑步机","ref":"AHA · 热身与放松","refUrl":"https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down","series":0,"tags":"初次进馆 第一次来，先练什么？ 新手 小白 热身 初学 入门 第一天"},{"id":"club-01-2","s":"健身","lv":1,"t":"推胸时脚够不到地怎么办？","b":"先在 05 号试坐。把手大致靠近胸部高度，双脚有稳定支撑，背部有依靠，才适合试推。如果无法兼顾，可先用墙面俯卧撑。","p":["先看座椅调节标识","确认调节销卡稳","记下本机座椅档位"],"m":"","q":{"a":"手柄合适但脚悬空怎么办？","o":["换能稳定支撑的动作","脚尖往下够","身体滑到座位前沿"],"i":0,"w":"合适的机位要同时支持脚、躯干和手臂。"},"move":[23],"machines":"坐姿推胸 05 平推胸","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":0,"tags":"初次进馆 第一次来，先练什么？ 新手 小白 热身 初学 入门 第一天"},{"id":"club-01-3","s":"健身","lv":1,"t":"拉背第一组先看哪里？","b":"11 号分动划船先试轻档。让躯干保持稳定，肘向身后移动，手臂慢慢送回。如果每下都要后仰，试试减轻负重。","p":["肩离耳朵远一点","手腕保持自然","观察回程能否停住"],"m":"","q":{"a":"哪一项最能说明这组可控？","o":["回放到一半能稳住","把手撞到尽头","躯干摆幅更大"],"i":0,"w":"能控制回程，比单看把手拉了多远更有用。"},"move":[31],"machines":"分动划船 11 分动划艇拉背","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":0,"tags":"初次进馆 第一次来，先练什么？ 新手 小白 热身 初学 入门 第一天"},{"id":"club-01-4","s":"健身","lv":2,"t":"深蹲蹲到哪里才合适？","b":"用稳固、不带滚轮的长凳当深度提示。先练坐下和站起，再试臀部轻触凳面就站起。高度按能稳定完成的范围选。","p":["脚掌踩稳","膝盖顺着脚尖方向移动","避免向后摔坐"],"m":"","q":{"a":"要摔到凳上才能坐下，先改什么？","o":["选更高且稳固的支撑","刻意蹲得更低","改成快速弹起"],"i":0,"w":"先缩小可控范围，能平稳坐下再考虑加深。"},"move":[1],"machines":"箱式深蹲 长凳","ref":"NHS · 坐站与支撑练习","refUrl":"https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/","series":0,"tags":"初次进馆 第一次来，先练什么？ 新手 小白 热身 初学 入门 第一天"},{"id":"club-01-5","s":"健身","lv":2,"t":"第一天练完，带走哪三条记录？","b":"比如写下“05 推胸，座椅 4 档，轻档 8 次，还能做约 3 次”。这是一条记录示例。第一次来能独立重复一个动作，就有了下次的起点。","p":["机位和调节档","负重与完成次数","还有几次余力"],"m":"","q":{"a":"只写“练胸 20 分钟”少了什么？","o":["能重现这组的设置和负荷","当天的总步数","练后体重"],"i":0,"w":"同样二十分钟可以做完全不同的训练。"},"move":[23,31,1],"machines":"坐姿推胸 05 平推胸 分动划船 11 分动划艇拉背 箱式深蹲 长凳","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":0,"tags":"初次进馆 第一次来，先练什么？ 新手 小白 热身 初学 入门 第一天"},{"id":"club-02-1","s":"解剖","lv":1,"t":"练胸时，推胸能直接换夹胸吗？","b":"推胸时肘关节也在伸直，夹胸以双臂向身体前方合拢为主。都练到胸，但若今天要练“推”，05 号忙时更接近的选择是上斜俯卧撑。","p":["先看动作目标","确认支撑面固定","新动作从容易的角度开始"],"m":"","q":{"a":"想保留推的动作，先选哪个？","o":["上斜俯卧撑","蝴蝶机夹胸","反向飞鸟"],"i":0,"w":"上斜俯卧撑也要伸肘推开身体。"},"move":[23,26],"machines":"坐姿推胸 05 平推胸 蝴蝶机夹胸 07/19 蝴蝶机","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":1,"tags":"忙时换练 器械被占了，怎么换？ 高峰 替代 替换 排队 换机"},{"id":"club-02-2","s":"解剖","lv":1,"t":"八站龙门架有人，拉背去哪儿？","b":"原计划是坐姿划船，可以看 11 号分动划船。若原计划是高位下拉，熟悉器械的人可看 13 号前高拉。新手不熟悉时先换顺序。","p":["划船多为水平拉","下拉多为垂直拉","不照搬两台的负重"],"m":"","q":{"a":"坐姿划船更接近哪一项？","o":["分动划船","高位下拉","蝴蝶机反向飞鸟"],"i":0,"w":"比较肘部移动方向能帮你找到更接近的替代。"},"move":[30,31,35],"machines":"坐姿绳索划船 10 八站龙门架 分动划船 11 分动划艇拉背 高位下拉 10 八站龙门架","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":1,"tags":"忙时换练 器械被占了，怎么换？ 高峰 替代 替换 排队 换机"},{"id":"club-02-3","s":"健身","lv":1,"t":"08 和 24 都叫腿屈伸，怎么选？","b":"08 用插销调重，24 需要装卸杠铃片。两台都以伸膝为主。先确认转轴、护垫和小腿位置合适，首次用挂片机请教练示范。","p":["转轴大致对准膝关节","参考器械铭牌调节","先从轻负荷试起"],"m":"","q":{"a":"换到 24 号，之前的数字怎么用？","o":["只作记录，重新试重","直接装相同公斤数","按左右腿把数字翻倍"],"i":0,"w":"力臂与阻力传递不同，显示数字不能直接横比。"},"move":[4,5,6],"machines":"坐姿腿屈伸 08 腿屈伸 挂片腿屈伸 24 挂片腿屈伸 45° 倒蹬 17 倒蹬机","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":1,"tags":"忙时换练 器械被占了，怎么换？ 高峰 替代 替换 排队 换机"},{"id":"club-02-4","s":"解剖","lv":2,"t":"臀推机被占，腿弯举能代替吗？","b":"臀推主要把髋伸直，腿弯举主要把膝弯起来。想练髋伸，徒手臀桥保留了相似的动作方向，但负荷可能更轻。","p":["先在空旷处铺垫","顶端不刻意挺腰","重负荷训练可稍后再做"],"m":"","q":{"a":"想保留髋伸动作，先选哪项？","o":["臀桥","坐姿腿弯举","坐姿腿屈伸"],"i":0,"w":"两项动作都可能用到大腿后侧，但主要关节动作不同。"},"move":[14,15,13],"machines":"自重臀桥 徒手 挂片臀推 21 臀推机 坐姿腿弯举 06 腿弯举","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":1,"tags":"忙时换练 器械被占了，怎么换？ 高峰 替代 替换 排队 换机"},{"id":"club-02-5","s":"健身","lv":2,"t":"能和别人轮流用一台器械吗？","b":"先问对方“方便轮着用吗？我会把座椅调回去”。只在对方完全结束、配重落稳后调节。换位太繁琐时，先做下一项。","p":["不在别人动作中插话","记下各自档位","用后清洁接触面"],"m":"","q":{"a":"轮流使用最先确认什么？","o":["对方同意且设备已停稳","对方还剩几分钟","自己的重量更轻"],"i":0,"w":"互相确认和完全停稳是换人调节的前提。"},"move":[20,30],"machines":"墙面俯卧撑 徒手 坐姿绳索划船 10 八站龙门架","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":1,"tags":"忙时换练 器械被占了，怎么换？ 高峰 替代 替换 排队 换机"},{"id":"club-03-1","s":"健身","lv":1,"t":"选重量，先找能稳稳放回去的一档","b":"新动作从轻量试做。推到最后几次还可以控制方向和回程，呼吸能跟上，再判断下一组。忽然需要扭身借力，就先停下调整。","p":["看铭牌和限位","试做不等于测极限","回程失控就减轻"],"m":"","q":{"a":"起得来却放不稳，下一组怎么办？","o":["减轻负荷","只做推起的半程","缩短间歇再试"],"i":0,"w":"重量要覆盖完整可控的动作过程。"},"move":[23],"machines":"坐姿推胸 05 平推胸","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":2,"tags":"重量和进阶 我该用多重？ 公斤 加重量 进阶 力竭 RIR 负荷 多重"},{"id":"club-03-2","s":"健身","lv":1,"t":"还剩两次余力，怎么知道？","b":"假如完成 8 次，估计还能按同样幅度和节奏做 2 次，就记作余力约 2 次。新手判断会有误差，先粗分为轻松、合适、偏重。","p":["按标准动作估计","不用真的做到失败","休息后对照下一组"],"m":"","q":{"a":"做完 8 次，还能规范做 2 次，余力是多少？","o":["约 2 次","约 8 次","约 10 次"],"i":0,"w":"余力指剩下能完成的次数，和已完成次数分开记。"},"move":[4],"machines":"坐姿腿屈伸 08 腿屈伸","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":2,"tags":"重量和进阶 我该用多重？ 公斤 加重量 进阶 力竭 RIR 负荷 多重"},{"id":"club-03-3","s":"健身","lv":1,"t":"两组分别做了 10 次和 8 次，要加重吗？","b":"若计划为两组各 8 到 10 次，且动作稳定有余力，这次已完成任务。下次可以先把第二组从 8 提到 9，暂不改重量。","p":["记录每一组","保持相近休息","两组都稳定再试加重"],"m":"","q":{"a":"想用最小变化进步，该怎么试？","o":["同重量第二组多做一次","同时加重又加组","先把休息缩短一半"],"i":0,"w":"只改一个条件，才容易看懂结果。"},"move":[31],"machines":"分动划船 11 分动划艇拉背","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":2,"tags":"重量和进阶 我该用多重？ 公斤 加重量 进阶 力竭 RIR 负荷 多重"},{"id":"club-03-4","s":"健身","lv":2,"t":"下一档跨度太大怎么办？","b":"从 5 公斤跳到 7.5 公斤，数字只差 2.5，实际增加了 50%。若加档后要甩动身体，可回到原档练稳，或选择有更细安全档位的器械。","p":["先算相对变化","不要在插销上挂零散配重","优先保持动作一致"],"m":"","q":{"a":"5 公斤升到 7.5 公斤增加多少？","o":["50%","25%","2.5%"],"i":0,"w":"增加的 2.5 除以原来的 5 等于 0.5。"},"move":[39,40],"machines":"器械侧平举 09 侧平举 哑铃侧平举 哑铃","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":2,"tags":"重量和进阶 我该用多重？ 公斤 加重量 进阶 力竭 RIR 负荷 多重"},{"id":"club-03-5","s":"健身","lv":2,"t":"卧推做到最后，没人保护怎么办？","b":"独自训练时，选自己能安全开始、结束和撤出的动作。没把握独自归位杠铃，可改坐姿推胸，或等保护条件到位再练。","p":["先问清保护装置","别独自尝试极限","出现失控迹象就结束"],"m":"","q":{"a":"没有把握安全归杠，怎么处理？","o":["改用能独立安全结束的器械","只靠少做一次保证安全","把杠铃举到最后再叫人"],"i":0,"w":"开始一组前就应知道怎样安全结束。"},"move":[27],"machines":"哑铃卧推 哑铃＋长凳","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":2,"tags":"重量和进阶 我该用多重？ 公斤 加重量 进阶 力竭 RIR 负荷 多重"},{"id":"club-04-1","s":"健身","lv":1,"t":"周三没来，周五练两份吗？","b":"假设周一练了全身 A，周三的 B 没来，周五状态正常，可以做 B，下一次再回 A。整周少一次也能继续，不必把两天塞在一起。","p":["先看上次练了什么","保留正常组间休息","记好下一次从哪开始"],"m":"","q":{"a":"漏掉 B 后周五时间正常，怎么接？","o":["完成 B，再继续轮换","把 A 和 B 所有组都叠加","压掉热身补齐组数"],"i":0,"w":"按顺序继续，能减少突然增加的负担。"},"move":[1,23,31],"machines":"箱式深蹲 长凳 坐姿推胸 05 平推胸 分动划船 11 分动划艇拉背","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":3,"tags":"训练排期 漏练一次，要补吗？ 加班 漏练 断练 出差 复训 补课"},{"id":"club-04-2","s":"健身","lv":1,"t":"这周只能周六周日来","b":"可以把一天给全身力量，另一天做能交谈的快走或熟悉的轻活动。下周时间允许时再分开两个力量日。","p":["把最重要的课排在前面","同一肌群别连续两天高负荷","走路可以分段"],"m":"","q":{"a":"周六全身力量后，周日想动一动选什么？","o":["轻松走路","照抄昨天全部重组","加练所有没酸的部位到力竭"],"i":0,"w":"不同负荷的活动可以错开安排。"},"move":[53,54],"machines":"平地快走 徒手 跑步机快走 北侧跑步机","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":3,"tags":"训练排期 漏练一次，要补吗？ 加班 漏练 断练 出差 复训 补课"},{"id":"club-04-3","s":"健身","lv":1,"t":"只剩 20 分钟，怎样保留一堂课？","b":"给熟悉动作的健康成年人一个例子。轻松走 5 分钟，留 10 分钟做下肢、推和拉各一个熟悉动作，最后 5 分钟走慢。来不及就少做一项。","p":["不抢器械","累了按需休息","状态不佳只走路也可以"],"m":"","q":{"a":"时间紧时优先缩减什么？","o":["动作数量","安全检查","必要的休息"],"i":0,"w":"少做一项比赶着完成更容易守住动作质量。"},"move":[1,20,31],"machines":"箱式深蹲 长凳 墙面俯卧撑 徒手 分动划船 11 分动划艇拉背","ref":"AHA · 热身与放松","refUrl":"https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down","series":3,"tags":"训练排期 漏练一次，要补吗？ 加班 漏练 断练 出差 复训 补课"},{"id":"club-04-4","s":"健身","lv":2,"t":"出差没有器械，怎么接上？","b":"住处有稳定地面和墙面时，可练徒手深蹲和墙面俯卧撑。俯卧 W 练肩胛控制，和负重划船的刺激有差别，回馆后再接拉背。","p":["先清出地面","不拉门把手或活动家具","按动作记录完成情况"],"m":"","q":{"a":"出差时俯卧 W 能完全替代负重划船吗？","o":["不能，阻力和任务不同","能，只要做得足够快","能，只要后背酸"],"i":0,"w":"肩胛控制与负重拉动需要分别练习。"},"move":[2,20,29],"machines":"徒手深蹲 徒手 墙面俯卧撑 徒手 俯卧 W 后收 徒手","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":3,"tags":"训练排期 漏练一次，要补吗？ 加班 漏练 断练 出差 复训 补课"},{"id":"club-04-5","s":"健身","lv":2,"t":"停了一个月，旧记录还管用吗？","b":"先看过去的设置和动作，重量与组数重新试。刚恢复时只做一轮熟悉动作，观察当天和次日反应。因伤病中断的，先确认获准恢复的范围。","p":["不照搬最高纪录","只增加一个条件","身体状况有变重新评估"],"m":"","q":{"a":"旧记录里最适合先参考哪项？","o":["熟悉的动作和座椅设置","历史最大重量","最累那天的总组数"],"i":0,"w":"器械设置可以帮助重现动作，训练负荷要看现在的能力。"},"move":[54],"machines":"跑步机快走 北侧跑步机","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":3,"tags":"训练排期 漏练一次，要补吗？ 加班 漏练 断练 出差 复训 补课"},{"id":"club-05-1","s":"健身","lv":1,"t":"镜子里没变化，先翻训练记录","b":"对比同一台器械、同一座椅和相近幅度。如果原来做 8 次就要借力，现在能稳做 10 次，说明这个动作的表现改善了。不能单凭这一项判断肌肉长了多少。","p":["固定比较条件","记录次数和余力","看多次训练的趋势"],"m":"","q":{"a":"同重从 8 次到 10 次，能说明什么？","o":["这项动作表现有进步","一定增加了两公斤肌肉","体脂一定下降"],"i":0,"w":"技术、熟练度和力量都能影响表现。"},"move":[23,31],"machines":"坐姿推胸 05 平推胸 分动划船 11 分动划艇拉背","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":4,"tags":"增肌复盘 练了一阵，怎么没变化？ 增肌 瓶颈 平台期 围度 长肌肉"},{"id":"club-05-2","s":"健身","lv":1,"t":"每周到底做了几组胸？","b":"周一坐姿推胸 2 个正式组，周四上斜推胸 3 个正式组，先把直接练胸的工作量记为 5 组。热身另记，辅助发力的肌群不用重复算满。","p":["按一周合计","区分热身与正式组","看恢复再决定是否加量"],"m":"","q":{"a":"周一热身 1 组、正式 2 组，周四正式 3 组，合计多少正式组？","o":["5 组","6 组","3 组"],"i":0,"w":"热身与正式训练的任务不同。"},"move":[23,24],"machines":"坐姿推胸 05 平推胸 分动上斜推胸 12 上斜推胸","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":4,"tags":"增肌复盘 练了一阵，怎么没变化？ 增肌 瓶颈 平台期 围度 长肌肉"},{"id":"club-05-3","s":"健身","lv":1,"t":"要练大，每次都要换动作吗？","b":"先固定一两个能稳定进步的主项。想换夹胸器械时，保留推胸作参照，给新动作单独开一行记录。","p":["同一动作先练熟","变化有明确用途","避免每周全盘重排"],"m":"","q":{"a":"调整动作后如何判断是否进步？","o":["保留可比较的主项","只比较每次出汗多少","只看动作有多新"],"i":0,"w":"保留参照，能减少换设备和练熟新动作造成的误判。"},"move":[26],"machines":"蝴蝶机夹胸 07/19 蝴蝶机","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":4,"tags":"增肌复盘 练了一阵，怎么没变化？ 增肌 瓶颈 平台期 围度 长肌肉"},{"id":"club-05-4","s":"营养","lv":2,"t":"早餐只有咖啡，增肌先补什么？","b":"如果早晨常喝完咖啡就出门，可以先补一个能长期做到的组合。比如全麦面包、鸡蛋和牛奶，或馒头、豆腐干和无糖豆浆。","p":["加一份主食","安排蛋白质来源","看全天是否还有蔬果"],"m":"","q":{"a":"哪份更适合作为有主食和蛋白质的早餐？","o":["馒头配鸡蛋和牛奶","咖啡配果汁","面包配果酱"],"i":0,"w":"鸡蛋和牛奶都能补充蛋白质，馒头提供主食。"},"move":[],"machines":"","ref":"NHS · 均衡膳食","refUrl":"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/","series":4,"tags":"增肌复盘 练了一阵，怎么没变化？ 增肌 瓶颈 平台期 围度 长肌肉"},{"id":"club-05-5","s":"营养","lv":2,"t":"下班训练后能吃正餐，还要喝粉吗？","b":"晚餐已经有鱼、豆腐、蔬菜和米饭，先评估全天饮食与实际需要。蛋白粉的优势是方便，买不买取决于膳食缺口、耐受和预算。","p":["先盘点三餐","看每份蛋白质含量","有医嘱或用药先咨询"],"m":"","q":{"a":"能正常吃饭时先判断什么？","o":["全天食物是否满足需要","蛋白粉口味多不多","训练后还剩几分钟"],"i":0,"w":"单看一杯饮料无法判断一整天的营养。"},"move":[],"machines":"","ref":"NIH ODS · 运动与膳食补充剂","refUrl":"https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/","series":4,"tags":"增肌复盘 练了一阵，怎么没变化？ 增肌 瓶颈 平台期 围度 长肌肉"},{"id":"club-06-1","s":"健身","lv":1,"t":"只有两天来馆，其他时间怎么算？","b":"健康成人可逐步向每周至少 150 分钟中等强度有氧和至少两天力量练习靠近。例如两次到馆各走 20 分钟，五天通勤各快走 22 分钟，共 150 分钟。","p":["力量日尽量隔开","只有达到相应强度的分钟计入","刚起步可从短段开始"],"m":"","q":{"a":"两次 20 分钟加五次 22 分钟，共多长？","o":["150 分钟","130 分钟","170 分钟"],"i":0,"w":"40 加 110 等于 150。这个目标用于一般健康，无法保证特定减重速度。"},"move":[53,54],"machines":"平地快走 徒手 跑步机快走 北侧跑步机","ref":"CDC · 成年人每周身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/adults.html","series":5,"tags":"减脂与有氧 想减脂，一周来几次？ 减肥 掉秤 有氧 快走 体脂 爬楼机"},{"id":"club-06-2","s":"健身","lv":1,"t":"跑步机速度多少才有效？","b":"同一个速度，两个人的感受可能差很远。健康成人判断有氧强度时，可以试着说一句完整的话。能说话但不容易唱歌，常接近中等强度。","p":["先走稳再提速","每次只调速度或坡度之一","不适立即停下"],"m":"","q":{"a":"能说话但不容易唱歌，大致是什么强度？","o":["中等强度","一定是最大强度","只能算静息"],"i":0,"w":"说话测试是粗略参考，不能代替健康筛查。"},"move":[54],"machines":"跑步机快走 北侧跑步机","ref":"CDC · 谈话测试与运动强度","refUrl":"https://www.cdc.gov/physical-activity-basics/measuring/index.html","series":5,"tags":"减脂与有氧 想减脂，一周来几次？ 减肥 掉秤 有氧 快走 体脂 爬楼机"},{"id":"club-06-3","s":"健身","lv":1,"t":"爬楼机和快走，选哪个？","b":"在东入口楼梯机上若一直得趴在扶手上才跟得上，先降速或换北侧跑步机。能安全保持姿势、持续完成的方式更适合当前的你。","p":["初次先问如何停机","视线留意踏板","不要只比较屏幕热量"],"m":"","q":{"a":"需要把身体压在扶手上才跟得上，先怎么办？","o":["降低难度或换设备","保持速度只换手","加速缩短训练时间"],"i":0,"w":"动作和可控程度比机器屏幕上的数字更值得参考。"},"move":[55,54],"machines":"楼梯机踏步 东入口楼梯机 跑步机快走 北侧跑步机","ref":"CDC · 谈话测试与运动强度","refUrl":"https://www.cdc.gov/physical-activity-basics/measuring/index.html","series":5,"tags":"减脂与有氧 想减脂，一周来几次？ 减肥 掉秤 有氧 快走 体脂 爬楼机"},{"id":"club-06-4","s":"营养","lv":2,"t":"减脂总从晚饭砍主食，换个办法呢？","b":"先写下一天最常重复的选择，比如每次点餐都附带一杯甜饮。可以把其中一杯换成白水，正餐照常留主食、蔬菜和蛋白质来源。","p":["只选一个可做的变化","不靠挨饿抵消聚餐","观察饥饿和训练状态"],"m":"","q":{"a":"哪种调整更容易看出单项变化？","o":["只把一杯甜饮换成水","同时停主食和早餐","一天改掉全部习惯"],"i":0,"w":"小改变比较容易跟踪，也能保留日常用餐节奏。"},"move":[],"machines":"","ref":"国家卫生健康委 · 中国居民平衡膳食餐盘","refUrl":"https://www.nhc.gov.cn/cms-search/downFiles/bab283a5cf2a4895a90642824f79cb71.pdf#page=2","series":5,"tags":"减脂与有氧 想减脂，一周来几次？ 减肥 掉秤 有氧 快走 体脂 爬楼机"},{"id":"club-06-5","s":"健身","lv":2,"t":"体重没动，怎样复盘这两周？","b":"把“几乎每天走路”换成可检查的记录。比如第一周走了 4 次、每次 15 分钟，第二周 5 次、每次 15 分钟。先看出勤和状态，再考虑调整。","p":["记录能控制的行为","留意疲劳和饥饿感","体重引发焦虑可停称并寻求帮助"],"m":"","q":{"a":"第二周比第一周多走多久？","o":["15 分钟","5 分钟","30 分钟"],"i":0,"w":"次数多一次，每次十五分钟。过程指标和体重变化分开看。"},"move":[53],"machines":"平地快走 徒手","ref":"CDC · 成年人每周身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/adults.html","series":5,"tags":"减脂与有氧 想减脂，一周来几次？ 减肥 掉秤 有氧 快走 体脂 爬楼机"},{"id":"club-07-1","s":"营养","lv":1,"t":"中午只有一碗面，怎么加菜？","b":"一碗汤面先看三样。面条是主食，几片葱花提供的蔬菜有限。可加一份青菜和鸡蛋或豆干，口味重时少喝汤。","p":["先看已有食材","缺哪类补哪类","根据饥饿感调份量"],"m":"","q":{"a":"清汤面加什么能同时补蔬菜和蛋白质？","o":["青菜和鸡蛋","馒头和米饭","酸梅汤和榨菜"],"i":0,"w":"青菜补充蔬菜，鸡蛋提供蛋白质。"},"move":[],"machines":"","ref":"国家卫生健康委 · 中国居民平衡膳食餐盘","refUrl":"https://www.nhc.gov.cn/cms-search/downFiles/bab283a5cf2a4895a90642824f79cb71.pdf#page=2","series":6,"tags":"外食和标签 平时吃外卖，怎么点？ 饮食 早餐 午餐 晚餐 外卖 点单 烧烤 食堂 标签"},{"id":"club-07-2","s":"营养","lv":1,"t":"烧烤聚餐，怎么搭一顿？","b":"先按桌上已有的食物分组。小饼算主食，肉串提供蛋白质，另点蔬菜，饮料先备水。和朋友分批点，吃完一轮再决定要不要加。","p":["蔬菜别只靠葱丝","蘸料另放","下一餐按正常节奏吃"],"m":"","q":{"a":"桌上已有小饼和肉串，优先补哪类？","o":["蔬菜","再加一份饼","只加蘸料"],"i":0,"w":"按现有组合找缺项比给每串贴标签更实用。"},"move":[],"machines":"","ref":"NHS · 均衡膳食","refUrl":"https://www.nhs.uk/live-well/eat-well/food-guidelines-and-food-labels/the-eatwell-guide/","series":6,"tags":"外食和标签 平时吃外卖，怎么点？ 饮食 早餐 午餐 晚餐 外卖 点单 烧烤 食堂 标签"},{"id":"club-07-3","s":"营养","lv":1,"t":"一瓶 500 毫升，标的糖只有 4 克？","b":"先看列头。假设饮料每 100 毫升含糖 4 克，喝完整瓶 500 毫升就是 20 克。若只标碳水化合物，不能把整行直接当成糖。","p":["找单位","算实际喝了几份","按同样容量比较"],"m":"","q":{"a":"每 100 毫升含糖 4 克，喝 250 毫升是多少？","o":["10 克","4 克","20 克"],"i":0,"w":"250 毫升相当于 2.5 份，乘以 4 得 10 克。"},"move":[],"machines":"","ref":"FDA · 看懂份量和营养标签","refUrl":"https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label","series":6,"tags":"外食和标签 平时吃外卖，怎么点？ 饮食 早餐 午餐 晚餐 外卖 点单 烧烤 食堂 标签"},{"id":"club-07-4","s":"营养","lv":2,"t":"挑酸奶，别只看正面大字","b":"甲每 100 克含蛋白质 4 克，一杯 200 克。乙每 100 克含 6 克，一杯 100 克。按整杯算，甲是 8 克，乙是 6 克。","p":["先统一比较单位","再看实际吃多少","还要看配料和过敏原"],"m":"","q":{"a":"哪一杯提供的蛋白质更多？","o":["甲整杯","乙整杯","两杯一样多"],"i":0,"w":"浓度高和整杯总量高是两个问题。"},"move":[],"machines":"","ref":"FDA · 看懂份量和营养标签","refUrl":"https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label","series":6,"tags":"外食和标签 平时吃外卖，怎么点？ 饮食 早餐 午餐 晚餐 外卖 点单 烧烤 食堂 标签"},{"id":"club-07-5","s":"营养","lv":2,"t":"不吃肉，食堂里怎么拼一餐？","b":"可以选米饭配豆腐、毛豆和两种蔬菜。蛋奶素可按偏好加鸡蛋或奶。纯素饮食要单独确认可靠的维生素 B12 来源。","p":["豆制品做主菜","选强化食品先看标签","营养缺口请专业人员评估"],"m":"","q":{"a":"纯素者挑豆奶，想确认 B12 看哪里？","o":["营养标签和强化说明","只看包装颜色","只看无糖字样"],"i":0,"w":"普通豆奶不一定强化了维生素 B12。"},"move":[],"machines":"","ref":"NHS · 纯素膳食","refUrl":"https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/","series":6,"tags":"外食和标签 平时吃外卖，怎么点？ 饮食 早餐 午餐 晚餐 外卖 点单 烧烤 食堂 标签"},{"id":"club-08-1","s":"拳击","lv":1,"t":"第一轮只练停得住","b":"找一块周围没人穿行的空地，按教练示范的站架做小步前后移动。给自己一个“停”的口令，看能否原地稳住，不需要多补一步。","p":["先慢后快","保持双脚间距","不对着玻璃出拳"],"m":"","q":{"a":"停下还要追一步才能站稳，先调什么？","o":["缩小步幅并放慢","同时加拳速","把两脚并在一起"],"i":0,"w":"停得住，才方便接下一次移动。"},"move":[56],"machines":"基础站架与滑步 徒手","ref":"England Boxing · 空击训练","refUrl":"https://www.englandboxing.org/news_articles/shadow-boxing-drills-with-mick-driscoll/","series":7,"tags":"拳击基础 刚开始练拳，先学哪一步？ 拳击 空击 脚步 刺拳 沙袋 沙包 护手"},{"id":"club-08-2","s":"拳击","lv":1,"t":"只打一记刺拳，另一只手去哪？","b":"先慢做一拳，观察另一只手有没有跟着掉到胸口。把这轮目标定成“打出去能收回来，另一只手还在保护位置”。","p":["眼睛看前方","不把肘甩到锁死","收回后再开始下一次"],"m":"","q":{"a":"练刺拳时，最容易忽略哪只手？","o":["没有出拳的那只手","拿计时器的手","教练的手"],"i":0,"w":"单拳练习也要检查对侧手是否留在保护位。"},"move":[57],"machines":"刺拳空击 徒手","ref":"England Boxing · 空击训练","refUrl":"https://www.englandboxing.org/news_articles/shadow-boxing-drills-with-mick-driscoll/","series":7,"tags":"拳击基础 刚开始练拳，先学哪一步？ 拳击 空击 脚步 刺拳 沙袋 沙包 护手"},{"id":"club-08-3","s":"拳击","lv":1,"t":"一二直拳总是越打越急","b":"先把一组拆成前手、后手、回站架三个节拍。慢到能说出每一步，再去掉中间的停顿。只做非接触空击。","p":["肩膀放松","轻呼气","最后回到能移动的位置"],"m":"","q":{"a":"加速以后手总收不回来怎么办？","o":["拆回慢节拍","继续加拳数","把回防放到下一轮"],"i":0,"w":"能完整复位再连贯，比单看出拳速度更好检查。"},"move":[58],"machines":"一二直拳空击 徒手","ref":"England Boxing · 空击训练","refUrl":"https://www.englandboxing.org/news_articles/shadow-boxing-drills-with-mick-driscoll/","series":7,"tags":"拳击基础 刚开始练拳，先学哪一步？ 拳击 空击 脚步 刺拳 沙袋 沙包 护手"},{"id":"club-08-4","s":"拳击","lv":2,"t":"沙袋摆回来的时候，人往哪走？","b":"新手先在教练确认吊挂、护具和空间后做轻触。袋子摆动大就停下，退到摆动范围之外，等待稳定。人多时换空击。","p":["先看身后和临近沙袋","不追着摆动的袋子打","不从两袋之间穿行"],"m":"","q":{"a":"旁边有人进入练习范围怎么办？","o":["停下并确认空间","换角度继续重击","提醒一句后照打"],"i":0,"w":"人和沙袋都在移动，先停下才能重新确认范围。"},"move":[59],"machines":"沙袋轻触练习 西北沙袋","ref":"England Boxing · 空击训练","refUrl":"https://www.englandboxing.org/news_articles/shadow-boxing-drills-with-mick-driscoll/","series":7,"tags":"拳击基础 刚开始练拳，先学哪一步？ 拳击 空击 脚步 刺拳 沙袋 沙包 护手"},{"id":"club-08-5","s":"拳击","lv":2,"t":"碰到头后感觉还行，能接着练吗？","b":"头部受到冲击后，若有头痛、恶心、眩晕、记忆异常等，立即离场并尽快接受医疗评估。怀疑脑震荡当天不能回练，恢复需医疗人员许可。","p":["告知在场人员","不要独自驾车","抽搐、难唤醒或反复呕吐等立即拨 120"],"m":"","q":{"a":"头晕短暂缓解后，当天能继续吗？","o":["不能，先接受评估","只打轻拳就行","戴头盔就可以"],"i":0,"w":"症状可能迟后出现，现场自我感觉不能排除脑震荡。"},"move":[],"machines":"","ref":"CDC · 疑似脑震荡的处理","refUrl":"https://www.cdc.gov/heads-up/response/index.html","series":7,"tags":"拳击基础 刚开始练拳，先学哪一步？ 拳击 空击 脚步 刺拳 沙袋 沙包 护手"},{"id":"club-09-1","s":"解剖","lv":1,"t":"高位下拉，前臂先累怎么办？","b":"手指要握住把手，肘也要弯曲，手臂参与很正常。先减轻一点，观察肘是否能沿身体两侧向下移动，躯干有没有大幅后倒。","p":["握稳但别死攥","保持手腕自然","不向颈后硬拉"],"m":"","q":{"a":"手臂参与就代表背部没练到吗？","o":["不能这样判断","一定是握距太小","一定是负重太轻"],"i":0,"w":"一个拉的动作有多个关节和肌群协同参与。"},"move":[35,30],"machines":"高位下拉 10 八站龙门架 坐姿绳索划船 10 八站龙门架","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":8,"tags":"动作与发力 练背手臂先累，哪里要改？ 发力感 找不到感觉 手臂酸 代偿 练背 肩颈"},{"id":"club-09-2","s":"解剖","lv":1,"t":"深蹲和髋铰链，差别在哪儿？","b":"用徒手动作比较。蹲下时髋和膝一起弯，身体整体降低。髋铰链时膝略弯，臀部向后移，躯干随髋前倾，背部保持稳定。","p":["先徒手练","感受脚掌仍踩实","不用追求手指摸地"],"m":"","q":{"a":"学髋铰链时最该留意什么？","o":["髋是否向后移动","手能否摸到鞋尖","膝能否完全锁死"],"i":0,"w":"髋部折叠是这项动作的重点，手到哪里因人而异。"},"move":[11,12,2],"machines":"徒手髋铰链 徒手 哑铃罗马尼亚硬拉 哑铃 徒手深蹲 徒手","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":8,"tags":"动作与发力 练背手臂先累，哪里要改？ 发力感 找不到感觉 手臂酸 代偿 练背 肩颈"},{"id":"club-09-3","s":"解剖","lv":1,"t":"臀桥顶得越高，臀部练得越好？","b":"上抬到肩、髋、膝大致成线且躯干可控就能停。再往上如果只剩腰在拱，先缩小幅度，找回臀部收紧、肋骨稳定的位置。","p":["脚掌踩实","呼气上抬","慢慢落下"],"m":"","q":{"a":"顶端主要靠腰拱起来怎么办？","o":["减少上抬幅度","继续追求高度","立刻加杠铃片"],"i":0,"w":"超过能控制的髋伸范围，额外的动作可能来自腰部。"},"move":[14,15],"machines":"自重臀桥 徒手 挂片臀推 21 臀推机","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":8,"tags":"动作与发力 练背手臂先累，哪里要改？ 发力感 找不到感觉 手臂酸 代偿 练背 肩颈"},{"id":"club-09-4","s":"解剖","lv":2,"t":"侧平举时肩膀总往耳朵跑","b":"肩胛会自然转动，不用硬把肩膀压住。先换轻一点的重量，手肘微弯，在能控制、无痛的幅度内抬起，观察躯干是否跟着摇。","p":["不借腿弹起","回程慢放","出现肩痛就停"],"m":"","q":{"a":"哪项更适合当作一组的标准？","o":["无痛且能控制回程","每次一定超过肩高","完全不许肩胛移动"],"i":0,"w":"动作范围以自身控制能力和舒适度为前提。"},"move":[39,40],"machines":"器械侧平举 09 侧平举 哑铃侧平举 哑铃","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":8,"tags":"动作与发力 练背手臂先累，哪里要改？ 发力感 找不到感觉 手臂酸 代偿 练背 肩颈"},{"id":"club-09-5","s":"解剖","lv":2,"t":"死虫式做到一半，腰开始拱","b":"先只移动一条腿，手臂留在原位。慢慢把脚跟向地面靠近，在腰背位置明显改变前返回。熟练后再配对侧手臂。","p":["动作时保持呼吸","先缩短伸腿距离","换侧保持同样节奏"],"m":"","q":{"a":"腿伸直时躯干失去控制，先怎么改？","o":["屈膝并缩小活动范围","迅速把两腿伸直","全程屏住呼吸"],"i":0,"w":"缩短力臂可以降低控制躯干的难度。"},"move":[48,49],"machines":"死虫式 徒手 鸟狗式 徒手","ref":"ACE · 训练动作图解","refUrl":"https://www.acefitness.org/resources/everyone/exercise-library/","series":8,"tags":"动作与发力 练背手臂先累，哪里要改？ 发力感 找不到感觉 手臂酸 代偿 练背 肩颈"},{"id":"club-10-1","s":"健身","lv":1,"t":"力量区不熟，怎么请人帮忙？","b":"可以把需求说得很具体。“能帮我看一下座椅和插销吗？我想自己做一组，请先用语言提示。”如果不希望被触碰，随时可以说出来。","p":["先问一个问题","先听提示再自己试","任何不舒服都可以暂停"],"m":"","q":{"a":"只想要口头提示，怎么表达最清楚？","o":["请先讲给我听，我自己试","只问这台机器重不重","不说需求硬做一组"],"i":0,"w":"明确想要的帮助方式，能让双方都清楚练习边界。"},"move":[20,23,31],"machines":"墙面俯卧撑 徒手 坐姿推胸 05 平推胸 分动划船 11 分动划艇拉背","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":9,"tags":"女生初练 第一次进力量区，从哪开始？ 女生 女性 经期 生理期 练臀 尴尬 隐私"},{"id":"club-10-2","s":"健身","lv":1,"t":"器械调到最小还是不合身","b":"坐直后脚悬空、把手够不到，或关节和转轴对不上时，先别勉强。让教练看一眼。仍不合适就换固定墙面的俯卧撑、坐站等可调难度的动作。","p":["不垫松散物品","看能否安全进出","不用别人的座椅档位当标准"],"m":"","q":{"a":"座椅到头仍够不到把手怎么办？","o":["换适合身材的动作","坐到座椅最边缘借力","让同伴拉住身体完成"],"i":0,"w":"器械有适配范围，换动作往往更简单。"},"move":[20,1],"machines":"墙面俯卧撑 徒手 箱式深蹲 长凳","ref":"Mayo Clinic · 力量练习技术","refUrl":"https://www.mayoclinic.org/healthy-lifestyle/fitness/in-depth/weight-training/art-20045842","series":9,"tags":"女生初练 第一次进力量区，从哪开始？ 女生 女性 经期 生理期 练臀 尴尬 隐私"},{"id":"club-10-3","s":"健身","lv":1,"t":"目标是练臀，为什么还排上肢？","b":"可以把想进步的臀部动作放在热身之后，再保留推、拉和下肢其他动作。这样既能把精力给重点，也能覆盖搬东西、起身等不同任务。","p":["主项放在精神好时","保留上肢推拉","看全周安排"],"m":"","q":{"a":"哪种排法同时兼顾练臀和上肢？","o":["臀桥、推胸、划船","臀桥、臀推、外展","深蹲、倒蹬、腿屈伸"],"i":0,"w":"第一组搭配同时有髋伸、上肢推和上肢拉。它只是组合示例。"},"move":[14,23,31],"machines":"自重臀桥 徒手 坐姿推胸 05 平推胸 分动划船 11 分动划艇拉背","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":9,"tags":"女生初练 第一次进力量区，从哪开始？ 女生 女性 经期 生理期 练臀 尴尬 隐私"},{"id":"club-10-4","s":"健身","lv":2,"t":"生理期到了，一定要改课表吗？","b":"先看当天的感受。轻微不适时可选舒适的散步，也可以休息。若疼痛剧烈、明显重于平时或影响日常生活，请及时就医。","p":["记录自己的症状","不按日历强行加减重量","不舒服就停下"],"m":"","q":{"a":"经期安排主要参考什么？","o":["自己的症状和活动耐受","同伴的训练重量","统一按日期减半"],"i":0,"w":"不同人、不同周期感受都有差别。"},"move":[53],"machines":"平地快走 徒手","ref":"NHS · 经期不适","refUrl":"https://www.nhs.uk/symptoms/period-pain/","series":9,"tags":"女生初练 第一次进力量区，从哪开始？ 女生 女性 经期 生理期 练臀 尴尬 隐私"},{"id":"club-10-5","s":"健身","lv":2,"t":"不拍身材照，怎么知道有进步？","b":"给自己一个独立完成的小目标。例如第一次要教练调器械，第三次能自己设好 11 号并做完一组。记录技能和信心，不用把体型照片发给别人。","p":["记下第一次独立操作","观察同重动作是否更稳","拍摄时避开其他会员"],"m":"","q":{"a":"哪项能记录独立训练能力？","o":["独自调好器械并稳定完成","拍照得到的点赞数","训练服的尺码"],"i":0,"w":"能独立完成一个环节，本身就值得记下来。"},"move":[31],"machines":"分动划船 11 分动划艇拉背","ref":"ACSM · 2026 抗阻训练建议","refUrl":"https://acsm.org/resistance-training-guidelines-update-2026/","series":9,"tags":"女生初练 第一次进力量区，从哪开始？ 女生 女性 经期 生理期 练臀 尴尬 隐私"},{"id":"club-11-1","s":"健身","lv":1,"t":"坐班一天，十分钟也算吗？","b":"把步行拆到通勤、午休和晚饭后。健康成人如果有三段各 10 分钟达到中等强度，当天就是 30 分钟。慢走也能帮助打断久坐。","p":["先给自己定一个起身提示","记录实际活动时长","强度逐步提高"],"m":"","q":{"a":"三段各 10 分钟中等强度活动怎么记？","o":["共 30 分钟","只算最后一段","不连续就不算"],"i":0,"w":"活动可以分段累计，不需要一次完成。"},"move":[53],"machines":"平地快走 徒手","ref":"CDC · 成年人每周身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/adults.html","series":10,"tags":"久坐与长辈 坐得久、年纪大，怎么开始动？ 老人 父母 中老年 退休 65岁 坐班 平衡"},{"id":"club-11-2","s":"健身","lv":1,"t":"父母每天走路，还差哪一块？","b":"对 65 岁及以上成人，除了适合自己的有氧活动，也应考虑肌力和平衡。走路已有习惯时，可和专业人员讨论加坐站和有支撑的平衡练习。","p":["先确认日常站立是否稳定","从熟悉动作起步","有跌倒史先评估"],"m":"","q":{"a":"已有规律步行，还应留意哪两类？","o":["肌力与平衡","只看配速与公里数","只看步数与出汗量"],"i":0,"w":"不同能力都关系到日常独立活动。"},"move":[53,1],"machines":"平地快走 徒手 箱式深蹲 长凳","ref":"CDC · 65 岁及以上成人身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/older-adults.html","series":10,"tags":"久坐与长辈 坐得久、年纪大，怎么开始动？ 老人 父母 中老年 退休 65岁 坐班 平衡"},{"id":"club-11-3","s":"健身","lv":1,"t":"起身时，先找一把合适的椅子","b":"选坚固、无轮、不会滑动的椅子，脚掌能平放。上身略微前倾，慢慢站起，站稳后再缓慢坐下。需要借力或有不稳时请人协助评估。","p":["椅子不晃","地面无杂物","先确保能稳稳坐回"],"m":"","q":{"a":"哪把椅子适合练坐站？","o":["稳固且脚能踩地的椅子","带轮转椅","太低的软沙发"],"i":0,"w":"椅子稳定、高度合适，才能把注意力放在起身和坐回。"},"move":[1],"machines":"箱式深蹲 长凳","ref":"NHS · 坐站与支撑练习","refUrl":"https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/","series":10,"tags":"久坐与长辈 坐得久、年纪大，怎么开始动？ 老人 父母 中老年 退休 65岁 坐班 平衡"},{"id":"club-11-4","s":"健身","lv":2,"t":"练提踵，扶着东西算偷懒吗？","b":"先站在稳固支撑旁，轻扶后慢慢抬起双脚脚跟，再受控落下。如果平衡让人担心，保留支撑，别为了加难度去闭眼。","p":["先从双脚开始","不站在台阶边沿","出现眩晕立刻停止"],"m":"","q":{"a":"为什么可以扶稳固支撑？","o":["便于专注脚跟升降","这样就可以随便加重量","这样可以闭眼练"],"i":0,"w":"提踵的目标是练小腿，不必同时挑战平衡极限。"},"move":[18],"machines":"站姿提踵 徒手","ref":"NHS · 坐站与支撑练习","refUrl":"https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/","series":10,"tags":"久坐与长辈 坐得久、年纪大，怎么开始动？ 老人 父母 中老年 退休 65岁 坐班 平衡"},{"id":"club-11-5","s":"健身","lv":2,"t":"墙面俯卧撑太难，怎么变容易？","b":"面对固定墙面，手掌约在胸前高度。脚向墙靠近一些，双手推墙、身体整体移动。先从小幅度试，场地应防滑。","p":["不扶玻璃或活动门","手腕和肩膀舒适","推离墙时呼气"],"m":"","q":{"a":"想先降低难度，脚放哪里？","o":["向墙靠近一些","离墙更远","站在不稳的软垫上"],"i":0,"w":"身体更接近竖直，手臂需要支撑的负荷通常更小。"},"move":[20],"machines":"墙面俯卧撑 徒手","ref":"NHS · 坐站与支撑练习","refUrl":"https://www.nhs.uk/live-well/exercise/strength-and-flexibility-exercises/strength-exercises/","series":10,"tags":"久坐与长辈 坐得久、年纪大，怎么开始动？ 老人 父母 中老年 退休 65岁 坐班 平衡"},{"id":"club-12-1","s":"儿童","lv":1,"t":"孩子的活动时间，只算上课吗？","b":"以 6 至 17 岁为例，日常步行、课间跑跳、体育课和课后玩耍都可能贡献活动量。可以用一天累计约一小时中高强度活动作安排参考。","p":["看实际动了多久","把有趣的活动排在前面","年龄更小时另按分龄建议"],"m":"","q":{"a":"课间跑跳符合强度要求，能算进当天活动吗？","o":["能，按实际活动时间算","只有体育课才算","只有戴手表才算"],"i":0,"w":"孩子的活动可以来自不同场景。"},"move":[],"machines":"","ref":"CDC · 儿童青少年身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/children.html","series":11,"tags":"亲子运动 想和孩子一起运动，练什么好？ 儿童 少儿 亲子 家长 青少年 小孩"},{"id":"club-12-2","s":"儿童","lv":1,"t":"在家玩“红灯停”，练的是什么？","b":"腾出一块平整、防滑、没有家具尖角的空间。家长说绿灯，孩子小步走；说红灯，孩子站稳。熟悉后交换角色，让孩子发口令。","p":["先走再考虑加快","不设淘汰惩罚","孩子觉得累就结束"],"m":"","q":{"a":"想增加趣味，先改什么？","o":["交换发口令的人","把场地换到楼梯口","输的人做惩罚训练"],"i":0,"w":"换角色能增加参与感，无需提高冲撞风险。"},"move":[],"machines":"","ref":"CDC · 儿童青少年身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/children.html","series":11,"tags":"亲子运动 想和孩子一起运动，练什么好？ 儿童 少儿 亲子 家长 青少年 小孩"},{"id":"club-12-3","s":"儿童","lv":1,"t":"孩子想学深蹲，要先买哑铃吗？","b":"先请有青少年带练经验的人看徒手动作。能听懂指令、稳定控制、主动说出不适，再讨论是否需要增加阻力。成人自动课表不适用于孩子。","p":["看动作和理解能力","全程有合适监督","不测最大重量"],"m":"","q":{"a":"孩子第一次练，先看哪一点？","o":["能否理解并控制动作","能举起成人几成重量","能不能练到力竭"],"i":0,"w":"学习动作和安全习惯优先于重量。"},"move":[],"machines":"","ref":"美国儿科学会 · 青少年力量练习","refUrl":"https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx","series":11,"tags":"亲子运动 想和孩子一起运动，练什么好？ 儿童 少儿 亲子 家长 青少年 小孩"},{"id":"club-12-4","s":"儿童","lv":2,"t":"孩子不想练时，怎样给选择？","b":"把“今天必须跑完”改成“今天想散步找三种颜色，还是在空地玩接球？”给两个都适合的选择，先问孩子今天有没有不舒服。","p":["一起定规则","夸具体努力","避免用体重和同伴比较"],"m":"","q":{"a":"哪句话更具体？","o":["刚才你停下时站得很稳","你怎么又比别人慢","瘦一点就能赢"],"i":0,"w":"指出孩子做到了什么，比拿身材评判更容易理解。"},"move":[],"machines":"","ref":"CDC · 儿童青少年身体活动","refUrl":"https://www.cdc.gov/physical-activity-basics/guidelines/children.html","series":11,"tags":"亲子运动 想和孩子一起运动，练什么好？ 儿童 少儿 亲子 家长 青少年 小孩"},{"id":"club-12-5","s":"儿童","lv":2,"t":"家长训练时，孩子能在旁边玩吗？","b":"运行中的跑步机后方、杠铃片附近和沙袋摆动区都不适合作为玩耍区。先确认场馆接待规则和看护安排。没有安全条件就改到合适的活动场地。","p":["不让孩子独自试成人机器","指定能专心看护的大人","不默认教练可以兼顾托管"],"m":"","q":{"a":"家长要做负重训练，先安排什么？","o":["安全场地与专人看护","让孩子站在配重旁等","让孩子在跑带后面玩"],"i":0,"w":"训练者未必能同时看清孩子和器械，先把两件事分开。"},"move":[],"machines":"","ref":"美国儿科学会 · 青少年力量练习","refUrl":"https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx","series":11,"tags":"亲子运动 想和孩子一起运动，练什么好？ 儿童 少儿 亲子 家长 青少年 小孩"}]);
+window.VER={v:"会员版 2.0",d:"2026-12-28"};
+window.UPDLOG.unshift({d:"2026-12-28",t:"12 个馆内专题 · 60 张情境卡",b:"支持四周复评、分化训练、动作示范和逐题解析。更新 16 张旧卡，保留笔记和进度。"});
 </script><script>
 /* 四课学习中心 · 引擎 */
 (function () {
@@ -1390,11 +1465,11 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
     if (EVID[c.id]) return EVID[c.id];
     return ["B", ""];
   }
-  function evHtml(c) {
+  function evHtml(c) { if(c.refUrl)return '<span class="ev eB">馆内实用</span>';
     var e = evOf(c);
     return '<span class="ev e' + e[0] + '" data-tip="' + esc(e[1] || "未标注依据") + '">证据 ' + e[0] + "</span>";
   }
-  function evNote(c) {
+  function evNote(c) { if(c.refUrl)return ref31(c);
     var e = evOf(c);
     return '<div class="ev-note"><b>依据</b>　' + esc(e[1] || "未标注") +
       '　<span class="dim2">编辑分级，详见资料来源</span></div>';
@@ -1499,7 +1574,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
   }
 
   /* ---------- 会话 ---------- */
-  var view = "home";
+  var view = "topics";
   var sess = null;
   var filters = { q: "", sub: "all", state: "all", age: "all" };
   var openId = null;
@@ -1575,7 +1650,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
     sess.i++;
     sess.answered = false; sess.picked = -1;
     if (sess.i >= sess.items.length) { sess.done = true; render(); return; }
-    sess.stage = sess.items[sess.i].type === "new" ? "read" : "quiz";
+    sess.stage = sess.series!=null||sess.items[sess.i].type === "new" ? "read" : "quiz";
     render();
     window.scrollTo({ top: 0, behavior: "smooth" });
   }
@@ -1598,6 +1673,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
   function render() {
     app = document.getElementById("app");
     if (view === "study" && sess) app.innerHTML = sess.done ? viewDone() : viewStudy();
+    else if(view==="topics") app.innerHTML=browse31();
     else if (view === "lib") app.innerHTML = viewLib();
     else if (view === "skim") app.innerHTML = viewSkim();
     else if (view === "tools") app.innerHTML = viewTools();
@@ -1710,7 +1786,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
       html += '<div class="body">' + esc(c.b) + "</div>";
       html += '<ul class="pts">' + c.p.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>";
       if (c.m) html += '<div class="mis"><b>常见误区　</b>' + esc(c.m) + "</div>";
-      html += egHtml(c);
+      html += egHtml(c)+details31(c)+(c.refUrl?ref31(c):"");
       html += '<div class="q-wrap"><button class="btn primary wide" data-act="toquiz">读完，做 1 道自测 →</button>' +
         '<div class="hint">先试着用自己的话复述上面的要点，再点按钮。</div></div>';
       html += "</div>";
@@ -1740,7 +1816,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
       html += '<div class="hint">下次复习：' + (s.due || "—") + "（box " + s.box + "）</div></div>";
       html += '<details class="acc" style="margin-top:10px"><summary>展开完整讲解</summary>' +
         '<div class="body" style="padding:10px 0 0">' + esc(c.b) + "</div>" +
-        '<ul class="pts" style="margin:10px 0 0">' + c.p.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" + egHtml(c) + "</details>";
+        '<ul class="pts" style="margin:10px 0 0">' + c.p.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" + egHtml(c) + details31(c) + "</details>";
     } else {
       html += '<div class="hint">先自己想 5 秒，再选。蒙对了不算会——系统按「答对一次」记，但你可以用笔记写下不确定的地方。</div>';
     }
@@ -1752,19 +1828,20 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
     var ok = sess.results.filter(function (r) { return r.ok; }).length;
     var n = sess.results.length;
     var acc = n ? Math.round(ok / n * 100) : 0;
-    var nd = dueList().length;
+    var nd = CARDS.filter(function(c){var s=S.cards[c.id];return s&&s.box>0&&s.due&&s.due<=addDays(today(),1)}).length;
     var html = '<div class="card done fadein">';
     html += '<div class="done-ring">' + ring(acc, acc + "%", "本次正确率") + "</div>";
     html += '<div class="big">' + (acc >= 80 ? "🎯" : acc >= 50 ? "💪" : "🌱") + "</div>";
     html += '<div class="h1">本次完成 ' + n + " 张</div>";
     html += '<div class="muted">答对 ' + ok + " 张 · 正确率 " + acc + "%</div>";
     html += '<div class="hr"></div>';
-    html += '<div class="muted" style="font-size:13.5px">明日到期复习约 ' + nd + " 张。间隔重复的意义在于：忘了不要紧，它还会回来。</div>";
+    html += '<div class="muted" style="font-size:13.5px">截至明日待复习约 ' + nd + " 张。间隔重复的意义在于：忘了不要紧，它还会回来。</div>";
     html += '<div class="stat" style="max-width:420px;margin:18px auto 0">' +
       '<div><div class="k">连续打卡</div><div class="v">' + (S.streak.days || 0) + "</div></div>" +
       '<div><div class="k">已掌握</div><div class="v">' + mastery(null).m + "</div></div>" +
       '<div><div class="k">今日总学</div><div class="v">' + todayStat().n + "</div></div>" +
       '<div><div class="k">正确率</div><div class="v">' + todayStat().acc + "%</div></div></div>";
+    if(sess.series!=null){html+='<button class="btn primary wide" data-act="topic" data-idx="'+((sess.series+1)%themes31.length)+'">下个专题 · '+themes31[(sess.series+1)%themes31.length].name+'</button><button class="btn wide" data-act="topicindex">回到全部专题</button>';}
     html += restTip();
     html += '<div style="margin-top:22px;display:flex;gap:10px;justify-content:center;flex-wrap:wrap">' +
       '<button class="btn primary" data-act="more">还有劲？再学 5 张 →</button>' +
@@ -1774,6 +1851,81 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
     html += "</div>";
     return html;
   }
+
+
+  var themes31=window.MFthemes, topic31=-1, word31='', mark31='全部';
+  function topicHits31(i){return themes31[i].ids.map(function(id){return MAP[id]})}
+  function topicDone31(i){return topicHits31(i).filter(function(c){return S.cards[c.id]&&S.cards[c.id].seen>0}).length}
+  function norm31(x){return String(x||'').toLowerCase().replace(/[\s，。！？、.?！!号]/g,'')}
+  function keys31(c){return [c.t,c.b,c.s,c.m,c.q.a,c.p.join(''),c.tags||'',c.machines||''].join(' ')}
+  function index31(){
+    let q=norm31(word31);
+    if(q){
+      let scores=CARDS.map(c=>{
+        let title=norm31(c.t),tags=norm31(c.tags),text=norm31(keys31(c));
+        let score=title.includes(q)?8:norm31(c.machines).includes(q)?6:tags.includes(q)?4:text.includes(q)?2:0;
+        if(!score&&q.length>3&&c.series!=null){
+          const entry=themes31[c.series], words=entry.keys.split(/\s+/).filter(t=>t.length>=2);
+          if(words.some(t=>q.includes(t)))score=1;
+        }
+        return [c,score];
+      }).filter(r=>r[1]).sort((a,b)=>b[1]-a[1]||Number(b[0].series!=null)-Number(a[0].series!=null));
+      return `<div class="b31spread"><b>找到 ${scores.length} 张卡</b><button data-act="cleartopic">清空</button></div><div class="b31hits">${scores.length?scores.map(([c])=>entry31(c)).join(''):'<p>试试更短的词，比如“漏练”“肩膀”“酸奶”或“划船”。</p>'}</div>`
+    }
+    let grid=themes31.map((t,i)=>{
+      if(mark31!=='全部'&&t.cat!==mark31)return '';
+      let n=topicDone31(i),a=String(i+1).padStart(2,'0');
+      return `<button class="b31tile" data-act="topic" data-idx="${i}"><span class="b31tag">${a}　${t.name}<i>${n} / 5</i></span><b>${t.title}</b><small>${t.sub}</small><div class="b31bar"><span style="width:${n*20}%"></span></div></button>`
+    }).join('');
+    return `<div class="b31chips">${['全部','力量','体能','吃饭','生活'].map(s=>`<button class="${mark31===s?'sel31':''}" data-act="topicfilter" data-f="${s}">${s}</button>`).join('')}</div><div class="b31grid">${grid}</div>`;
+  }
+  function entry31(c,ord){
+    let s=S.cards[c.id]||{},t=c.series==null?c.s:themes31[c.series].name;
+    return `<button data-act="open" data-id="${c.id}" class="b31entry">${ord==null?'':'<i>0'+(ord+1)+'</i>'}<span><b>${esc(c.t)}</b><small>${esc(t)}　·　${s.seen?'已练习':'未练习'}</small></span><em>›</em></button>`
+  }
+  function browse31(){
+    let t=themes31[topic31];
+    if(t){
+      let n=topicDone31(topic31),ids=topicHits31(topic31);
+      return `<section class="b31"><div class="b31spread"><button data-act="topicindex">‹ 全部专题</button><span>${n} / 5 已练习</span></div><div class="b31focus"><div>专题 ${String(topic31+1).padStart(2,'0')}　/　${t.name}</div><h1>${t.title}</h1><p>${t.sub}</p><button class="btn primary" data-act="runtopic" data-idx="${topic31}">${n===5?'重新练这 5 张':n?'继续剩下的 '+(5-n)+' 张':'开始学习 5 张'}　→</button></div><div class="b31hits">${ids.map(entry31).join('')}</div><p>点标题可单独查阅、记笔记。答题后记录进度，错题会排入复习。专题学习会计入今日数据。</p><button class="b31next" data-act="topic" data-idx="${(topic31+1)%themes31.length}">下个专题　${themes31[(topic31+1)%themes31.length].name}　→</button></section>`
+    }
+    let count=themes31.reduce((sum,t,i)=>sum+topicDone31(i),0);
+    return `<section class="b31"><div class="b31spread"><span>魔方健身　/　馆内问答</span><span>${count} / 60 已练习</span></div><h1>你想先解决哪件事？</h1><label class="b31search"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="M15 15l6 6"/></svg><input type="search" id="search31" aria-label="搜索全部知识卡" value="${esc(word31)}" placeholder="搜全部 ${CARDS.length} 张卡，试试“练背”"></label><div id="index31">${index31()}</div></section>`
+  }
+  function openTopic31(i){
+    if(!themes31[i])i=-1;topic31=i;openId=null;view="topics";render();window.scrollTo(0,0)
+  }
+  function runTopic31(i){
+    let all=topicHits31(i),left=all.filter(c=>!(S.cards[c.id]&&S.cards[c.id].seen));
+    let items=(left.length?left:all).map(c=>({id:c.id,type:S.cards[c.id]&&S.cards[c.id].box?'rev':'new'}));
+    sess={items:items,i:0,answered:false,picked:-1,stage:'read',results:[],series:i};
+    view='study';render();window.scrollTo(0,0);
+  }
+  function details31(c){
+    if(!c.refUrl)return '';
+    let moves=(c.move||[]).map(i=>{
+      let m=window.MFactions[i-1];
+      return `<details class="b31move"><summary>${esc(m[0])}　·　${esc(m[2])}</summary><ol>${m.slice(5,8).map(s=>'<li>'+esc(s)+'</li>').join('')}</ol><small>留意　${esc(m[8])}</small><br><button type="button" class="animBtn" data-demo="${i}">▶ 看动作示范</button></details>`
+    }).join('');
+    return moves?'<div class="b31ex">关联动作　·　按现场铭牌核对</div>'+moves:'';
+  }
+  function ref31(c){return '<div class="b31ref">延伸阅读　<a href="'+esc(c.refUrl)+'" target="_blank" rel="noopener noreferrer">'+esc(c.ref)+' ↗</a><br>本馆编写的情境练习。示例中的档位、次数和食物份量可按个人情况调整。</div>'}
+  window.mfTopic=openTopic31;
+  window.mfRelated=function(i){
+    let seen=new Set(),li=[];
+    CARDS.forEach(c=>{if(c.series==null||seen.has(c.series)||!(c.move||[]).includes(i))return;seen.add(c.series);li.push('<button data-m="lesson:'+c.series+'" class="b31next">'+esc(themes31[c.series].title)+'　→</button>')});
+    return li.length?'<div class="mp"><h2>相关专题</h2>'+li.slice(0,3).join('')+'</div>':'';
+  };
+  document.addEventListener('input',function(e){if(e.target.id==='search31'){word31=e.target.value;document.getElementById('index31').innerHTML=index31()}});
+  document.addEventListener('click',function(e){
+    let el=e.target.closest('[data-act]');if(!el)return;
+    let k=el.dataset.act,i=Number(el.dataset.idx);
+    if(k==='topic')openTopic31(i);
+    if(k==='topicindex')openTopic31(-1);
+    if(k==='runtopic')runTopic31(i);
+    if(k==='topicfilter'){mark31=el.dataset.f;document.getElementById('index31').innerHTML=index31()}
+    if(k==='cleartopic'){word31='';document.getElementById('search31').value='';document.getElementById('index31').innerHTML=index31()}
+  });
 
   function viewLib() {
     var list = CARDS.filter(function (c) {
@@ -1786,7 +1938,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
       if (filters.state === "mastered" && !(box >= 3)) return false;
       if (filters.q) {
         var q = filters.q.toLowerCase();
-        var hay = (c.t + c.b + c.p.join("") + c.s + (s && s.note ? s.note : "")).toLowerCase();
+        var hay = (c.t + c.b + c.p.join("") + c.s + (c.tags||"") + (c.machines||"") + (s && s.note ? s.note : "")).toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
       return true;
@@ -2144,11 +2296,11 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
       '<div class="body" style="padding:0">' + esc(c.b) + "</div>" +
       '<ul class="pts" style="margin:12px 0 0">' + c.p.map(function (x) { return "<li>" + esc(x) + "</li>"; }).join("") + "</ul>" +
       (c.m ? '<div class="mis"><b>常见误区　</b>' + esc(c.m) + "</div>" : "") +
-      egHtml(c) +
+      egHtml(c) + details31(c) +
       '<div class="hr"></div><div class="q-ask">自测</div><div class="muted" style="font-size:14px">' +
       esc(c.q.a) + "</div>" +
-      '<div style="margin-top:8px;font-size:13.5px;color:var(--ok)">答案：' + "ABC"[c.q.i] + ". " + esc(c.q.o[c.q.i]) + "</div>" +
-      '<div class="muted" style="font-size:13px;margin-top:4px">' + esc(c.q.w) + "</div>" +
+      c.q.o.map(function(v,i){return '<div style="margin:6px 0">'+ 'ABC'[i]+'　'+esc(v)+'</div>'}).join('') +
+      '<details class="b31test"><summary>查看答案与解析</summary><p>'+ 'ABC'[c.q.i]+'　'+esc(c.q.o[c.q.i])+'</p>'+esc(c.q.w)+'</details>'+
       evNote(c) +
       '<div class="hr"></div><div class="h2" style="font-size:14px">我的笔记</div>' +
       '<textarea id="note" placeholder="写下你的理解、疑问、自己的例子…">' + esc(s.note || "") + "</textarea>" +
@@ -2190,7 +2342,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
         function dat(x){return typeof x==='string'&&/^\d{4}-\d\d-\d\d$/.test(x)?x:null}
         CARDS.forEach(function(c){var a=s.cards[c.id];if(a&&typeof a==='object')clean.cards[c.id]={box:Math.min(6,int(a.box)),due:dat(a.due),last:dat(a.last),seen:int(a.seen),ok:int(a.ok),bad:int(a.bad),lapses:int(a.lapses),note:String(a.note||'')};});
         clean.created=dat(s.created)||today();
-        if(s.settings)clean.settings.newPerDay=Math.max(1,Math.min(30,int(s.settings.newPerDay)||3));
+        if(s.settings)clean.settings.newPerDay=Math.max(1,Math.min(999,int(s.settings.newPerDay)||3));
         if(s.streak)clean.streak={days:int(s.streak.days),last:dat(s.streak.last)||''};
         Object.keys(s.log||{}).forEach(function(k){if(dat(k)){var a=s.log[k];clean.log[k]={new:int(a.new),rev:int(a.rev),ok:int(a.ok),bad:int(a.bad)};}});
         if(!confirm('要用这份备份替换本机学习记录吗？'))return;
@@ -2234,7 +2386,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
         S = blankState(); save(); render(); toast("已清空");
       }
     } else if (act === "tab") {
-      var v = el.getAttribute("data-tab");
+      var v = el.getAttribute("data-tab"); if(v==="topics"){word31="";mark31="全部";openTopic31(-1);return;} window.scrollTo(0,0);
       if (v === "study" && (!sess || sess.done)) { sess = null; startSession("day"); return; }
       view = v; render();
     }
@@ -2253,7 +2405,7 @@ window.UPDLOG=[{d:"2026-12-28",t:"魔方健身会员训练手册",b:"新增四�
     if (e.target.id === "imp" && e.target.files && e.target.files[0]) importData(e.target.files[0]);
   });
 
-  document.addEventListener("keydown", function (e) { if(document.getElementById("learn").hidden)return;
+  document.addEventListener("keydown", function (e) { if(document.getElementById("learn").hidden||document.getElementById("motion31").open)return;
     if (openId && e.key === "Escape") { closeSheet(); return; }
     if (view !== "study" || !sess || sess.done) return;
     if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
@@ -2286,17 +2438,19 @@ const btn=(title,action,c='ms')=>`<button class="${c}" data-m="${action}" type="
 const navs=['首页','我的计划','查动作','学知识'];
 $('tabs29').innerHTML='<div>'+navs.map((n,i)=>btn(ico(i)+n,'nav:'+i,'')).join('')+'</div>';
 const source=`<details class="mp"><summary>参考资料与使用边界</summary><p>本馆按成年人一般训练原则编排。问卷用于识别需要先咨询的情况，无法完成医学评估。计划是起点，现场教练可根据动作表现再调整。旧知识卡供延伸阅读，卡中分级为编辑提示。</p>
-<a href="https://csep.ca/wp-content/uploads/2021/05/GAQREFDOC_ENG.pdf">CSEP 运动前筛查参考</a><a href="https://acsm.org/resistance-training-guidelines-update-2026/">ACSM 抗阻训练</a><a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity/">WHO 身体活动</a><a href="https://www.nhc.gov.cn/ylyjs/gzdt/202407/256b4eb8398440a8811344c7be50a333/files/1734003012304_36543.pdf#page=2">中国居民平衡膳食餐盘</a><a href="https://www.acefitness.org/resources/everyone/exercise-library/">ACE 动作示范</a><a href="https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down">AHA 热身和放松</a><a href="https://www.cdc.gov/heads-up/response/index.html">CDC 头部冲击处置</a><a href="https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx">青少年训练</a><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/">NHS 纯素饮食</a><a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/">NIH 运动补剂</a><a href="https://www.englandboxing.org/wp-content/uploads/2026/02/EB_Boxing-Coaching-Handbook-Part-1_09_02_26.pdf">拳击教练手册</a><p>问卷不联网提交，刷新关闭后清空。学习记录与笔记仅存当前浏览器，请勿在笔记中记录病史。资料链接将打开第三方网站。</p></details>`;
+<a href="https://pubmed.ncbi.nlm.nih.gov/38595233/">分化训练研究综述</a><a href="https://www.nhs.uk/live-well/exercise/running-and-aerobic-exercises/how-to-stretch-after-exercising/">NHS 运动后拉伸</a><a href="https://orthoinfo.aaos.org/en/recovery/rotator-cuff-and-shoulder-conditioning-program/">AAOS 肩部练习</a><a href="https://csep.ca/wp-content/uploads/2021/05/GAQREFDOC_ENG.pdf">CSEP 运动前筛查参考</a><a href="https://acsm.org/resistance-training-guidelines-update-2026/">ACSM 抗阻训练</a><a href="https://www.who.int/europe/news-room/fact-sheets/item/physical-activity/">WHO 身体活动</a><a href="https://www.nhc.gov.cn/cms-search/downFiles/bab283a5cf2a4895a90642824f79cb71.pdf#page=2">中国居民平衡膳食餐盘</a><a href="https://www.acefitness.org/resources/everyone/exercise-library/">ACE 动作示范</a><a href="https://www.heart.org/en/healthy-living/exercise-and-physical-activity/fitness-basics/warm-up-cool-down">AHA 热身和放松</a><a href="https://www.cdc.gov/heads-up/response/index.html">CDC 头部冲击处置</a><a href="https://www.healthychildren.org/English/healthy-living/sports/Pages/Strength-Training.aspx">青少年训练</a><a href="https://www.nhs.uk/live-well/eat-well/how-to-eat-a-balanced-diet/the-vegan-diet/">NHS 纯素饮食</a><a href="https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional/">NIH 运动补剂</a><a href="https://www.englandboxing.org/news_articles/shadow-boxing-drills-with-mick-driscoll/">拳击空击练习</a><p>问卷不联网提交，刷新关闭后清空。学习记录与笔记仅存当前浏览器，请勿在笔记中记录病史。资料链接将打开第三方网站。</p></details>`;
 let returnPage=2,page=0,stage=0,A={},plan=null,group='全部',query='',day=0,done={},detail=0,previousY=0;
 const top=()=>window.scrollTo(0,0);
-const home=()=>`<div class="mh"><img src="${$('art').src}" alt="魔方健身馆里，一位会员手持哑铃，另一位在练拳"><div><div class="mk">MOFANG　/　训练手册</div><h1>今天<br><span>练什么？</span></h1><p>每周能来几次，就按你的时间排。</p>${btn((plan?'接着练':'制定四周计划')+ico(4),'nav:1','mb')}</div></div>${prior()}
-<div class="mgrid">${[['查动作','按部位、器械名或编号找，共 '+(M.length-1)+' 个'],['学知识','五门课 · '+window.CARDS.length+' 张卡片，练完学一点']].map(([n,t],j)=>btn(ico(j+2)+'<span><b>'+n+'</b><small>'+t+'</small></span>'+ico(5),'nav:'+(j+2),'mc')).join('')}</div>
+const home=()=>`<div class="mh"><img src="${$('art').src}" alt="魔方健身馆里，一位会员手持哑铃，另一位在练拳"><div><div class="mk">MOFANG　/　训练手册</div><h1>今天<br><span>练什么？</span></h1><p>从热身到拉伸，每四周复评进阶。</p>${btn((plan?'接着练':'制定四周计划')+ico(4),'nav:1','mb')}</div></div>${prior()}
+<div class="mgrid">${[['查动作','按部位、器械名或编号找，共 '+(M.length-1)+' 个'],['学知识','12 个专题 · '+window.CARDS.length+' 张卡片']].map(([n,t],j)=>btn(ico(j+2)+'<span><b>'+n+'</b><small>'+t+'</small></span>'+ico(5),'nav:'+(j+2),'mc')).join('')}</div>
+<div class="mbetween mtitle"><h2>训练问答</h2>${btn('全部专题 →','lesson:-1','ml')}</div>
+<div class="b31mini">${[['器械被占，怎么换？',1],['这一组用多重？',2],['漏练一次要补吗？',3],['外卖怎么点？',6]].map(([label,n])=>btn(label,'lesson:'+n,'')).join('')}</div>
 <div class="mbetween mtitle"><h2>第一次来，先认器械</h2>${btn('全部动作 →','nav:2','ml')}</div>
 <div class="mgrid">${[23,31,4,54].map(row).join('')}</div>
 <div class="mtip"><h2>教练留个小作业</h2><p>把今天坐姿推胸的座椅档位和重量记下来。下次来，先按同一档试一组，再决定要不要加。</p><small>王鑫　·　魔方健身　/　临淄 方正 2009 四楼</small></div>${source}`;
 const levels=['','入门','有基础','熟练'];
 function row(i){let m=M[i];return btn(`<span><b>${m[0]}</b><small>${m[2]}　·　${m[1]}</small></span><i>${levels[m[3]]}</i>${ico(5)}`,'move:'+i,'mrow')}
-function content(i){let m=M[i];return `<ol>${m.slice(5,8).map(x=>'<li>'+x+'</li>').join('')}</ol><p><b>留意　</b>${m[8]}</p>`}
+function content(i){let m=M[i];return `${demo31(i)}<ol>${m.slice(5,8).map(x=>'<li>'+x+'</li>').join('')}</ol><p><b>留意　</b>${m[8]}</p>`}
 const similar=(i,level=3)=>M.map((m,j)=>j).slice(1).filter(j=>i!==j&&M[j][4]===M[i][4]&&+M[j][3]<=level&&(i===29||j!==29));
 const aliases={6:'腿举 蹬腿',7:'哈克',10:'史密斯架',26:'飞鸟 夹胸',30:'拉背 龙门',35:'下拉 龙门',41:'反向蝴蝶',53:'走路',54:'有氧 走路',55:'爬楼',56:'拳击',57:'拳击',58:'拳击',59:'拳击'};
 function results(){
@@ -2304,7 +2458,7 @@ const q=query.toLowerCase().replace(/\s/g,'');let ids=M.map((m,i)=>i).slice(1).f
 let m=M[i];return (group==='全部'||m[1]===group)&&(/^\d{1,2}$/.test(q)?(m[2].split(' ')[0].split('/').includes(q.padStart(2,'0'))):[...m.slice(0,3),m[4],aliases[i]||''].join('').toLowerCase().replace(/\s/g,'').includes(q))});
 let pending={'18':'挂片高拉','22':'腰带深蹲','23':'挂片推胸','32':'白色双把手机'};let notice=Object.keys(pending).find(k=>q&&(k===q||pending[k].includes(q)));$('mlist').innerHTML=`${notice?'<div class="mp">试排 '+notice+' 号 · '+pending[notice]+'，名称或机位仍待核对，暂不编入训练计划。请先看现场铭牌，向教练确认。</div>':''}<small>找到 ${ids.length} 个动作　·　点开查看做法</small><div class="mgrid">${ids.map(row).join('')||'<p>试试“推胸”“龙门架”或编号 10。</p>'}</div>`}
 function library(){
-if(detail){let i=detail,m=M[i],others=similar(i);return `<div class="mcol">${btn(returnPage===0?'‹ 返回首页':'‹ 返回动作列表','backlist','ml')}<div class="mp"><div class="mk">${m[1]}　/　${levels[m[3]]}</div><h1>${m[0]}</h1><p>${m[2]}　·　${m[4]}</p>${content(i)}</div><div class="mtip">${i>=56?'拳击以非接触练习为主。打沙袋先请教练确认护具、吊点和周围空间。':m[3]==3?'仅限掌握技术者，请先确认安全挡位、保护条件与杠铃锁扣。':'先试空载或最低档，动作不顺先调器械。遇到锐痛、眩晕或胸闷立即停下。'}</div>${others.length?'<h2 class="mtitle">同类动作，按经验挑选</h2><div class="mgrid">'+others.map(row).join('')+'</div>':''}${source}</div>`}
+if(detail){let i=detail,m=M[i],others=similar(i);return `<div class="mcol">${btn(returnPage===0?'‹ 返回首页':'‹ 返回动作列表','backlist','ml')}<div class="mp"><div class="mk">${m[1]}　/　${levels[m[3]]}</div><h1>${m[0]}</h1><p>${m[2]}　·　${m[4]}</p>${content(i)}</div><div class="mtip">${i>=56?'拳击以非接触练习为主。打沙袋先请教练确认护具、吊点和周围空间。':m[3]==3?'仅限掌握技术者，请先确认安全挡位、保护条件与杠铃锁扣。':'先试空载或最低档，动作不顺先调器械。遇到锐痛、眩晕或胸闷立即停下。'}</div>${window.mfRelated(i)}${others.length?'<h2 class="mtitle">同类动作，按经验挑选</h2><div class="mgrid">'+others.map(row).join('')+'</div>':''}${source}</div>`}
 return `<div class="mk">02　/　Exercise library</div><h1>动作库</h1><p>北侧 12 台跑步机，东入口 2 台楼梯机。力量器械沿用试排编号，现场以铭牌为准，暂不显示实时占用。</p><input type="search" class="msearch" id="mq" placeholder="试试 背部、蝴蝶机、10" aria-label="按器械、动作或机位搜索"><div class="mbtns">${['全部',...new Set(M.slice(1).map(m=>m[1]))].map(m=>btn(m,'group:'+m,'mchip'+(m===group?' on':''))).join('')}${btn('清空','clear','ml')}</div><div class="mtitle" id="mlist"></div>${source}`}
 const steps=[
 ['今天适合练吗？','先看身体信号。只选符合的一项，有多项时先选排在前面的。',[
@@ -2338,6 +2492,336 @@ function quiz(){let [name,desc,fields]=steps[stage];return `<div class="mcol"><d
 function blocked(msg){return `<div class="mcol"><div class="mp mwarn" role="alert"><h1>${msg[0]}</h1><p>${msg[1]}</p></div>${btn('清空问卷，回首页','exit')}${source}</div>`}
 
 
+M.push(
+ ['扶墙小腿拉伸','拉伸','稳固墙面','1','小腿','双手扶墙，双脚前后分开','后膝保持舒适伸直，后跟踩实，前膝微弯向前移','小腿有轻微牵拉就保持，慢慢回正后换侧','别把后脚跟踮起来'],
+ ['仰卧大腿后侧拉伸','拉伸','垫子','1','腿后','仰卧，一腿屈膝踩地，双手轻托另一侧大腿后方','大腿靠近自己，慢慢伸膝到腿后微紧','保持呼吸，缓慢屈膝放回后换侧','不压膝窝，不强求伸直'],
+ ['肩后侧横拉','拉伸','徒手','1','肩后','站稳或坐稳，一臂横过胸前','另一手扶上臂轻轻靠向身体，肩放松','感觉肩后侧轻微牵拉后保持，放开换侧','不要直接扳肘关节'],
+ ['坐姿开胸','拉伸','稳固长凳','1','胸前','坐稳，脚掌踩地，双臂在身侧','肩膀放松，胸骨轻提，双臂略向后打开','保持自然呼吸，再慢慢回正','不要仰头或靠腰后弯']
+);
+
+let block=1,split='全身基础',book={},priorBook={},explain='',draft=null,lock31=false,timer31=0;
+const splits=['全身基础','三分化 · 推拉腿','五分化 · 胸背腿肩臂','全身巩固'];
+const phase=k=>['熟悉','稳定','尝试进阶','复评'][k-1];
+function records31(raw){
+ let out={};
+ for(let [k,v] of Object.entries(raw||{})){
+  if(!/^[1-4]-[0-4]-\d{1,2}$/.test(k)||!Array.isArray(v)||!Number.isInteger(v[0])||!M[v[0]])continue;
+  const valid=(a,b)=>Number.isFinite(+a)&&+a>=0&&+a<=b&&String(a).length<=7?String(a):'';
+  out[k]=[v[0],valid(v[1],999),valid(v[2],100),valid(v[3],10)]
+ }
+ return out;
+}
+function latest31(id,before){
+ for(let pool of [book,priorBook]){
+  let pos=Object.keys(pool).filter(k=>pool[k][0]===id&&(pool!==book||k<before)&&pool[k][2]).sort().pop();
+  if(pos)return pool[pos]
+ }
+}
+function loghint31(id,key){
+ let past=latest31(id,key);
+ if(!past)return '先记录最后一组。自重或未知配重可空着公斤数。';
+ let [,kg,reps,rir]=past;
+ let last='上次末组　'+(kg?kg+' kg × ':'')+reps+' 次'+(rir!==''?'，余力 '+rir+' 次。':'。');
+ return last+(rir===''?'下次留意动作质量。':+rir<2?'下次可减一档或少做一两次，先找回余力。':+rir>=3?'动作稳定就先在次数区间内尝试多做一次，暂不同时加重量。':'先按原量练稳。')
+}
+function logger31(id,key){
+ if(id>=48)return '';
+ let saved=book[key]||[id,'','',''];
+ return `<details class="log31 noprint"><summary>记末组${saved[2]?' · '+saved[2]+' 次':''}</summary><p>${loghint31(id,key)}</p><div>${['重量 kg','次数','余力次数'].map((n,i)=>`<label>${n}<input type="number" min="${i===1?1:0}" max="${[999,100,10][i]}" step="${i===0?0.01:1}" inputmode="${i?'numeric':'decimal'}" value="${saved[i+1]}" aria-label="${M[id][0]}${n}" data-record="${key}" data-lift="${id}" data-slot="${i+1}"></label>`).join('')}</div><small>点到框外即记录。双侧哑铃记单只，单侧训练记每侧。换动作时勿沿用原动作的数字。</small></details>`
+}
+const stretches31={
+ lower:[60,61],upper:[62,63],both:[60,62],walk:[60,61],box:[60,63]
+};
+function part31(d){
+ let a=d.rows.map(r=>r[0]);
+ if(a.some(i=>i>=56))return 'box';
+ if(d.easy)return 'walk';
+ const leg=a.some(i=>i<=19),upper=a.some(i=>i>19&&i<48);
+ return leg&&upper?'both':leg?'lower':'upper';
+}
+function prepare31(d){
+ let k=part31(d),short=plan.mins===30;
+ let warm=({upper:[38,20],lower:[2,11],walk:[53],box:[56],both:[2,38]})[k];
+ let desc={upper:'活动肩带，找推拉路线',lower:'脚掌站稳，先活动髋膝',both:'上下肢各做几次',walk:'先走一段，再慢慢加快',box:'先练站架和回防，保持周围空旷'}[k];
+ let first=d.rows.find(r=>r[0]<48);
+ return `<div class="stage31"><h3>01　热身与试做 <small>约 ${short?'6–7':'8–10'} 分钟</small></h3><p>先用 5 分钟从慢走过渡到轻快走。${desc}。${k==='walk'?'':k==='box'?'轻松滑步约 30 秒。':'下面的活动各轻松做 4–6 次。'}</p><div class="btn31">${warm.map(demo31).join('')}</div>${first&&!d.easy?'<p>第一项力量练习选「'+M[first[0]][0]+'」，先轻量试 4–6 次，确认安全装置、活动范围和呼吸，试做不计正式组。</p>':''}</div>
+ <div class="stage31"><h3>02　${d.easy?'轻松练习':'主训练'} <small>最多约 ${({30:15,45:27,60:42})[plan.mins]} 分钟</small></h3><p>${d.easy?'以能从容控制动作的强度完成。':'从上往下，完成后打勾。要是时间紧，先减最后的辅助项目，别赶动作。'}</p><div class="btn31 noprint">${[60,90,120].map(s=>btn('休 '+s+' 秒','clock:'+s,'mchip')).join('')}</div></div>`
+}
+function finish31(d){
+ let k=part31(d),list=stretches31[k];
+ return `<div class="stage31"><h3>03　放松与拉伸 <small>约 7–8 分钟</small></h3><p>先用 5 分钟逐渐走慢，呼吸平稳后做下面两项。只到有轻微牵拉感的位置，自然呼吸，不弹震，痛就停止。</p>${list.map(i=>`<div class="end31"><b>${M[i][0]}　·　${i===63?'15–20 秒 × 2':'每侧 15–20 秒'}</b><p>${M[i][5]}。${M[i][6]}。${M[i][7]}。</p>${demo31(i)}</div>`).join('')}<small>离场前看看今天哪一组最吃力，记下来。过度疲劳、疼痛或活动受限时暂停进阶。</small></div>`
+}
+function timerStart31(n){
+ clearInterval(timer31);
+ const holder=$('rest31');holder.hidden=!n;if(!n)return;
+ let end=Date.now()+n*1000;
+ function tick(){let s=Math.max(0,Math.ceil((end-Date.now())/1000));$('clock31').textContent=s?'组间休息　'+s+' 秒':'休息结束，状态好再继续';if(!s)clearInterval(timer31)}
+ timer31=setInterval(tick,300);tick()
+}
+const reviewFields=[
+ ['red','现在有健康变化吗？',['当下胸痛、晕厥、严重气短或突发单侧无力','新伤、疼痛、不适、出现运动限制或不确定','没有上述情况，当前可正常活动']],
+ ['guard','目前是否仍需保守安排？',['65 岁及以上、近期复训、伤后已获准恢复，或仍需保守安排','均不符合，能正常训练']],
+ ['arr','过去四周实际完成了多少？',['不到一半','至少一半但不足八成，或出勤不稳定','至少八成，且最后两周稳定']],
+ ['form','主要动作的掌握程度',['仍需帮助，或常靠借力完成','独立调节并稳定完成全程，能保留余力']],
+ ['rest','目前的恢复情况',['近期疲惫、有明显恢复压力','睡眠和精神正常，下一次能正常练']],
+ ['years','规律力量训练的经历',['入门或刚复训','已规律训练一段时间，熟悉推、拉、腿','已持续训练至少一年，近两个月稳定每周 4 天以上，熟悉分化']],
+ ['days','下轮每周能稳定到馆几天？',['1 天','2 天','3 天','4 天','5 天']],
+ ['duration','每次最多留多长时间？',['30 分钟','45 分钟','60 分钟']],
+ ['want','希望怎样安排？',['按恢复与时间推荐','保留全身训练','想尝试推、拉、腿','想尝试胸、背、腿、肩、臂']]
+];
+function intro31(){
+ let all=plan.days.reduce((n,d)=>n+d.rows.length,0)*4;
+ let checked=Object.values(done).filter(Boolean).length;
+ return `<section class="mp noprint"><div class="mk">下一阶段　/　第 ${block*4+1}–${block*4+4} 周</div><h2>下个四周怎么排？</h2><p>本轮已勾选 ${checked} / ${all} 项。漏打卡可按真实出勤复评。完成第四周后，再根据动作掌握和恢复决定。</p><details><summary>全身、三分化、五分化怎么选？</summary><p>每周一两天，优先全身。熟悉推拉、每周能来三天且恢复好，可以试三分化。五分化留给真正能坚持五天、训练经验足且主动想练的人。总量相近时，分得更细未必练得更好。</p><p>示例：周一推、周三拉、周五腿。五分化可用周一胸、周二背、周三腿、周五肩、周六臂。刚换课表先降低总组数，不另加旧计划。</p><a target="_blank" rel="noopener noreferrer" href="https://pubmed.ncbi.nlm.nih.gov/38595233/">分化与全身训练的研究综述 ↗</a></details><p>${btn('完成本轮，做进阶复评','review','mb')}</p></section>`
+}
+function review31(){
+ return `<div class="mcol"><div class="mk">第 ${block*4} 周结束　/　复评</div><h1>下一轮，按实际情况排</h1><p>下面是本馆排课建议。出勤比例与经验门槛用于控制进阶速度，不是医学标准。没练满四周可以返回继续。</p><form id="review31">${reviewFields.map(([k,title,opts])=>`<fieldset><legend>${title}</legend><div class="mcho ${k==='days'||k==='duration'?'':'full'}">${opts.map((v,i)=>`<label><input type="radio" required name="${k}" value="${i}"><span>${v}</span></label>`).join('')}</div></fieldset>`).join('')}<div class="mbetween">${btn('先不换','keep')}<button class="mb">预览下轮安排</button></div></form></div>`
+}
+function choose31(p,r){
+ if(r.red!==2)return null;
+ let n=r.days+1,mins=[30,45,60][r.duration],body=p.body,fixed=p.fixed,boxing=p.boxing;
+ let ready=r.arr===2&&r.form===1&&r.rest===1&&r.guard===1&&r.years>=1&&!body&&!boxing;
+ let five=ready&&n===5&&mins>=45&&r.years===2&&r.want===3;
+ let tri=ready&&!five&&n>=3&&r.want!==1;
+ let mode=five?2:tri?1:3,conserve=r.guard!==1||r.rest===0||r.arr<2||!r.form||p.care;
+ let slots=[[2],[1,4],[1,3,5],[1,2,4,6],[1,2,3,5,6]][n-1],core=n===1?[0]:n===2?[0,1]:n===3?[0,2]:n===4?[0,2]:[0,3];
+ if(tri)core=n===5?[0,2,4]:n===4?[0,2,3]:[0,1,2];
+ if(five)core=[0,1,2,3,4];
+ if(!r.rest)core=core.slice(0,1);
+ let strength=core.length,ix=0;
+ let templates=five?
+ [['胸',[23,24,26,48]],['背',[35,31,41,49]],['腿',[6,13,4,16,18]],['肩',[42,39,41,48]],['臂',[44,46,45,47,49]]]:
+ tri?[['推',[23,42,46,39,26]],['拉',[35,31,44,41,49]],['腿',[6,13,4,16,18]]]:
+ body?[['全身 A',[2,20,29,14,48]],['全身 B',[14,20,29,2,49]]]:
+ [['全身 A',[fixed?4:1,23,31,13,48]],['全身 B',[fixed?13:14,35,23,fixed?4:2,49]]];
+ let days=slots.map((dow,i)=>{
+  let easy=!core.includes(i),title='周'+'日一二三四五六'[dow]+' · ';
+  if(easy){let punch=boxing&&r.rest&&i===1;
+   return {title:title+(punch?'拳击步法':'轻松活动'),easy:true,rows:punch?[[56,'2 轮 × 30 秒'],[57,'2 轮 × 30 秒'],[53,'轻松走 6 分钟']]:[[body?53:54,!r.rest?'轻松走 5–8 分钟，可改休息':mins===30?'轻松走 10 分钟':'轻松走 15–20 分钟'],[38,'1 组 × 6 次']]}}
+  let [name,ids]=templates[ix++];
+  if(fixed&&name==='臂')ids=[44,46,47,49];
+  let rows=ids.slice(0,mins===30?3:mins===45?4:5).map((id,j)=>{
+   let sets=conserve?1:j<2&&mins===60&&mode!==3?3:2;
+   return [id,sets+' 组 × '+([48,49].includes(id)?'每侧 6–8 次':j<2?'8–10 次':'10–12 次')]
+  });
+  if(boxing&&r.rest)rows.unshift([56,'2 轮 × 30 秒']);
+  return {title:title+name,easy:false,rows}
+ });
+ let why=mode===2?'你有较长训练经历、出勤和恢复稳定，也明确愿意每周来五天。先试一轮，肩臂连续两天若疲劳，周六取消臂部辅助练习。':mode===1?'出勤、技术与恢复支持分成推、拉、腿。首周已减组，先适应动作和频率。':'先保留全身训练。'+(r.guard!==1?'先按保守强度安排，需改变运动范围请重新做完整问卷。':body?'徒手条件较难覆盖负重拉背，暂时不拆分。':boxing?'保留拳击技术练习，优先动作控制。':conserve?'本轮先减少总量，轻松日也可以直接休息。':'用有限到馆次数覆盖全身。');
+ if(r.want===3&&!five)why='暂不选五分化。需要每周五天、每次至少 45 分钟、足够经验且出勤和恢复稳定。'+why;
+ return {mode,why,plan:{days,base:mode===3,care:r.guard!==1,body,strength,boxing,mins,fixed}}
+}
+function showDraft31(r){
+ if(r.red!==2){
+  draft=null;lock31=true;timerStart31(0);page=1;
+  main.innerHTML=blocked(screen({safe:r.red===0?0:2,pain:2}));top();return
+ }
+ draft=choose31(plan,r);
+ let b=draft.plan;
+ main.innerHTML=`<div class="mcol"><div class="mk">第 ${block*4+1}–${block*4+4} 周　/　预览</div><h1>${splits[draft.mode]}</h1><p>${draft.why}</p><div class="mp">${b.days.map(d=>'<b>'+d.title+'</b><p>'+d.rows.map(row=>M[row[0]][0]).join(' · ')+'</p>').join('')}</div><p>启用后开始新的打卡表，保留上一轮末组数据作参考。若要保留完整旧表，请先下载。新表需另点保存到本机。</p><div class="mbetween">${btn('保留原表','keep')}${btn('启用新周期','apply','mb')}</div></div>`;top()
+}
+function switch31(){
+ if(!draft)return;
+ block++;split=splits[draft.mode];explain=draft.why;plan=draft.plan;
+ priorBook=book;book={};day=0;week=1;done={};pinned=false;draft=null;
+ timerStart31(0);paint();
+}
+main.addEventListener('input',e=>{
+ let x=e.target;if(x.dataset.record){let {record,lift,slot}=x.dataset;
+ let row=book[record]||[+lift,'','',''];row[+slot]=x.validity.valid?x.value:'';book[record]=row;if(pinned)pin(true)}
+ if(x.form?.id==='review31'&&x.name==='red'&&Number(x.value)!==2)showDraft31({red:+x.value})
+});
+
+
+function demo31(id){return '<button type="button" class="animBtn noprint" data-demo="'+id+'"><span>▶</span> '+M[id][0]+'</button>'}
+const motion31=$('motion31');
+let playing31=false,speed31=1,last31=0,elapsed31=0,animId31=0,frame31=null;
+const labels31=['','下蹲时髋膝一起弯','让膝脚朝向一致','哑铃贴近胸前','伸膝，回放要慢','稳住大腿，抬起小腿','背和骨盆贴靠垫','肩背随滑轨移动','先后撤，再屈膝','杠铃落在上背','沿固定轨道起落','臀部向后，膝微屈','哑铃贴腿移动','脚跟向后下方卷','抬髋，不要顶腰','上背有支撑，髋部发力','双膝向外打开','侧卧，上腿缓慢抬起','前脚掌着地，抬起脚跟','手持哑铃，提踵慢落','靠近墙，再推开','胸和髋一起靠近支撑','躯干保持一直线','把手向前推','斜向上推','斜向下推','双臂向胸前合拢','前臂稳住，向上推','杠铃轻稳推起','双肘向后，呈 W 形','肘沿身体向后','胸贴稳，肘向后','稳住躯干再拉起','髋部稳定，手柄拉向腹部','一手撑凳，另一侧拉向髋','向下带肘，拉至上胸','沿器械轨道下拉','双肘从高处向下收','手臂沿墙向上滑','上臂向外侧抬','轻哑铃向身体两侧抬起','从身前向两侧打开','手肘推高，手腕在上','双侧同步上推','上臂有支撑，屈肘','上臂贴近躯干','稳住上臂，伸直肘部','前臂向下，肘不前移','对侧手脚伸远，再回到原位','对侧手脚伸展，腰背稳定','保持位置，自然呼吸','屈膝侧撑，用前臂支撑','双手向前，躯干不转动','前后摆臂，脚步自然','先低速走稳','踏稳台阶，交替抬脚','先迈前脚，后脚跟进','前手出拳后回到脸侧','前手收回，再出后手','轻触即回，保持距离','后腿脚跟踩实，轻移重心','轻托大腿，慢慢伸膝','手扶上臂，轻拉向胸前','稳定坐好，轻轻打开胸口'];
+function draw31(id,x){
+ const c=$('drawing31'),g=c.getContext('2d'),N='#d9fd81',T='#fb9e66',W='#fcf2d9',B='#739b8d',Z='#547265',F='#112c24',L='#325347';
+ g.setTransform(2,0,0,2,0,0);g.fillStyle=F;g.fillRect(0,0,320,210);
+ g.lineCap='round';g.lineJoin='round';
+ let u=.5-.5*Math.cos(2*Math.PI*x),t=id>=60?Math.min(1,2.8*u):u;
+ let rad=a=>a*Math.PI/180,add=(a,b)=>[a[0]+b[0],a[1]+b[1]],p=(a,r,h)=>add(a,[r*Math.cos(rad(h)),r*Math.sin(rad(h))]),mix=(a,b,z=.5)=>[a[0]*(1-z)+b[0]*z,a[1]*(1-z)+b[1]*z];
+ function line(a,b,w=4,col=Z){g.lineWidth=w;g.strokeStyle=col;g.beginPath();g.moveTo(...a);g.lineTo(...b);g.stroke()}
+ function circle(a,r,col){g.fillStyle=col;g.beginPath();g.arc(...a,r,0,Math.PI*2);g.fill()}
+ function chain(a,b,d,w,col,mark){line(a,b,w,col);line(b,d,w*.83,col);circle(b,w*.27,mark||col)}
+ function joint(a,b,r,l,side=1){let dx=b[0]-a[0],dy=b[1]-a[1],dist=Math.max(.001,Math.hypot(dx,dy)),q=(r*r-l*l+dist*dist)/(2*dist),v=side*Math.sqrt(Math.max(0,r*r-q*q));return [a[0]+(dx*q-dy*v)/dist,a[1]+(dy*q+dx*v)/dist]}
+ function leg(h,k,a,col=B,shoe=0){chain(h,k,a,13,col,col===B?Z:T);if(shoe!==null){line(add(a,[0,4]),add(p(a,12,shoe),[0,4]),7,col===B?B:W)}}
+ function arm(s,e,w,col=N){chain(s,e,w,9,col,col===N?T:col);circle(w,4.8,col===N?W:col)}
+ function db(a){line(add(a,[-9,0]),add(a,[9,0]),4,W);for(let q of [-1,1])line(add(a,[8*q,-6]),add(a,[8*q,6]),5,T)}
+ function disc(a,r=11){circle(a,r,T);circle(a,r*.72,F);circle(a,3,W)}
+ function bench(a,b){line(a,b,10,B);for(let e of [a,b])if(e[1]<179)line([e[0],e[1]+5],[e[0],182],5,Z)}
+ function torso(h,s,front=false,f=1){let a=Math.atan2(s[1]-h[1],s[0]-h[0])*180/Math.PI,neck=p(s,18,a);line(h,s,front?28:21,'#508366');line(mix(h,s,.13),h,front?26:21,'#487990');line(s,neck,8,W);circle(neck,12,W);let tip=p(neck,12,a+90*f);if(!front)circle(tip,2.6,W);circle(p(neck,4,a-27*f),10,'#26493f');if(front)line(add(neck,[-8,-4]),add(neck,[8,-4]),4,'#26493f');circle(s,4,N)}
+ function wall(x){line([x,21],[x,183],6,Z)}
+ for(let j=28;j<=306;j+=24)line([j,18],[j,184],.5,'#1b3a30');
+ for(let j=16;j<186;j+=24)line([18,j],[302,j],.5,'#1b3a30');
+ line([18,185],[302,185],2,Z);
+ let h=[145,104],s=[145,56],k=[145,141],a=[145,177],w,e;
+ if([1,2,3,7,8,9,10,11,12].includes(id)){
+  let hinge=[11,12].includes(id),split=id===8;
+  a=[160,177];let angle=hinge?10+49*t:10+19*t;
+  h=[155-(hinge?27:30)*t,104+(hinge?10:34)*t];s=p(h,49,-90+angle);
+  if(id===1)bench([77,148],[135,148]);
+  if(id===10){wall(s[0]);}
+  if(id===7){h=[155+21*t,112+21*t];s=p(h,46,-131);a=[203,168];line([98,69],[188,167],6,B);line(add(h,[-8,0]),add(s,[-8,0]),12,Z);line([193,187],[222,151],9,B)}
+  if(split){let v=Math.min(1,t*2);h=[148-6*t,105+30*Math.max(0,2*t-1)];s=p(h,48,-82);let l=[135-50*v,177-7*v];leg(h,joint(h,l,39,37,-1),l,B,21)}
+  else if(id!==7){let rear=add(a,[-10,0]);leg(h,joint(h,rear,38,37,-1),rear,B)}
+  leg(h,joint(h,a,38,37,-1),a,N,id===7?-38:0);torso(h,s);
+  if(id===9||id===10||id===7){w=add(s,[-4,0]);arm(s,add(s,[-9,20]),w);disc(w)}
+  else if(hinge){w=add(s,[0,47]);arm(s,mix(s,w),w);if(id===12)db(w)}
+  else if(id===3){w=add(s,[19,6]);arm(s,add(s,[13,22]),w);db(w)}
+  else arm(s,p(s,23,-6),p(s,45,-13));
+ }else if([4,5,13].includes(id)){
+  h=[125,131];s=[120,83];k=[165,131];a=p(k,38,id===13?8+85*t:87-80*t);
+  bench([108,141],[156,141]);line([110,133],[104,76],8,B);leg(h,k,a,N,0);torso(h,s);arm(s,[121,108],[136,127]);
+  line(k,a,3,T);disc(k,6);circle(mix(k,a,.84),7,B);
+ }else if(id===6){
+  h=[116,151];s=[83,116];a=[168-20*t,99+20*t];k=joint(h,a,38,37,-1);
+  line([119,168],[237,50],5,Z);line([71,124],[112,165],10,B);line(add(a,[-12,-28]),add(a,[26,10]),9,B);
+  leg(h,k,a,N,-45);torso(h,s);arm(s,[87,144],[111,159]);disc(add(a,[23,-16]));
+ }else if([14,15].includes(id)){
+  let elevated=id===15;
+  s=elevated?[92,133]:[83,169];a=[201,177];k=[201,138];h=joint(s,k,66,57,1);
+  h=elevated?[149-2*t,165-30*t]:[145-2*t,170-16*t];
+  k=joint(h,a,43,40,-1);
+  if(elevated)bench([43,145],[101,145]);leg(h,k,a,N);torso(h,s,false,-1);arm(s,add(s,[25,elevated?17:9]),elevated?add(h,[0,-7]):[135,179]);if(elevated)disc(h,13)
+ }else if(id===16){
+  h=[160,116];s=[160,70];bench([137,130],[183,130]);torso(h,s,true);
+  for(let z of [-1,1]){k=[160+z*(15+31*t),139-9*t];a=[k[0],177-9*t];leg([160+z*9,116],k,a,N,z<0?180:0);arm([160+z*14,72],[160+z*22,92],[160+z*23,114],W);line(add(k,[z*6,-4]),add(k,[z*6,8]),5,T)}
+ }else if(id===17||id===51){
+  s=[100,id===51?149:164];h=[152,170-(id===51?13*t:0)];k=[202,173];
+  if(id===17){leg(h,k,[245,175],B);leg(h,p(h,45,-6-29*t),p(h,86,-6-29*t),N,0)}
+  else{leg(h,k,[231,158],N,-20)}
+  torso(h,s,true);arm(s,[99,179],[75,179],W);arm(s,[125,147],[146,159],B)
+ }else if(id===18||id===19){
+  h=[155,104-10*t];s=[155,56-10*t];leg(h,[155,140-10*t],[155,177-10*t],N,45*t);torso(h,s);
+  if(id===18){wall(199);arm(s,[176,75-10*t],[196,74])}else{w=add(s,[2,47]);arm(s,add(s,[3,23]),w);db(w)}
+ }else if([20,21,22].includes(id)){
+  let wallpush=id===20,b=id===21;
+  if(wallpush)wall(227);if(b)bench([180,138],[232,138]);
+  w=wallpush?[223,68]:b?[184,132]:[186,179];
+  a=wallpush?[142,178]:b?[88,177]:[88,177];
+  let ang=wallpush?-73+11*t:b?-40+11*t:-23+12*t;
+  s=p(a,wallpush?121:126,ang);h=mix(s,a,.40);k=mix(s,a,.7);leg(h,k,a,B);torso(h,s);arm(s,joint(s,w,26,25,1),w)
+ }else if(id===52){
+  line([30,38],[30,140],7,B);line([29,81],[160,92-42*t],3,T);circle([29,81],7,T);
+  line([126,117],[194,117],21,'#508366');circle([160,113],15,W);circle([160,118],13,'#28453c');
+  for(let z of [-1,1]){let q=[160+z*28,115];w=[160+z*3,92-42*t];e=joint(q,w,36,35,-z);arm(q,e,w)}
+  g.fillStyle=W;g.font='12px sans-serif';g.fillText('俯视 · 躯干不随绳索转动',90,169)
+ }else if([23,24,25,30,31,44,45,46,47,63].includes(id)){
+  let stand=[45,47,52].includes(id),pull=id===30||id===31;
+  h=[140,stand?104:130];s=[139,h[1]-48];
+  if(stand)leg(h,[142,141],[142,177],B);
+  else{bench([115,141],[177,141]);if(!pull)line([125,136],[125,73],9,B);leg(h,[181,133],[186,177],B)}
+  torso(h,s);
+  if(id<=25||id===52){let angle=id===24?-25:id===25?26:2;w=p(s,18+30*t,angle);e=joint(s,w,25,24,1);if(id===52){line([242,33],w,2,T);wall(242)}else line([w[0],w[1]-7],[w[0],w[1]+7],5,T)}
+  else if(pull){w=add(s,[47-32*t,11+8*t]);e=joint(s,w,25,24,1);line(w,[245,101],2,T);wall(245);if(id===31)line([156,86],[156,118],7,Z)}
+  else if(id===63){e=p(s,25,89+20*t);w=p(e,24,89+15*t)}
+  else{e=add(s,[id===44?16:5,id===44?19:24]);w=p(e,24,id<=45?78-131*t:-22+107*t);if(id===47){line(w,[192,20],2,T);wall(192)}else if(id===45)db(w);else{if(id===44)line([141,91],[171,116],7,B);circle(w,7,T)}}
+  arm(s,e,w)
+ }else if(id===26||id===41||id===29){
+  let q=id===41?1-t:t;
+  circle([160,111],25,'#46755f');line([126,113],[194,113],17,B);circle([160,109],16,W);circle([160,113],14,'#244638');
+  for(let z of [-1,1]){
+    s=[160+z*31,110];e=add(s,[z*(id===29?22:30-43*q),id===29?17+11*t:-9-23*q]);
+    w=add(e,[z*(id===29?10:-5-12*q),id===29?-34:-30]);arm(s,e,w);if(id!==29)circle(w,6,T)
+  }
+  g.fillStyle=W;g.font='12px sans-serif';g.fillText(id===29?'俯卧 · 背面示意':'俯视 · 面朝上方',110,175)
+ }else if(id===27||id===28){
+  s=[121,128];h=[176,128];bench([76,140],[189,140]);leg(h,[209,138],[224,177],B);torso(h,s,false,-1);
+  e=[121+19*t,105+34*t];w=add(e,[0,-27]);arm(s,e,w);if(id===27)db(w);else disc(w)
+ }else if([32,33,34].includes(id)){
+  h=[129,111];s=[175,90];leg(h,[160,142],[148,177],B);if(id===34){bench([186,140],[240,140]);arm(s,[188,109],[201,134],B)}
+  torso(h,s);w=[173-22*t,138-24*t];e=joint(s,w,25,24,1);
+  if(id===34)db(w);else{line([82,176],w,4,B);disc(w)}
+  arm(s,e,w)
+ }else if([35,36,37,38,39,40,42,43,62].includes(id)){
+  let sit=![38,40,62].includes(id);h=[160,sit?121:104];s=[160,h[1]-45];
+  if(sit)bench([129,135],[191,135]);if(id<=37){wall(232);line([104,13],[230,13],5,Z)}
+  for(let z of [-1,1])leg([160+z*9,h[1]],[160+z*(sit?22:13),sit?141:140],[160+z*20,177],B,z<0?180:0);
+  torso(h,s,true);
+  if(id===62){
+    e=[168+5*t,64];arm([143,56],e,[191+5*t,60]);arm([177,56],[188,82],[163,64],B)
+  }else for(let z of [-1,1]){
+    let sh=add(s,[z*16,0]);
+    if(id===39||id===40){e=p(sh,26,z===1?76-71*t:104+71*t);w=p(e,23,z===1?83-66*t:97+66*t);if(id===40)db(w);else circle(e,7,T)}
+    else{
+     let v=id<=37?1-t:t;
+     e=add(sh,[z*(18-8*v),(id<=37?23:7)-(id<=37?44:28)*v]);w=add(e,[z*3,-24]);
+     if(id<=37){line([160,12],[160,w[1]],2,T);line([160,w[1]],w,4,B)}
+     else if(id!==38)db(w);
+    }arm(sh,e,w)
+  }
+
+ }else if(id===48||id===61){
+  s=[104,169];h=[163,169];torso(h,s,false,-1);
+  if(id===48){
+    leg(h,[163,130],[201,130],B);arm(s,[104,145],[104,121],B);
+    k=p(h,40,-90+72*t);a=p(k,38,-6*t);leg(h,k,a,N);e=p(s,24,-90-78*t);arm(s,e,p(e,24,-90-78*t));
+  }else{
+    leg(h,[196,142],[216,178],B);k=[154,126];leg(h,k,p(k,40,-8-61*t),N,-30);arm(s,[126,151],[156,139],W)
+  }
+ }else if(id===49||id===50){
+  if(id===49){
+    s=[178,126];h=[123,126];leg(h,[123,178],[83,178],B,180);arm(s,[178,153],[178,180],B);
+    torso(h,s);let q=p(h,45,90+90*t);leg(h,q,p(q,41,180),N,180);e=p(s,26,90-90*t);arm(s,e,p(e,25,90-90*t))
+  }else{
+    s=[199,151-1.8*u];h=[139,162];leg(h,[101,168],[64,175],N,180);torso(h,s);arm(s,[200,179],[225,179]);circle([149,158],3+4*t,T)
+  }
+ }else if([53,54,55].includes(id)){
+  let v=Math.sin(x*2*Math.PI),step=id===55;
+  if(id===54){line([67,185],[251,185],8,B);line([241,180],[231,67],6,Z);line([230,67],[213,64],9,B)}
+  if(step)for(let j=-1;j<4;j++){let at=[135+j*31-31*((2*x+.5)%1),161-15*j+15*((2*x+.5)%1)];line(at,add(at,[30,0]),4,B);line(at,add(at,[0,15]),3,Z)}
+  h=[151,step?84:105+2*v*v];s=add(h,[3,-47]);
+  for(let z of [-1,1]){
+    let y=Math.max(0,Math.cos(x*2*Math.PI)*z);
+    a=step?[150+z*16*v,146-z*8*v-18*y]:[150+z*21*v,177-10*y];
+    leg(h,joint(h,a,38,38,-1),a,z===1?N:B);
+  }
+  torso(h,s);
+  for(let z of [-1,1]){e=p(s,24,90+z*26*v);arm(s,e,p(e,22,52+z*22*v),z===1?N:B)}
+ }else if(id>=56&&id<=59){
+  let step=id===56,both=id===58;
+  let t1=step?0:both?(x<.5?Math.sin(Math.PI*2*x)**2:0):u,t2=both&&x>=.5?Math.sin(Math.PI*2*x)**2:0;
+  let front=step?30*Math.min(1,2*u):0,back=step?30*Math.max(0,2*u-1):0;
+  h=[129+(front+back)/2+4*t2,117];s=add(h,[10,-46]);leg(h,add(h,[-15,32]),[93+back,177-6*t2],B);leg(h,add(h,[27,26]),[161+front,177],N);
+  if(id===59){let sh=3*t1;line([218,9],[218+sh,36],2,B);line([218+sh,42],[218+sh,141],32,'#997056');line([206+sh,85],[229+sh,85],3,W)}
+  torso(h,s);for(let j of [0,1]){let f=j?t1:t2,sh=add(s,[j?7:-6+14*t2,0]);w=add(sh,[14+37*f,-10+6*f]);arm(sh,joint(sh,w,26,26,1),w,j?N:B);circle(w,8,j?T:W)}
+ }else if(id===60){
+  wall(216);a=[94,177];h=[149+9*t,122+7*t];s=add(h,[10,-47]);leg(h,mix(h,a),a,N);leg(h,joint(h,[178,177],39,38,-1),[178,177],B);torso(h,s);arm(s,joint(s,[211,85],31,30,1),[211,85])
+ }
+}
+function paintFrame31(){
+ let x=(elapsed31%4400)/4400;draw31(animId31,x);
+ $('slider31').value=Math.round(1000*x);
+ $('phase31').textContent=animId31>=60?'到轻微牵拉处保持，换侧重复':animId31===50?'保持 · 自然呼吸':animId31>=53?'连续示意 · 看脚步与节奏':x<.1||x>.9?'准备':x<.45?'动作过程':x<.56?'控制末端':'缓慢还原';
+}
+function playLoop31(now){
+ if(!playing31||!motion31.open)return;
+ if(last31)elapsed31+=Math.min(80,now-last31)*speed31;last31=now;paintFrame31();frame31=requestAnimationFrame(playLoop31)
+}
+function play31(value){
+ playing31=value;last31=0;cancelAnimationFrame(frame31);
+ $('play31').textContent=value?'暂停':'播放';
+ if(value)frame31=requestAnimationFrame(playLoop31)
+}
+function launch31(i){
+ if(!M[i])return;
+ animId31=i;speed31=1;elapsed31=0;
+ $('speed31').textContent='慢放 ½';$('title31').textContent=M[i][0];$('cue31').textContent=labels31[i];
+ $('coach31').textContent=M[i][5]+'。'+M[i][6]+'。'+M[i][7]+'。';
+ $('bad31').textContent='留意　'+M[i][8]+'。';
+ if(!motion31.open)motion31.showModal();
+ motion31.scrollTop=0;paintFrame31();play31(!matchMedia('(prefers-reduced-motion: reduce)').matches)
+}
+document.addEventListener('click',e=>{let el=e.target.closest('[data-demo]');if(el){e.preventDefault();launch31(+el.dataset.demo)}});
+$('play31').onclick=()=>play31(!playing31);
+$('speed31').onclick=()=>{speed31=speed31===1?.5:1;$('speed31').textContent=speed31===1?'慢放 ½':'恢复原速';play31(true)};
+$('slider31').oninput=e=>{play31(false);elapsed31=(+e.target.value)*4.399;paintFrame31()};
+$('close31').onclick=()=>motion31.close();motion31.onclose=()=>play31(false);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)play31(false)});
+
 const stash='mofang.training.v1';
 let week=1,pinned=false,resumed=false,available=false;
 function stored(){try{return Boolean(localStorage.getItem(stash))}catch{return false}}
@@ -2347,21 +2831,21 @@ try{
 if(!quiet&&!pinned&&stored()&&!confirm('要替换这个浏览器里上次保存的训练表吗？'))return;
 let {days,base,body,strength,boxing,mins,fixed}=plan;
 let list=days.map(d=>[d.title,d.easy,d.rows]);
-localStorage.setItem(stash,JSON.stringify({list,base,body,strength,boxing,mins,fixed,week,day,done}));
+localStorage.setItem(stash,JSON.stringify({list,base,body,strength,boxing,mins,fixed,week,day,done,block,mode:splits.indexOf(split),book,priorBook}));
 pinned=true;available=true;
 if(!quiet&&$('smsg'))$('smsg').textContent='已保存训练表和勾选。下次用同一浏览器打开，点“上次的训练表”。问卷和饮食未保存。';
 if($('erase'))$('erase').hidden=false
 }catch{pinned=false;if($('smsg'))$('smsg').textContent='本机无法保存，请下载文字版或截长图。'}
 }
 function resume(){
-if(!confirm('继续前请确认身体情况与制表时一致，今天没有新伤、不适或运动限制。如有变化请取消，先重新评估。'))return;
+if(!confirm('请先确认身体情况未变，今天没有新伤、不适或运动限制。若有变化，请取消并先评估。'))return;
 try{
 let p=JSON.parse(localStorage.getItem(stash));
-if(!p||!Array.isArray(p.list)||!p.list.length||p.list.length>4||![30,45,60].includes(p.mins)||![1,2,3].includes(p.strength))throw Error();
+if(!p||!Array.isArray(p.list)||!p.list.length||p.list.length>5||![30,45,60].includes(p.mins)||![1,2,3,4,5].includes(p.strength))throw Error();
 let days=p.list.map(([title,easy,rows])=>{
-if(!/^周[一二三四五六日] · (全身 [ABC]|拳击步法|轻松活动)$/.test(title)||!Array.isArray(rows)||rows.length>8||rows.some(([id,r])=>!Number.isInteger(id)||!M[id]||typeof r!=='string'||/[<>&"']/.test(r)||r.length>60))throw Error();
+if(!/^周[一二三四五六日] · (全身 [ABC]|拳击步法|轻松活动|推|拉|腿|胸|背|肩|臂)$/.test(title)||!Array.isArray(rows)||rows.length>8||rows.some(([id,r])=>!Number.isInteger(id)||!M[id]||typeof r!=='string'||/[<>&"']/.test(r)||r.length>60))throw Error();
 return {title,easy,rows}});
-plan={days,base:!!p.base,care:!!p.base,body:!!p.body,boxing:!!p.boxing,mins:p.mins,strength:p.strength,fixed:!!p.fixed};
+block=Number.isSafeInteger(p.block)&&p.block>=1?p.block:1;split=splits[Number.isInteger(p.mode)?p.mode:0]||splits[0];book=records31(p.book);priorBook=records31(p.priorBook);explain="";lock31=false;plan={days,base:!!p.base,care:false,body:!!p.body,boxing:!!p.boxing,mins:p.mins,strength:p.strength,fixed:!!p.fixed};
 week=[1,2,3,4].includes(p.week)?p.week:1;day=Number.isInteger(p.day)&&days[p.day]?p.day:0;
 done=p.done&&typeof p.done==='object'?p.done:{};pinned=true;resumed=true;page=1;A={};stage=0;paint()
 }catch{alert('上次的表暂时打不开，请重新制定。')}
@@ -2392,7 +2876,7 @@ if(boxing){rows=[[56,'3 轮 × 45 秒'],[57,'3 轮 × 30 秒'],[53,mins===30?'�
 else rows=[[body?53:54,(care?10:[15,25,30][a.mins])+' 分钟，能对话'],[38,'1 组 × 6 次'],[49,'1 组 × 每侧 5 次']];
 }else{
 let r=rotation[idx++],limit=mins===30?4:mins===45?5:6;
-rows=r.slice(0,limit).map((i,k)=>[i,Math.min(sets,k>3?2:3)+' 组 × '+([48,49,52,8,17].includes(i)?'每侧 6–8 次':base?'8–10 次':a.goal===1&&k<3?'8–10 次':'10–12 次')]);
+rows=r.slice(0,limit).map((i,k)=>[i,Math.min(sets,k>3?2:3)+' 组 × '+(i===50?'保持 10–20 秒':[48,49,52,8,17].includes(i)?'每侧 6–8 次':base?'8–10 次':a.goal===1&&k<3?'8–10 次':'10–12 次')]);
 if(boxing)rows.unshift([idx===1?56:57,'2 轮 × 30 秒']);
 if(a.goal===2&&mins>=45)rows.push([body?53:54,mins===60?'轻快走 12 分钟':'轻快走 5 分钟']);
 }
@@ -2410,36 +2894,36 @@ let tip=['规律吃饭，先让每餐都有蛋白质来源。','若连续两周�
 return `<div class="mp"><div class="mk">03　/　${val('diet')}</div><h2>一天怎么吃</h2><p>${tip}</p><div class="mtip">${['早餐','午餐','晚餐'].map((n,i)=>`<p><b>${n}</b>　${foodlist[i]}</p>`).join('')}</div><p><b>训练日　</b>${['早练前饿了先少吃一点好消化的食物，练后吃早餐。','午餐正常吃，离晚饭还久且有饥饿感，可以加点心。','晚饭前练，结束后正常吃晚饭。饭后练，等胃里舒服再开始。'][A.meal]} 可选点心有${foodlist[3]}。</p><p><b>休息日　</b>三餐照常，保留蛋白质和蔬果，按饥饿感决定要不要加餐。以水为主，少量多次喝。</p><small>示例供选材，份量按饥饿、体力和日常活动调整。餐盘可先摆约半盘蔬果，以蔬菜为主，余下搭配谷薯和鱼肉蛋豆等。${A.diet===2?'纯素者需向专业人员确认可靠的维生素 B12 来源，并留意钙、铁等。':''}</small></div>`}
 function cycle(){
 let {base,care,mins,strength,boxing}=plan;
-return `<div class="mp"><div class="mk">02　/　训练周期</div><h2>四周怎么加量</h2><ol>
-<li><b>第一周，熟悉。</b> ${base?'每个力量动作只做 1 组，先熟悉路线和调节。':'从表中次数下限起步，先减一组，至少留一组。'} 记重量、档位、次数。</li>
-<li><b>第二周，重复。</b> 无不适且恢复好再按表练，${care?'保持轻量，每组最多加一次。':'不急着加重量。'}</li>
-<li><b>第三周，只改一项。</b> ${base||plan.body?'能稳稳完成再每组加 1 次，到上限就维持。':'同一动作连续两次稳到上限且仍有余力，可加最小一档，次数回到下限。'}</li>
-<li><b>第四周，回看。</b> 对照第一周，动作更稳、同重更轻松都算进步。疲倦就少一组或缩短时长。下周期根据出勤和恢复重排。</li></ol><p>${boxing?'每轮间休息约 60 秒，先练回防与脚步，不对打、不追求击打力量。':'力量日中间留恢复日，漏练不补双份。'} ${strength===1?'先固定每周这一次，有余力再增加到两个不连续力量日。':''}</p><small>时间是上限，累了可以提前结束。健康成年人可把通勤快走也算进去，逐步靠近每周 150 分钟中等强度活动、至少 2 天力量训练的目标。</small></div>`}
+return `<div class="mp"><div class="mk">02　/　训练周期</div><h2>本轮四周怎么加量</h2><ol>
+<li><b>本轮第 1 周，熟悉。</b> ${base?'每个力量动作只做 1 组，先熟悉路线和调节。':'从次数下限起步，表内已减组，不用再减。'} 记重量、档位、次数。</li>
+<li><b>本轮第 2 周，重复。</b> 无不适且恢复好再按表练，${care?'保持轻量，每组最多加一次。':'不急着加重量。'}</li>
+<li><b>本轮第 3 周，只改一项。</b> ${base||plan.body?'能稳稳完成再每组加 1 次，到上限就维持。':'同一动作连续两次稳到上限且仍有余力，可加最小一档，次数回到下限。'}</li>
+<li><b>本轮第 4 周，回看。</b> 对照第一周，动作更稳、同重更轻松都算进步。疲倦就少一组或缩短时长。下周期根据出勤和恢复重排。</li></ol><p>${boxing?'每轮间休息约 60 秒，先练回防与脚步，不对打、不追求击打力量。':'相同肌群的高负荷训练之间留出恢复时间，漏练不补双份。'} ${strength===1?'先固定每周这一次，有余力再增加到两个不连续力量日。':''}</p><small>表中组数已按所选周显示，无需再减一次。时间是上限，累了可以提前结束。健康成年人可把通勤快走也算进去，逐步靠近每周 150 分钟中等强度活动、至少 2 天力量训练的目标。</small></div>`}
 function traineeNote(){
 return A.exp===3?'隔了阵子回来，先把熟悉的动作找回来。重量可以慢慢追。':A.goal===3?'第一周先记住出拳以后把手收回来。累了就歇一轮。':A.exp===0?'第一次练，记不住动作很正常。下次来，能自己调好一台器械就很好。':A.goal===1?'这周不必每次加重。把上周晃的最后一下做稳，也算进步。':A.goal===2?'别让一天的体重决定心情。这个月，看看自己能不能更轻松地走完同一段路。':'先把下次来馆的时间留出来。小步往前走，咱们馆里见。'}
-function dayHtml(d,j){return `<div class="mp mdays" id="md${j}" ${day!==j?'hidden':''}><div class="mbetween"><h2>${d.title}</h2><span id="count${j}" class="mnum noprint"></span></div><p>从上到下练，点开看要领。完成一项勾一项。</p>${d.rows.map(([id,rep],r)=>{
+function dayHtml(d,j){return `<div class="mp mdays" id="md${j}" ${day!==j?'hidden':''}><div class="mbetween"><h2>${d.title}</h2><span id="count${j}" class="mnum noprint"></span></div><p>按顺序完成，时长包含热身与放松。</p>${prepare31(d)}${d.rows.map(([id,rep],r)=>{
 let m=M[id],key=week+'-'+j+'-'+r,alt=similar(id,plan.base?1:2).filter(i=>!d.rows.some(t=>t[0]===i)&&(plan.body?M[i][2]==='徒手':!plan.fixed||/^\d/.test(M[i][2])))[0];
-return `<div class="mline"><label><input type="checkbox" data-tick="${key}" ${done[key]?'checked':''}><span><b>${m[0]}</b><small>${m[2]}　/　${m[1]}</small></span><strong>${dose(rep)}</strong></label><details><summary>看要领${alt?' · 可替换':''}</summary>${content(id)}${alt?'器械忙？可改练 '+M[alt][0]+'（'+M[alt][2]+'），按新动作重新选轻重量。单侧动作左右各做，替代后跳过原动作。'+content(alt):'没有合适替换时先练下一项，稍后再回来。'}</details></div>`}).join('')}<small>结束后用约 5 分钟逐渐放慢，呼吸平稳再离场。</small></div>`}
+return `<div class="mline"><label><input type="checkbox" data-tick="${key}" ${done[key]?'checked':''}><span><b>${m[0]}</b><small>${m[2]}　/　${m[1]}</small></span><strong>${dose(rep)}</strong></label><div class="row31">${demo31(id)}${logger31(id,key)}</div><details><summary>看要领${alt?' · 可替换':''}</summary>${content(id)}${alt?'器械忙？可改练 '+M[alt][0]+'（'+M[alt][2]+'），按新动作重新选轻重量。单侧动作左右各做，替代后跳过原动作。'+content(alt):'没有合适替换时先练下一项，稍后再回来。'}</details></div>`}).join('')}${finish31(d)}</div>`}
 function report(){
 let {base,body,care,boxing,mins,days,strength}=plan;
-return `<div class="mcol"><div class="mbetween"><div class="mk">MOFANG　/　04 WEEKS</div>${btn('清空重做','reset','ml noprint')}</div><h1>${resumed?'上次训练表':val('goal')+' · 四周计划'}</h1>
+return `<div class="mcol"><div class="mbetween"><div class="mk">第 ${block} 轮　/　第 ${4*block-3}–${4*block} 周</div>${btn('清空重做','reset','ml noprint')}</div><h1>${resumed?'上次训练表':val('goal')+' · 四周计划'}</h1><div class="mk" style="margin-top:10px">${split}</div>${explain?'<p>'+explain+'</p>':''}
 <p>每周 ${days.length} 天　/　每次最多 ${mins} 分钟　/　${strength} 个力量日</p>
 <div class="mtip"><b>${days.map(d=>d.title).join('　')}</b><p>${care?'先用轻量短组，动作保持在舒适范围。':base?'从容易控制的动作开始，第一次只做一组。':'先选能控制回程的重量。'}${body?' 徒手版先练肩胛控制，不能完全替代负重拉背。':' 首次用器械请先确认座椅、限位和插销。'}${A.pain===1?' 旧伤涉及的动作须已获明确许可，症状复现就停。':''}${A.age===3?' 需要平衡支持时请由教练陪同，起身放慢。':''}</p></div>
 <div class="mp"><div class="mk">01　/　力量训练与热身</div><h2>今天怎么练</h2>
-<p>先轻松走 5–8 分钟，再空载试动作。 每组结束保留还能做 ${base?'3–4':'2–3'} 次的余力，休息 1–2 分钟，需要可更长。${boxing?'空击每轮休 60 秒，不对打。':''}</p>
+<p>每组结束保留还能做 ${base?'3–4':'2–3'} 次的余力，休息 1–2 分钟，需要可更长。${boxing?'空击每轮休 60 秒，不对打。':''}</p>
 <small>出现锐痛、胸闷、头晕立即停止。若有胸痛、晕厥或严重气短，请拨打 120。</small></div>
-<div class="mbtns weekstrip noprint">${weekly.map((s,i)=>btn('第 '+(i+1)+' 周','week:'+(i+1),'mchip'+(week===i+1?' on':''))).join('')}</div><p><b>第 ${week} 周</b>　${weekly[week-1]}</p><div class="mbtns noprint">${days.map((d,j)=>btn(d.title,'day:'+j,'mchip'+(day===j?' on':''))).join('')}</div>${days.map(dayHtml).join('')}
+<div class="mbtns weekstrip noprint">${weekly.map((s,i)=>btn('第 '+(4*block-3+i)+' 周','week:'+(i+1),'mchip'+(week===i+1?' on':''))).join('')}</div><p><b>第 ${4*block-4+week} 周</b>　${weekly[week-1]}</p><div class="mbtns noprint">${days.map((d,j)=>btn(d.title,'day:'+j,'mchip'+(day===j?' on':''))).join('')}</div>${days.map(dayHtml).join('')}
 <div class="mbetween noprint">${btn('清除本周勾选','untick','ml')}${btn('看全部训练日','all','ml')}</div>
-${cycle()}${resumed?'<div class="mp"><h2>饮食与训练状态</h2><p>本机只恢复训练表。需要新的饮食方案，请重新填写问卷。健康情况改变时，请先停止沿用旧表。</p></div>':food()}<div class="mtip"><h2>王鑫教练想对你说</h2><p>${resumed?"回到熟悉的动作上，先做轻松的一组，看看今天的状态。":traineeNote()}</p></div><div class="mp noprint"><h2>把这份计划带走</h2><p>自愿保存在此浏览器。只存训练表和打卡，不存问卷、病史和饮食。公用设备请勿保存。下载或打印包含所选周全部训练日。微信无法下载时，可展开全部训练日截长图。</p><div class="mbtns">${btn(pinned?'更新本机训练表':'保存到本机','pin','mb')}${btn('下载文字版','save')}${btn('打印 / PDF','print')}${btn('清空当前页','exit','ml')}</div><p id="smsg" role="status">${pinned?'本机训练表会跟随勾选更新。':''}</p><div id="erase" ${available?'':'hidden'}>${btn('删除本机训练表','erase','ml')}</div></div><div class="noprint">${source}</div></div>`}
+${week===4?intro31():'<div class="mp noprint"><b>下一轮怎么练？</b><p>完成本轮后切到第 '+(block*4)+' 周，做复评并预览全身、三分化或五分化安排。</p></div>'}${cycle()}${resumed?'<div class="mp"><h2>饮食与训练状态</h2><p>本机只恢复训练表。需要新的饮食方案，请重新填写问卷。健康情况改变时，请先停止沿用旧表。</p></div>':food()}<div class="mtip"><h2>王鑫教练想对你说</h2><p>${resumed?"回到熟悉的动作上，先做轻松的一组，看看今天的状态。":traineeNote()}</p></div><div class="mp noprint"><h2>把这份计划带走</h2><p>自愿保存在此浏览器。只存训练表、勾选和末组记录，不存问卷、病史和饮食。公用设备请勿保存。下载或打印包含所选周全部训练日。微信无法下载时，可展开全部训练日截长图。</p><div class="mbtns">${btn(pinned?'更新本机训练表':'保存到本机','pin','mb')}${btn('下载文字版','save')}${btn('打印 / PDF','print')}${btn('清空当前页','exit','ml')}</div><p id="smsg" role="status">${pinned?'本机训练表会跟随勾选更新。':''}</p><div id="erase" ${available?'':'hidden'}>${btn('删除本机训练表','erase','ml')}</div></div><div class="noprint">${source}</div></div>`}
 function count(){if(!plan||!$('count0'))return;plan.days.forEach((d,i)=>$('count'+i).textContent=d.rows.filter((_,j)=>done[week+'-'+i+'-'+j]).length+' / '+d.rows.length)}
-function paint(scroll=true){
+function paint(scroll=true){if(page!==1)timerStart31(0);
 main.hidden=page===3;learn.hidden=page!==3;
 document.querySelectorAll('#tabs29 button').forEach((b,i)=>b.setAttribute('aria-current',page===i?'page':'false'));
 if(page===0)main.innerHTML=home();
-if(page===1){main.innerHTML=plan?report():stage===-1?blocked(screen(A)):(stage===0?prior():'')+quiz();count()}
+if(page===1){main.innerHTML=lock31?blocked(['请先暂停计划','存在不适或健康变化时请先评估，不要沿用原训练表。若胸痛、晕厥或严重气短，请立即拨打 120。']):plan?report():stage===-1?blocked(screen(A)):(stage===0?prior():'')+quiz();count()}
 if(page===2){main.innerHTML=library();if(!detail){$('mq').value=query;results()}}
 if(scroll)top()}
-function reset(next){pinned=resumed=false;week=1;plan=null;A={};done={};stage=0;day=0;page=next;paint()}
+function reset(next){lock31=false;block=1;split=splits[0];book={};priorBook={};explain='';draft=null;timerStart31(0);pinned=resumed=false;week=1;plan=null;A={};done={};stage=0;day=0;page=next;paint()}
 function allDays(){main.querySelectorAll('.mdays').forEach(e=>e.hidden=false)}
 function download(){
 allDays();const temp=main.cloneNode(true);temp.querySelectorAll('.noprint,details,button').forEach(x=>x.remove());
@@ -2448,17 +2932,22 @@ let a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff�
 document.addEventListener('click',e=>{
 let b=e.target.closest('[data-m]');if(!b)return;
 let [k,v]=b.dataset.m.split(':');
+if(k==='clock'){timerStart31(+v);return}
+if(k==='review'){timerStart31(0);main.innerHTML=review31();top();return}
+if(k==='keep'){draft=null;paint();return}
+if(k==='apply'){switch31();return}
+if(k==='lesson'){page=3;detail=0;paint();window.mfTopic(+v);return}
 if(k==='nav'){returnPage=2;page=+v;detail=0;paint()}
 if(k==='move'){if(!detail)returnPage=page;page=2;previousY=detail?previousY:scrollY;detail=+v;paint()}
 if(k==='backlist'){detail=0;page=returnPage;paint();window.scrollTo(0,previousY)}
 if(k==='group'||k==='clear'){group=v||'全部';if(!v)query='';paint(false)}
 if(k==='exit'||k==='reset')reset(k==='exit'?0:1);
 if(k==='prev'){stage--;paint()}
-if(k==='day'){day=+v;if(pinned)pin(true);paint(false)}
+if(k==='day'){timerStart31(0);day=+v;if(pinned)pin(true);paint(false)}
 if(k==='resume')resume()
 if(k==='pin')pin()
 if(k==='erase')erase()
-if(k==='week'){week=+v;if(pinned)pin(true);paint(false)}
+if(k==='week'){timerStart31(0);week=+v;if(pinned)pin(true);paint(false)}
 if(k==='all'){allDays();b.textContent='已展开全部训练日';$('md0').scrollIntoView({block:'start'})}
 if(k==='untick'){Object.keys(done).filter(k=>k.startsWith(week+'-')).forEach(k=>delete done[k]);if(pinned)pin(true);paint(false)}
 if(k==='save')download();
@@ -2467,10 +2956,10 @@ if(k==='print')window.print()
 main.addEventListener('input',e=>{if(e.target.id==='mq'){query=e.target.value;results()}});
 main.addEventListener('change',e=>{
 let x=e.target;if(x.dataset.tick){done[x.dataset.tick]=x.checked;count();if(pinned)pin(true)}
-if(x.type==='radio'){A[x.name]=+x.value;if(x.name==='safe'&&A.safe===0){stage=-1;paint()}}
+if(x.type==='radio'&&x.form?.id==='mform'){A[x.name]=+x.value;if(x.name==='safe'&&A.safe===0){stage=-1;paint()}}
 });
 main.addEventListener('submit',e=>{
-e.preventDefault();if(e.target.id!=='mform')return;
+e.preventDefault();if(e.target.id==='review31'){let r={};for(let [k] of reviewFields)r[k]=+e.target.elements[k].value;showDraft31(r);return}if(e.target.id!=='mform')return;
 for(let [k] of steps[stage][2])A[k]=+e.target.elements[k].value;
 if(screen(A))stage=-1;else if(stage<3)stage++;else plan=design(A);
 paint()
