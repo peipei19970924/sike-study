@@ -12,6 +12,24 @@ main{padding:32px 0 12px}.heading{margin:0 0 19px}.heading .flex{gap:12px}.headi
 @media(max-width:560px){.top,main,footer{width:92%}nav{gap:0}.navbtn{font-size:.9rem;padding:8px 4px;gap:3px}.navbtn svg{display:none}.top{gap:6px}.heading .flex{gap:7px}.heading .chip{font-size:.8rem;padding:3px 7px}.heading h1{font-size:1.42rem}.meter i{width:18px;height:9px;border-width:1.5px}.counter{font-size:.9rem;margin-left:1px}.art{height:clamp(172px,49vw,220px)}.art canvas{height:119%;width:100%;object-fit:cover}.artTag{left:10px;top:10px;font-size:.78rem;border-width:1.5px}.artTag img{width:19px;height:19px}.panel{border-radius:16px}.lesson{padding:18px}.lesson h2{font-size:1.25rem}.lesson .intro{font-size:1rem;line-height:1.7;margin-top:8px}.lesson .ask{font-size:1.02rem;margin-top:5px}.cut{margin:13px 0}.choices{gap:10px;margin-top:12px}.choices.short{gap:8px}.opt,.short .opt{font-size:1rem;min-height:49px;gap:8px;padding:9px 11px}.short .opt{padding:8px 3px;justify-content:center;gap:5px}.key{min-width:24px;height:25px;font-size:.9rem;line-height:25px}.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:12px}.tile .sprite{width:33px;height:33px}.tile strong{font-size:.94rem}.label{padding:3px 7px;font-size:.82rem}.hgroup h2{font-size:1.14rem}.hgroup .plain{font-size:.9rem}.actions{gap:10px}.card,.flat{padding:17px}.tabs{gap:8px}.tabs button{padding:7px 11px;font-size:.92rem}.lane .sprite{width:29px;height:29px;margin:0}.lane h3{font-size:1rem}.lane .btn,.bookrow .btn{padding:7px 9px;font-size:.9rem}.lane .flex{align-items:start}.bookrow{flex-wrap:wrap;gap:7px}.bookrow .grow{min-width:70%}.btn{font-size:.95rem;padding:10px 13px}.summary{padding:21px}.notice{font-size:.92rem;align-items:start;padding:11px;gap:7px;flex-wrap:wrap}footer{font-size:.81rem}.hgroup{gap:12px}.heading .row{gap:4px}.bottom .citation{width:100%}.bottom .btn{width:100%}.row{gap:6px}.lesson .row.wrap .flex{gap:5px}}
 @media(max-width:359px){.lesson{padding:14px}.chip{padding:4px 7px}.short .key{display:none}.tile{padding:9px}.tile .sprite{width:25px;height:25px}.label{font-size:.78rem}.navbtn{font-size:.84rem}.logo{font-size:1.1rem}.meter i{width:15px}.heading h1{font-size:1.28rem}.lane .sprite{display:none}.lesson h2{font-size:1.16rem}.artTag{font-size:.76rem}.artTag img{display:none}.heading .flex{gap:5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.confetti{display:none}}
+.extras{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+.extras button{text-align:left;display:flex;align-items:center;gap:13px;padding:16px 20px;transition:transform .2s}
+.extras button:hover{transform:translateY(-2px)}
+.extras span{flex:1;min-width:0}
+.extras small{display:block;font-weight:500;margin-top:2px}
+.extras b{font-size:1.5rem}
+.chapgrid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin:22px 0}
+.chapgrid button{display:flex;align-items:center;justify-content:center;gap:7px;min-height:45px;background:#fff;border:1.5px solid #dcd8ee;border-radius:12px;padding:9px 4px;color:var(--alt);font-size:.98rem}
+.chapgrid button:hover{border-color:var(--purple)}
+.chapgrid button.on{background:#e3dcff;border-color:#644bb6;color:#5136ad}
+.chapgrid small,.chapgrid span{font-size:.78rem;font-weight:600}
+.chapgrid small{color:var(--purple)}
+.newsitem{overflow-wrap:anywhere}
+.newsitem p{line-height:1.8}
+#recap{margin:14px 0 0}
+@media(max-width:940px){.chapgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:620px){.chapgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}.chapgrid button{font-size:.86rem;gap:5px}.extras{gap:10px;grid-template-columns:1fr;margin-top:18px}.extras button{padding:12px 15px}.extras small{font-size:.83rem}.newsitem h2{font-size:1.18rem}.tabs button{font-size:.87rem;padding:7px 9px}.chapgrid span{font-size:.71rem}}
+@media(max-width:370px){.chapgrid button{font-size:.8rem;gap:4px}.chapgrid small{font-size:.68rem}.tabs{gap:5px}.tabs button{font-size:.82rem;padding:6px}.chapgrid button{min-height:42px}}
 </style></head><body>
 <header><div class="top" id="top"></div></header><div id="warn" hidden class="warn">当前浏览器无法保存，请从「学习存档」导出备份，再关闭页面。</div>
 <main id="main" tabindex="-1" style="outline:0"></main>
@@ -19,7 +37,6 @@ main{padding:32px 0 12px}.heading{margin:0 0 19px}.heading .flex{gap:12px}.headi
 <dialog id="modal" aria-label="学习详情"></dialog><div id="toast" role="status" class="toast"></div><input type="file" id="upload" accept="application/json,.json" hidden>
 <script>(()=>{
 'use strict';
-const SNAPSHOT=[[{"title":"Resistance Training in Older Adults: A Narrative Review and Practical Recommendations for Overcoming Barriers.","journal":"J Aging Res","id":"43217336","date":"2026-12-19","type":"综述"},{"title":"Metabolic Mechanisms of Resistance Training: Multi-Organ Adaptations and Relevance to Obesity and Metabolic Disease.","journal":"Obes Rev","id":"43194254","date":"2026-12-15","type":"综述"},{"title":"Curcuma longa supplementation during resistance training: muscle, strength, cortisol, and cytokine responses in a randomized, double-blind, placebo-controlled trial.","journal":"Food Funct","id":"43183101","date":"2026-12-14","type":"期刊论文"},{"title":"The impact of biological mechanisms of aging on response variability to resistance training in older adults (BRIO): design and methods of a randomized, placebo-controlled trial.","journal":"Geroscience","id":"43155345","date":"2026-12-09","type":"期刊论文"},{"title":"Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis.","journal":"Front Nutr","id":"43225244","date":"2026-12-07","type":"系统综述"},{"title":"Toward an Evidence-Informed Framework for Load Prescription, Velocity Monitoring, and Fatigue Management in Flywheel Resistance Training: A Narrative Review.","journal":"Sports (Basel)","id":"43239291","date":"2026-12-01","type":"综述"},{"title":"Lactate responses to incremental loading and muscle-specific transcriptional adaptation to moderate- versus high-intensity resistance training in male rats.","journal":"Physiol Rep","id":"43224927","date":"2026-12-01","type":"期刊论文"},{"title":"Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity.","journal":"J Cachexia Sarcopenia Muscle","id":"43095819","date":"2026-12-01","type":"期刊论文"},{"title":"Comparing Knee Kinematics After Progressive Hip Abductor Resistance Training and Neuromuscular Exercise: A Randomized Controlled Trial.","journal":"JOSPT Open","id":"43101921","date":"2026-11-27","type":"期刊论文"},{"title":"Effects of Functional Strength Training Added to Progressive Muscle Relaxation on Physical Performance in Informal Caregivers of People with Dementia: A Randomized Controlled Trial.","journal":"Healthcare (Basel)","id":"43173602","date":"2026-11-25","type":"期刊论文"}],[{"title":"Dietary intake, metabolic responses, and recovery during weight making in boxing: a systematic review.","journal":"Front Nutr","id":"43236155","date":"2026-12-09","type":"系统综述"},{"title":"Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing.","journal":"Sensors (Basel)","id":"43177326","date":"2026-12-07","type":"期刊论文"},{"title":"Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty.","journal":"J Int Soc Sports Nutr","id":"43118392","date":"2026-12-01","type":"荟萃分析"},{"title":"Effects of menstrual cycle phase on straight punch performance and explosive power in elite female boxers.","journal":"Front Physiol","id":"43100706","date":"2026-11-12","type":"期刊论文"},{"title":"Boxing Medicine Beyond the Ringside.","journal":"Curr Sports Med Rep","id":"43007324","date":"2026-11-09","type":"综述"},{"title":"Rapid Weight Loss in Competitive Boxers: Salivary Neuroendocrine and Neurotrophic Responses, Executive Function, and Eating Behavior Across Weight Cutting and Recovery.","journal":"Behav Sci (Basel)","id":"43087361","date":"2026-11-02","type":"期刊论文"},{"title":"In Sight of Insights: Virtual Representation of Boxing for Interactive Viewpoint in Tactical Analysis through 3D Human Motion Reconstruction.","journal":"IEEE Trans Vis Comput Graph","id":"42945090","date":"2026-11-01","type":"期刊论文"},{"title":"Boxing-associated cephalic vein dissection: A novel cause of upper-extremity superficial venous thrombosis.","journal":"J Vasc Surg Cases Innov Tech","id":"43107335","date":"2026-10-30","type":"期刊论文"},{"title":"Acute effects of bench press conditioning performed with different velocity-loss thresholds on punch performance in elite adolescent boxers.","journal":"Front Physiol","id":"42952512","date":"2026-10-14","type":"期刊论文"},{"title":"From partner synchrony to corner support: interpersonal co-regulation and performance recovery in DanceSport and boxing.","journal":"Front Psychol","id":"42908555","date":"2026-10-07","type":"期刊论文"}],[{"title":"Relationship Between 24-Hour Movement Behaviours and Energy Availability in Free-Living Athletes.","journal":"Int J Sports Med","id":"43154200","date":"2026-12-18","type":"期刊论文"},{"title":"Translation, cultural adaptation, and psychometric evaluation of the 49-item sports nutrition knowledge instrument (49-SNKI) in Arabic-speaking athletes and recreationally active adults.","journal":"J Int Soc Sports Nutr","id":"43200232","date":"2026-12-16","type":"期刊论文"},{"title":"High-protein diet and resistance training for fat-mass loss in adults with obesity (PRO-FIT): protocol for a randomised controlled trial.","journal":"BMJ Open","id":"43187210","date":"2026-12-14","type":"期刊论文"},{"title":"The Effects of Acute Carbohydrate Mouth Rinsing on Muscle Strength and Endurance: A Systematic Review with Network Meta-analysis.","journal":"Sports Med Open","id":"43171007","date":"2026-12-11","type":"系统综述"},{"title":"Beyond gut tolerance: a sensory-acceptance bottleneck model of carbohydrate fueling during endurance exercise.","journal":"Front Nutr","id":"43245889","date":"2026-12-09","type":"期刊论文"},{"title":"Formulation and Optimization of a High-Protein Dessert Containing Soy-Whey Protein Blends, Inulin Fiber, and MCT Oil Using Response Surface Methodology: Effects of Transglutaminase and Protein Ratio on Textural, Rheological, Syneresis, and Sensory Properties.","journal":"J Texture Stud","id":"43148980","date":"2026-12-01","type":"期刊论文"},{"title":"Effects of Energy and Carbohydrate Availability on Testosterone, Cortisol, and Testosterone-to-Cortisol Outcomes in Athletes: A Systematic Review and Meta-Analysis.","journal":"Nutrients","id":"43174990","date":"2026-11-30","type":"荟萃分析"},{"title":"Metabolomic Profiling as a Tool for Personalizing Protein and Immunonutrient Supply in the Prevention of Sarcopenic Obesity and Myosteatosis in Children and Adolescents After Anticancer Treatment: A Systematized Narrative Review and Translational Research Framework.","journal":"Nutrients","id":"43174949","date":"2026-11-27","type":"综述"},{"title":"High-protein diets and kidney health: A critical review of their risks in the general population and the sports setting.","journal":"Nefrologia (Engl Ed)","id":"43103875","date":"2026-11-27","type":"综述"},{"title":"Sports Nutrition Knowledge Among Chinese Collegiate Athletes: A Cross-Sectional Study.","journal":"Nutrients","id":"43174925","date":"2026-11-26","type":"期刊论文"}],[{"title":"Acute Molecular and Chronic Vastus Lateralis Adaptations to Lengthened Partial versus Full Range of Motion Resistance Training in Trained Men.","journal":"Med Sci Sports Exerc","id":"42841600","date":"2026-10-07","type":"期刊论文"},{"title":"Resistance training performed under a partial range of motion elicits favorable hormonal responses in untrained young men.","journal":"Eur J Appl Physiol","id":"42730851","date":"2026-09-12","type":"期刊论文"},{"title":"Eight Weeks of 448 kHz Radiofrequency Therapy Increases Multifidus Muscle Cross-Sectional Area and Modulates Thoracolumbar Range of Motion in Horses with Chronic Back Pain.","journal":"Animals (Basel)","id":"42589074","date":"2026-08-06","type":"期刊论文"},{"title":"Effects of Low-Volume Static Stretching and Full Range-of-Motion Resistance Training on Flexibility in Physically Active Young Adults: A Randomized Controlled Trial.","journal":"J Clin Med","id":"42589887","date":"2026-07-23","type":"期刊论文"},{"title":"Effects of progressive multimodal resistance training with varied muscle actions and range of motion on bone mineral density in osteopenic older women: a pilot study.","journal":"Front Physiol","id":"42519540","date":"2026-07-06","type":"期刊论文"},{"title":"Moderate Intensity Resistance Training With Partial Range-of-Motion at Long Muscle Lengths Elicits Similar Hypertrophy and Architectural Adaptations as High Intensity Resistance Training Using Full Range-of-Motion.","journal":"J Strength Cond Res","id":"42392615","date":"2026-07-02","type":"期刊论文"},{"title":"The effects of an 8-week resistance training program on shoulder strength and range of motion in firefighters with subacromial impingement syndrome: a randomized controlled trial.","journal":"Int J Occup Saf Ergon","id":"42336366","date":"2026-06-23","type":"期刊论文"},{"title":"The interplay between muscle length, range of motion, and exercise selection: a review.","journal":"Sports Med Int Open","id":"41777276","date":"2026-02-17","type":"综述"},{"title":"The Training Specificity Versus Structural Adaptation Paradox: Differential Effects of Isokinetic Concentric and Eccentric Resistance Training on Muscle Architecture and Function in Young Men.","journal":"Scand J Med Sci Sports","id":"41427667","date":"2025-12-01","type":"期刊论文"},{"title":"Partial Range, Full Gains? The Effect of 8 Weeks of Partial Range of Motion Training at Long Muscle Lengths on Elbow Flexor Hypertrophy and Strength in Trained Individuals.","journal":"Eur J Sport Sci","id":"41247250","date":"2025-12-01","type":"期刊论文"}],[{"title":"Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players.","journal":"J Strength Cond Res","id":"43240556","date":"2026-12-24","type":"期刊论文"},{"title":"Effects of resistance training on bone health in children and adolescents: a systematic review and meta-analysis of randomized controlled trials. ","journal":"Front Sports Act Living","id":"43249572","date":"2026-12-14","type":"系统综述"},{"title":"Effects of Diactive-1 mHealth-supported progressive resistance training on adipokine profile, cardiovascular risk factors, and hematological parameters in youth with type 1 diabetes: secondary analysis of a randomized controlled trial.","journal":"Front Endocrinol (Lausanne)","id":"43246282","date":"2026-12-11","type":"期刊论文"},{"title":"Effects of ChatGPT generated resistance training on physical fitness in 11-12-year-old children: A randomized controlled trial.","journal":"J Sports Sci","id":"43155981","date":"2026-12-08","type":"期刊论文"},{"title":"Feasibility of a structured progressive resistance training programme and responsiveness of ultrasound-derived muscle echo intensity in children aged 10-14 years in Prague, Czech Republic: a protocol of a single-arm non-randomised feasibility study with a run-in period.","journal":"BMJ Open","id":"43149331","date":"2026-12-07","type":"期刊论文"},{"title":"MAGNITUDE study: a randomised controlled trial to investigate the effects of home-based personalised progressive resistance training in children and adults with spinal muscular atrophy and congenital myopathies - study protocol.","journal":"BMJ Open","id":"43139387","date":"2026-12-04","type":"期刊论文"},{"title":"Effects of neuromuscular training on physical performance in youth athletes: a systematic review and meta-analysis.","journal":"Front Physiol","id":"43201130","date":"2026-12-02","type":"系统综述"},{"title":"Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme in Adolescent Athletes.","journal":"Musculoskeletal Care","id":"43010727","date":"2026-12-01","type":"期刊论文"},{"title":"Geniohyoid Muscle and Diaphragm Ultrasonography and Maximal Expiratory Pressure During Four Weeks of Expiratory Muscle Strength Training in Healthy Young Men: An Exploratory Pilot Study.","journal":"Muscles","id":"43081445","date":"2026-11-18","type":"期刊论文"},{"title":"Strength Training in Youth: A Scoping Review with Evidence Gap Map.","journal":"Sports Med Open","id":"43052581","date":"2026-11-18","type":"综述"}]];
 const FEEDS=[
   [
     "力量训练",
@@ -48,6 +65,7 @@ const FEEDS=[
   ]
 ]
 ;
+const MORE=[["读懂记录",[["周训练量","同类工作组按周相加，热身单列。频率记天数，训练量可以用工作组数描述。",[["41343037","周二卧推 3 组，周六卧推 2 组。每周频率和工作组各是多少？","2 天、5 组","5 天、2 组","2 天、3 组","先数训练日，再加同类工作组。","在周历上圈出两次卧推，组数另记。"],["41843416","推胸 20 千克做 8、8、6 次。只算这三组的总次数是多少？","22 次","24 次","60 次","做了多少就记多少，不能把计划次数填进去。","写下最后一组提前收组的原因。"],["38393985","同样做了 8 次，一组估计还能做 3 次，另一组只能再做 1 次。哪组离力竭更近？","余力为 1 的一组","余力为 3 的一组","两组一样","余力是主观估计的剩余规范次数，数值小意味着更接近极限。","收组后问还能保持动作做几次。"]]],["回合负荷","记录每回合的工作时间、间歇、内容与主观感受。空击和实战分开记。",[["35380916","空击 4 回合，每回合 90 秒。扣掉间歇，活动时间共多久？","6 分钟","4 分钟","9 分钟","4 乘 90 秒等于 360 秒。","把计时器上的活动和休息分开抄。"],["35380916","3 回合各 2 分钟，回合之间休息 1 分钟。到第三回合结束时过去多久？","8 分钟","9 分钟","6 分钟","3 个工作段中间只有 2 次间歇。","排课时先画工作段，再填空隙。"],["35380916","小陈做了 6 分钟轻松空击，小王做了 6 分钟高强度沙袋。能直接认为负荷相同吗？","还要对照内容和用力感","活动时间相同就一样","空击一定更累","相同时间可以容纳不同节奏、动作和努力程度。","每回合结束让学员报一个用力感。"]]],["每份与每百克","先看营养表的计量单位，再按实际吃的份量换算。",[["label","酸奶每 100 克含 4 克蛋白质，吃了 200 克，摄入多少？","8 克","4 克","2 克","吃了两个 100 克，标示数值乘二。","在标签上圈出每 100 克。"],["label","一包零食分 3 份，每份 120 千卡。吃完一包是多少？","360 千卡","120 千卡","40 千卡","包装大小和标示的一份可能不同。","找一款一瓶含多份的饮品。"],["label","饮料每 100 毫升含 6 克糖，喝了 250 毫升。糖摄入量是多少？","15 克","6 克","25 克","250 毫升是标签基准的 2.5 倍。","换成半瓶，自己再算一遍。"]]],["关节角度","先说哪个关节，再比较开始和结束。约定肘完全伸直为屈曲 0°。",[["joint","肘从屈曲 90° 到 30°，正在做什么？","伸肘","屈肘","前臂旋前","屈曲角度减小，手臂趋向伸直。","用空手慢推示范给会员看。"],["joint","膝从屈曲 20° 变到 85°，本段活动了多少度？","65°","85°","105°","活动幅度是两个端点之差。","在纸上标出起始角和终止角。"],["joint","两次下蹲的最低点相同，起身高度不同。能说活动幅度相同吗？","还需对比起始和结束位置","只看最低点就够","只看脚距就够","一个端点相同，另一个可能不同。","录同一侧的起点和最低点。"]]],["技术基线","同年龄孩子的经验、理解能力和动作控制会不同。先观察，再选难度。",[["32457216","两名 12 岁学员一起来，第一次记录什么最有用？","分别记录能否理解口令并稳定完成","统一记录全组最高重量","只填年龄和身高","年龄没有直接告诉你他们会做什么。","让两人分别示范一次徒手起坐。"],["41365694","10 次徒手起坐中有 7 次符合事先约定的标准。怎么写最清楚？","7／10 达标，注明标准和偏差","技术 70 分，不写标准","最后一次完成就记全过","可重复观察的描述才方便下次比较。","写清是否可控坐下并站稳。"],["32457216","学校球训从一周 1 次加到 4 次，私教记录还缺什么？","其他训练、休息和近期感受","同班同学的最好成绩","鞋码和球衣号码","场馆外的训练也会影响当天状态。","排课前先把一周活动画在一起。"]]]]],["拆解动作",[["发力与控制","先分清抬起、放下和停住三个阶段。肌肉用力时也可以在变长。",[["muscle","弯举时慢慢放低哑铃，屈肘肌群在负荷下变长，叫什么？","离心收缩","向心收缩","等长收缩","离心描述发力时肌肉变长，放下时也需要控制。","空手演示弯举的上下两段。"],["muscle","哑铃弯举停在中途，肘角度不动，主要是哪种用力？","等长用力","向心用力","完全放松","外观看不见位移，肌肉依然可能在对抗重力。","请会员说出停住时哪里还在用力。"],["41843416","想比较两次平板卧推，第二次改成斜板。哪个变量先变了？","身体相对重力的角度","一定是肌肉量","一定是最大力量","凳面角度会改变任务。两项成绩应分别记录。","给平板和上斜各建一栏。"]]],["出拳顺序","观察下肢、躯干、上肢如何配合。评价时把平衡和回位也算进去。",[["42885929","新手上勾拳只甩手臂，想看是不是缺少全身配合，先看什么？","慢动作观察腿、躯干和手臂的时序","只看拳套末端速度","只看手臂围度","末端速度无法单独说明各环节如何配合。","先做无接触慢动作，分段再连起来。"],["joint","向前打直拳时，肘由弯变直，这段主要叫什么？","伸肘","屈肘","屈腕","肘部角度和手腕动作要分开描述。","让新手缓慢伸出再收回，不追求锁死。"],["42885929","空击出拳很快，收拳后却总向前多迈一步。下一轮先检查什么？","放慢后能否回到起始姿势","能否把拳数翻倍","能否多拿一副负重","当前观察到的是平衡和回位问题，先简化任务再观察。","一次做一个动作，停稳后再开始。"]]],["训练前后怎么吃","先了解当天饮食、训练需求、距离开练的时间和个人耐受。",[["26920240","会员练前总觉得胃里顶，第一句问什么？","吃了什么、多少、离训练多久","买的蛋白粉是哪家","体脂率有没有下降","份量、时机和耐受都是能先核对的线索。","记录两次训练前的进食和感受，持续不适转介。"],["26920240","谈一顿练后饭，米饭和鸡蛋主要分别提供什么？","碳水化合物和蛋白质","蛋白质和碳水化合物","两者主要都是脂肪","食物含多种营养素，这里抓常见主要来源。","再找一组熟悉的主食和蛋白质食物。"],["40647175","会员练完 40 分钟才吃到正常晚饭，怕白练了。先看什么？","整天摄入和前后两餐怎么安排","只算晚了几分钟","必须换成液体补剂","研究没有支持把某一分钟当作训练是否有效的分界线。","和会员复盘一次容易执行的日程。"]]],["运动方向","外展是手臂向身体侧面抬开，内收是回到身体一侧。观察时先约定身体方向。",[["joint","站立侧平举，手臂从体侧向外抬到肩高，肩主要做什么？","外展","内收","屈肘","肱骨向身体外侧移动。","用手比画远离身体中线。"],["joint","脚跟着地，前脚掌朝小腿抬起，是哪种动作？","踝背屈","踝跖屈","膝伸展","足背靠近小腿前侧，叫背屈。","再示范提踵，说出相反方向。"],["joint","肘贴体侧屈曲 90°，掌心从朝上翻到朝下，前臂做什么？","旋前","旋后","屈腕","这是前臂旋转，腕关节不必随之弯曲。","把手想成端着托盘，再慢慢翻面。"]]],["口令和反馈","一次强调一个能观察到的动作，让孩子试一遍，再用自己的话讲回来。",[["32457216","孩子听不懂“髋膝协同”，换哪句更容易看到效果？","慢慢坐到箱子上，再站起来","提高神经肌肉效率","加强整条动力链","具体任务能让双方看见完成情况。","用合适高度的稳固箱子做目标。"],["32457216","示范后孩子点头了，如何确认真的理解？","让他复述并做一遍","让家长替他回答","看他有没有出汗","点头表示听到了，实际动作才能帮你校正理解。","请他教教练做一次。"],["32457216","一组同时出现多个小问题，怎样反馈更易执行？","选一个关键点，示范后马上重试","一口气讲完所有术语","留到一个月后再说","先排除危险，再把反馈缩小到一件能马上尝试的事。","下一次只看能否稳稳停住。"]]]]],["编排计划",[["目标优先","最大力量、肌肉大小和日常功能是不同目标。先确定要验证的变化，再选练习和指标。",[["41843416","会员最想提高平板卧推力量，精力最好时优先安排哪项？","热身后练平板卧推技术与力量","先把三头肌练到做不动","先做高疲劳循环","动作优先级应和目标相配，先保留高质量练习机会。","写出课表第一项的理由。"],["41343037","每周 8 组想拆成两次，不增加周总组数。选哪种？","3 组加 5 组","4 组加 5 组","5 组加 5 组","先固定每周总数，才看得出重新分配的影响。","让会员从两种等量安排里选一种。"],["43155272","会员一节课后半段动作质量明显下降，又有另一个空闲日，先试什么？","把部分工作组移到另一天","剩下的组全部加重","集中做完再额外加组","单次堆组的额外收益可能递减。分散是一个可检验的方案。","保持周组数，比较下周后半段的动作表现。"]]],["练习目标","技术课关注可控动作，体能课关注维持表现。提前选好一个可检查的指标。",[["42885929","本周只想改善出拳后回位，哪项最直接？","10 次慢空击中稳定回位的次数","总出汗量","训练后体重","测量标准要对准动作目标。","先和学员约定什么算回位。"],["38349345","计划比较两种热身，哪项最好固定？","热身后的测试动作、时点和设备","让其中一组换重拳套","只让其中一组先练力量","多个变量同时变化，难以知道哪一个产生了影响。","用同一计时器，记录休息长度。"],["35380916","新手明确只学无接触健身拳击，怎样增加一点难度？","在稳定的空击中加一个简单步法","直接换成接触对练","让他和老会员比抗击打","目标和同意范围是计划的边界。","进阶前请他复述今天的规则。"]]],["可执行的饮食","先找日常生活里最常卡住的一餐，再讨论能长期做到的替换。",[["26920240","上班族练后赶末班车，常错过晚饭。最先解决什么？","提前想好路上能买到或带走的食物","给他一张复杂烹饪表","只统计吃饭时间到秒","场景决定了计划能否执行。","一起列两种能买到的组合，先确认过敏和禁忌。"],["42862730","会员偏好植物性饮食，看到乳清排名更高就得换吗？","先看排名测了什么，再核对日常需求","排名第一就必须换","直接放弃力量训练","短时合成反应与长期饮食选择回答不同问题。","问清偏好，再看平时的蛋白来源。"],["42867412","成人减重方案第一周就因工作中断，优先复盘什么？","哪项改变最难执行、何时卡住","换一份限制更多的食谱","把一次偏离记为彻底失败","可持续的做法需要考虑个人生活和执行障碍。","下周只保留一个能记录的改变。"]]],["跨关节肌肉","跨两个关节的肌肉，长度会受两处角度共同影响。比较动作时不能只看一个关节。",[["33009197","坐姿和俯卧腿弯举，即使膝角相同，哪里仍可能影响双关节腘绳肌长度？","髋关节位置","手腕角度","握把宽度","部分腘绳肌同时跨髋和膝。坐姿的屈髋会改变起始肌长。","画一条跨过髋和膝的线。"],["35819335","过顶伸肘与体侧下压都能伸肘。哪一处差别尤其关系到肱三头肌长头？","上臂相对躯干的位置","脚尖方向","膝盖朝向","长头跨肩和肘，肩的位置会影响它的长度。","先不用重量，示范两种上臂位置。"],["40570881","看到某个部位厚度增加更多，能推断整块肌肉各处都如此吗？","需要看测量位置和其他部位","一个点足以代表全肌","只有最厚处才有意义","局部测量能回答的问题有限。","读图时找到探头放在哪里。"]]],["从容易的版本开始","选择孩子能稳定控制、能理解、有人监督的任务，再按表现调整。",[["32457216","初次上课，成人器械最小档仍太重，怎么办？","换成可控制的徒手或轻阻力任务","教练推着器械做完重复","缩短休息加快完成","器材要适合实际能力和体型。","为每个练习准备一个更简单的选择。"],["41365694","孩子掌握了基础动作，想挑战自己。先改什么更好观察？","只小幅提高一项难度并复查技术","重量、速度和组数一起增加","直接追同龄人的最高纪录","单独改变一个因素，能更清楚地判断能否应付。","在教案上写明本周只改哪项。"],["32457216","团课有几个孩子还没学会动作，教练看不过来。先做什么？","分批示范，缩小同时操作的人数","让所有人同时上器械","让孩子自行挑战最大重量","需要让教练能实时看到并反馈。","把等待区和练习区分开。"]]]]],["现场应变",[["调整负荷","计划写的是目标，现场还要看动作、余力和异常感受。偏差出现时先找原因。",[["38393985","目标留两次，第一组已接近做不出下一次。下组怎么做？","充分休息，适当减重或减次数再看","按计划加重","强行多做两次","本组比计划更接近力竭，要让下一组回到预定难度。","请会员在每组结束时重新估计。"],["43198517","同样重量，后几次明显变慢，已经能精确判断余力为几吗？","不能，还要结合本人反馈和动作表现","必定刚好剩一次","必定已经力竭","速度变化可作线索，但速度与剩余次数不能简单画等号。","把速度观察和主观余力分栏。"],["41843416","临时只剩 20 分钟，原课表做不完，如何取舍？","保留必要准备和优先动作，减少次要内容","取消必要准备","把全部动作挤在一起不休息","时间减少时，先守住目标和完成质量。","给计划标注必做与可选部分。"]]],["撞击后的处理","一旦怀疑脑震荡，立即退出运动，当天不回场，接受医疗评估。危险信号需要紧急救助。",[["cdc","训练中意外撞头，学员头晕，几分钟后自觉好了。现在怎么办？","当天停训并安排医疗评估","先打一个回合测试","改做轻力量课","症状减轻不能作为当天恢复运动的许可。","提前确认场馆应急流程和联系人。"],["danger","撞头后出现反复呕吐和越来越重的头痛，怎么办？","立即呼叫当地急救服务","让他独自回去睡一觉","等明天复训再看","这些属于危险信号，需紧急医疗处理。","知道场馆地址，安排人引导急救人员。"],["return","医疗人员已允许分阶段恢复，某阶段症状再现，该怎么做？","停止活动并联系医疗人员","按日历直接进下一阶段","忍住做完再评价","恢复取决于症状和专业指导，不能只按天数推进。","把医疗团队的要求写进复训计划。"]]],["识别风险信号","长期限制饮食又伴随表现和恢复变差，需要专业评估。单个迹象无法确诊。",[["37752011","拳手长期少吃，近期反复疲惫、训练表现下降，教练先做什么？","暂停继续压体重的安排并建议专业评估","立刻增加额外有氧","用当天体重直接下诊断","多项变化同时出现值得重视，原因仍需专业判断。","私下询问变化持续多久，协助联系合适的医师或营养师。"],["37752011","男性运动员会遇到长期能量供应不够的问题吗？","也会，需要结合训练与饮食评估","只有女性需要关注","体重稳定就可以完全排除","能量可用性问题可能影响不同性别的运动员。","把恢复变化列入所有人的例行沟通。"],["43236155","拳手称重后体重回升，能证明已经完全恢复吗？","还不能，体重只是一个指标","能，只要数字回到原值","能，只要不觉得口渴","拳击专项研究对称重后完整恢复的证据有限。","不提供快速脱水方案，必要时转运动医学团队。"]]],["分清现象和原因","动作观察能告诉你看到了什么。要解释原因，还需要比较、询问和必要的专业评估。",[["joint","深蹲时看到脚跟抬起，哪句记录最准确？","下蹲后半段双侧脚跟离地","必定是跟腱短","一定有踝关节损伤","一段视频无法单独确定解剖原因。","先从侧面确认位置，出现不适停下评估。"],["joint","会员侧平举时说肩痛，能凭抬起的角度判断哪条肌腱受伤吗？","不能，停下诱发不适的练习并建议评估","能，角度就能定位损伤","多加重量再测一次","动作命名与医疗诊断是两类工作。","记录出现不适的动作和时间，避免反复诱发。"],["40570881","学员说左腿比右腿更酸，能据此确认左腿长得更多吗？","不能，需看一致的长期测量","能，酸痛就是增长量","能，酸痛能定位肌肉厚度","主观感受不是肌肉大小的直接测量。","把酸痛反馈与长期尺寸记录分开。"]]],["青少年课中调整","技术走样、注意力下降或不适都值得暂停确认。把安全和孩子本人的感受放在成绩前。",[["32457216","孩子今天无法像上次一样稳定下蹲，先怎么做？","问状态，退回更容易控制的动作","强行完成上周重量","用罚练提高专注力","当天能控制的难度可能变化。","记录调整后的完成质量。"],["32457216","孩子明确说不愿尝试一个新动作，家长催他完成。怎么回应？","先听原因，提供更容易接受的选择","忽略孩子意愿","把拒绝记作体能不合格","参与意愿与理解程度是设计课程的依据。","请他在两个合适任务中选一个。"],["danger","青少年训练中撞头后越来越嗜睡、难以唤醒，应如何处理？","立即呼叫急救并按调度指导处理","等家长来再决定","用跑步让他清醒","意识水平变化是危险信号。","分配打急救电话、现场照看和通知监护人的职责。"]]]]],["跟踪变化",[["相对变化","先算前后差值，再除以起始值。比较时要确认测的是同一件事。",[["41843416","同一动作、次数和标准下，工作重量从 40 到 44 千克，相对提高多少？","10%","4%","约 9.1%","增加 4 千克，除以起点 40 千克。","在记录里同时写绝对变化和百分比。"],["41343037","第 1 周 6 组，第 2 周 9 组。说“只多三组”漏掉了什么？","相对原来增加了 50%","相对原来增加了 3%","相对原来增加了 33%","同样多三组，起点不同，相对变化就不同。","先换算比例，再讨论恢复能否跟上。"],["38393985","上周 30 千克做 8 次留 3 次，这周做 9 次却已力竭。能认定同等用力下进步了吗？","不能，两次剩余能力不同","一定提高了八分之一","一定出现退步","次数和接近极限的程度同时改变，无法只用次数判断。","下次把动作、重量和目标余力都统一。"]]],["命中率","次数要配上尝试总数。准确率、速度和持续能力各有自己的分母。",[["35380916","空击按口令回位 20 次，有 16 次达标。达标率多少？","80%","16%","20%","16 除以 20 得 0.8。","先定义一次达标的标准。"],["35380916","甲 30 秒完成 24 次，乙 60 秒完成 42 次，同一动作谁的平均频率高？","甲","乙","相同","换成每分钟分别为 48 和 42 次，无法据此判断动作质量。","频率旁再加一栏记录稳定性。"],["40756588","一次热身后出拳速度更快，下一步最值得做什么？","另一天按相同条件复测","当场宣布人人有效","直接预测三个月后的比赛胜率","短时变化可能受到测试顺序、疲劳和熟悉程度的影响。","下次复测前先写好同一套步骤。"]]],["趋势和波动","多次、同条件的记录比两个随意选取的数字更适合观察趋势。",[["42867412","成人连续三次同条件测量为 70、71、69 千克，均值多少？","70 千克","69 千克","71 千克","总和 210 除以 3 等于 70。均值也不能分解肌肉和脂肪。","复盘时把个别读数与趋势并列。"],["label","甲每 100 克含蛋白质 10 克，乙每 50 克含 6 克。相同重量下谁更多？","乙","甲","相同","把乙换成每 100 克就是 12 克。","比较价格或营养时统一单位。"],["43154200","运动手表显示今天多走了几千步，能算出能量可用性吗？","不能，还缺摄入、运动消耗与去脂体重等信息","步数除以体重就可以","只看步数排名就行","日常活动分布与估算的能量可用性是不同指标。","把手表数据定位成沟通线索。"]]],["测量口径","同一指标要尽量固定动作、测量位置、设备与条件，才有可比性。",[["40570881","第一次量大腿中段，第二次在更靠近膝盖处量。最主要的问题是什么？","测量位置不同","测量次数太多","间隔时间写得太清楚","不同部位本来就可能有不同的尺寸。","记录位置标志和测量姿势。"],["42841600","论文写 MRI 横截面积增加，单位应更接近哪一个？","平方厘米","千克","秒","面积是二维量，质量和时间不能替代它。","读图先看坐标轴的名称和单位。"],["42589887","某柔韧性测试从 8 厘米进步到 12 厘米，可以说髋角增加了 4 度吗？","不能，距离变化不等于角度变化","可以，厘米和度一一对应","可以，只要测了两次","要看测试方法，不能跨单位直接换算。","把原始测试名称跟着结果一起写下。"]]],["成长对照","孩子在发育，进步可能同时来自生长、练习熟悉和训练。比较要保留背景。",[["42752819","孩子力量提升但肌肉尺寸没明显变化，如何解释？","技术或神经适应也可能贡献进步","力量记录肯定造假","训练一定没有效果","肌肉尺寸不是影响发力表现的唯一因素。","同时记录动作熟练度和表现。"],["43251504","孩子落下后立即起跳的高度提升，能默认冲刺也更快吗？","还要测冲刺","两者进步幅度必定一样","跳得越高冲刺一定越慢","不同运动能力需要分别观察。","为两种目标各选一个测试。"],["32457216","上次 5 次中达标 3 次，本次 10 次中达标 6 次。达标率变了吗？","没变，都是 60%","提高了一倍","下降了一半","总次数增加了，正确比例没有变化。","把总量与达标率分两行给家长看。"]]]]],["精读研究",[["读组间差异","要判断两个方案谁更好，应直接看两组变化的差及其不确定性。",[["43198517","甲组进步达到显著，乙组没有。能直接说甲优于乙吗？","要看两组变化的直接比较","能，一个显著就够","看哪组人多就行","分别检验两组和检验组间差异是两个问题。","找到论文中组别与时间的交互结果。"],["38393985","18 人各用一条腿做两种不同训练，能按 36 名独立参与者理解吗？","不能，同一人的两侧相互关联","能，一条腿算一人","应按 9 人计算","配对设计可控制一部分个体差异，也要考虑两侧相关性。","在纸上画出参与者和两种条件。"],["43155272","综述发现组数增加时收益逐渐变小，意味着哪句话？","额外一组的平均收益可能递减","多一组一定导致退步","每个人都有同一个硬上限","平均剂量关系不能完全决定单个人的最佳训练量。","给方案加一条继续加量的观察条件。"]]],["调查与实验","调查记录现状，训练实验比较干预。教练常用的方法还要看效果证据。",[["40403184","拳击教练问卷里某方法最常用，能回答什么？","受访者中这种做法较常见","该方法必然提升拳速最多","没有使用的人都做错了","普及度和效果需要不同类型的数据。","向同行请教为什么这样练、用什么判断有效。"],["38349345","同一人先后体验两种热身，为什么关注顺序？","前一次疲劳或熟悉可能影响下一次","顺序会改变年龄","只要同一个人就不可能受影响","交叉比较要考虑顺序和恢复间隔。","找研究是否平衡了两种先后顺序。"],["43118392","快速减重综述多来自实验环境，怎样向拳手转述？","不能把合并平均值当安全减重目标","直接设成全队赛前标准","实验室结果比真实比赛更适合所有人","研究情境差别大，作者也指出证据确定性很低。","分开写研究描述与个人决策。"]]],["比较对象","“有效”要说清比什么有效、看哪项结果、观察多久。",[["43251711","乳清与其他蛋白来源在体成分上未见明确差异，能说蛋白质没用吗？","不能，研究比较的是不同来源","能，所有蛋白都没有作用","能，前提是只看体重","两组都摄入蛋白质，不能回答有和没有的差异。","读完标题先补全“与谁相比”。"],["42862730","一篇研究观察进食后几小时的肌蛋白合成。它最能回答哪件事？","特定条件下的短时反应","半年后一定增加多少肌肉","最终比赛能否夺冠","观察时间和测量指标限制了结论范围。","用两列区分短时生理反应与长期结果。"],["40647175","看到补充时机研究的差异不显著，能宣布两种时间完全等效吗？","还要看置信区间及是否按等效设计","能，不显著就是完全相同","不能，说明两者都一定无效","没有检出差异与证明差异小到可忽略不同。","先找研究能排除多大的差别。"]]],["证据范围","对照动作时核对人群、关节角度、训练时长和具体测量部位。",[["42841600","有训练经验的男性练了 8 周腿部，能直接推到新手上肢吗？","人群和部位都变了，需要其他证据","只要同为抗阻训练就能","只要都是 8 周就能","研究结论要和它实际覆盖的对象相配。","写一句带有人群和部位限定的结论。"],["42392615","研究说“长肌位部分幅度”，只写“半程”漏掉了什么？","它截取了动作的哪一段","练习者用的鞋码","当天有多少人围观","在肌肉较长与较短的位置练局部幅度是不同操作。","用弧线画完整幅度，给研究区间涂色。"],["42589887","研究中两种方案都比不练组有改善，说明二者效果相等吗？","还需直接比较两个方案并评估精度","说明两者对所有人完全相同","说明不练组一定退步","对照组帮助解释变化，方案间的差别要单独看。","把三组画出来，圈出你真正关心的比较。"]]],["多指标研究","同一研究可以同时测多项能力。报告进步时，把没观察到优势的项目也讲清。",[["43251504","训练组只在一种跳跃测试上显示优势，标题写“全面提升爆发力”合适吗？","过宽，应指出具体测试","合适，一项就能代表全部","只有显著结果才值得报告","只选最漂亮的结果，会让人误判适用范围。","把跳跃和冲刺结果分别说给家长听。"],["43240556","抑制惯常反应的测试进步，场上敏捷未显示相同优势，如何总结？","认知和运动结果分开讲","认知进步等于球技全面提高","只写其中最有吸引力的一项","认知测试无法直接替代场上表现。","让家长说出最想改善的场景。"],["42752819","儿童研究只看身体瘦体重变化，就能精确知道某块肌肉长了多少吗？","不能，要核对身体成分与局部测量的差别","能，瘦体重只包括这块肌肉","能，体重秤能定位到肌肉部位","不同测量方法提供的信息粒度不同。","看方法部分写的是全身还是局部。"]]]]],["独立带课",[["给出可检验的方案","好方案要交代起点、做法、进阶条件和复评方法，让另一位教练能接手。",[["41843416","新手说“想变强”，哪句最适合先写进阶段目标？","同一动作标准下，跟踪稳定完成的负荷和次数","每周必须刷新极限","每次课都比上次更累","先把抽象目标变成双方能观察的表现。","请会员用自己的话确认目标。"],["38393985","会员总把“留两次”理解成只做两次，如何检查他懂了？","请他说出做完后估计还能规范做几次","让他背英文缩写","把总次数统一改为两次","让对方复述可以发现数字指的是已做还是剩余。","用一个 8 次后还能做 2 次的例子。"],["41343037","同一计划连续两周只完成一半，新教练想立刻加量。你先交接什么？","计划与实际的差别及未完成原因","只给计划表，不提执行","只写一个更高目标","先弄清真实接受了多少训练，再决定要不要换方案。","交接单分成计划、实际和下一步。"]]],["带完一节空击课","先约定无接触和停止信号，再示范、观察、简化、复测。",[["35380916","体验课学员想练协调，第一次课怎么验收最贴近目标？","按口令稳定完成一组慢速组合并回位","尽量多打到筋疲力尽","只记录训练后体重","协调任务要看节奏、动作次序和稳定性。","提前演示一次合格的结束姿势。"],["42885929","加上步法后直拳顺序混乱，怎样定位难点？","先看原地动作，再单独看步法，最后组合","提高节奏不让学员思考","直接换更复杂组合","分开观察便于找出是单项动作还是衔接出了问题。","把两部分重组后再看一次。"],["cdc","教练交班遇到学员刚撞头、有头晕，哪条信息最重要？","已经停训、症状与时间、就医安排及禁止擅自复训","他今天累计的拳数","他下节课的训练目标","交接要明确安全状态和接下来的责任人。","按场馆流程交接，只提供必要信息。"]]],["营养沟通边界","先听需求和实际情况，给一般饮食教育。涉及疾病、异常症状或个体治疗要转介。",[["26920240","会员拿着疾病检查结果，请你定治疗食谱，如何回应？","请医生和具备资质的营养专业人员评估","按健身人群模板直接给食谱","让他自行停用既有治疗","普通运动营养知识不能代替个体医疗评估。","帮他整理想向专业人员确认的问题。"],["43251711","会员预算有限，问是否必须买最贵的乳清，怎么答？","先核对正常饮食、需求与耐受，再讨论选择","贵的产品一定更有效","不买就无法改变体成分","不同来源的比较没有支持按价格保证效果。","让他用常吃的食物举例。"],["37752011","一名运动员不愿公开谈饮食和恢复，如何继续？","找私密场合征得同意，必要时协助转介","把情况发在训练群征求意见","让队友代填个人症状","尊重隐私能帮助建立安全的沟通环境。","自习室里只复盘匿名案例。"]]],["把动作讲给会员听","先说看得见的动作，再说明可能的肌肉作用，最后请会员示范确认。",[["joint","会员把“伸髋”听成向后折腰，哪句更清楚？","从髋部弯曲的位置站回直立","让腰尽量向后弯","只要膝盖锁住就行","髋关节与腰椎运动要分开描述。","从侧面示范起点与终点。"],["33009197","会员问“同样弯膝，为什么坐姿感觉不同”，先怎么解释？","髋的位置变了，跨过髋和膝的肌肉起始长度也会变","坐姿完全不用腿后侧","感觉不同就证明损伤","用跨关节的概念能把动作与感觉联系起来，但不能据此诊断。","请他指出髋和膝的位置。"],["35819335","过顶臂屈伸研究结果不错，会员却无法舒适举臂。怎么办？","换成舒适可控的版本，持续不适建议评估","为复制论文强行过顶","把有效和不舒服画等号","平均结果需要结合个人可执行性。","记录选择替代动作的原因。"]]],["长期复盘","把孩子的感受、完成质量和可复测目标放在同一张记录里。",[["32457216","家长只问孩子今天举了几公斤，还应补什么？","动作是否独立稳定、孩子的体验和下次目标","同组最重的孩子举了多少","一句“今天练得很好”就够","家长需要看得懂的进步依据。","举一个孩子今天能自己完成的小变化。"],["41365694","孩子即将比赛，学校和俱乐部都有加练，如何调整下一周？","先沟通总安排与状态，再决定保留多少私教内容","各方照常叠加","哪边训练少就把那边加满","个人承担的是全部训练，分开排课容易漏算。","与监护人和相关教练核对一周日程。"],["32457216","准备结束一个训练阶段，哪份总结最能帮助下一阶段？","起点、当前表现、孩子反馈、未解决问题与复评时间","只列历史最大重量","只统计买了几节课","保留有用的变化和不确定点，下一位教练才能接着判断。","用五句话做一次匿名结课复盘。"]]]]]],SEED={"items":[{"id":"43155345","title":"The impact of biological mechanisms of aging on response variability to resistance training in older adults (BRIO): design and methods of a randomized, placebo-controlled trial.","date":"2026-12-09","journal":"Geroscience","zh":"老年人练力量，为什么进步幅度不同？BRIO 试验如何设计","finding":"这篇论文介绍一项为期 6 个月的研究设计。团队计划比较渐进抗阻训练和健康教育，观察身体功能、胰岛素敏感性的变化和个体差异。","limit":"尚未报告试验结果。计划测量的生物指标不能写成已经证实的原因。","topic":0,"added":"2026-12-30","machine":true,"reviewed":true},{"id":"43177326","title":"Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing.","date":"2026-12-07","journal":"Sensors (Basel)","zh":"可穿戴设备能判断一拳打得好不好吗？","finding":"SPAR 团队收集了 17 名参与者的 4713 次出拳。系统用传感器推测出拳者所属的经验组，并用不同方式向分析师、教练和运动员解释判断。","limit":"同一个人的每拳都沿用他的经验标签，系统没给每一拳的技术质量打分。","topic":1,"added":"2026-12-30","machine":true,"reviewed":true},{"id":"43200232","title":"Translation, cultural adaptation, and psychometric evaluation of the 49-item sports nutrition knowledge instrument (49-SNKI) in Arabic-speaking athletes and recreationally active adults.","date":"2026-12-16","journal":"J Int Soc Sports Nutr","zh":"运动营养知识问卷译成阿拉伯语，还能测得准吗？","finding":"研究者让 411 人填写译后的问卷。总分的一致性尚可，部分细分领域的题目一致性有限，有一道题与测量模型不符。","limit":"这项研究检验问卷的测量表现，不能据此判断填表人的实际饮食是否合适。","topic":2,"added":"2026-12-30","machine":true,"reviewed":true},{"id":"42730851","title":"Resistance training performed under a partial range of motion elicits favorable hormonal responses in untrained young men.","date":"2026-09-12","journal":"Eur J Appl Physiol","zh":"未训练青年男性练半程和全程，短时激素变化有什么不同？","finding":"两种幅度训练后总睾酮都即时升高。15 分钟后，全程组回到基线，半程组仍高于自身基线。这项研究练的是动作上半段。","limit":"短时激素变化不能回答数月后的增肌效果，也不能推广到任意半程。","topic":3,"added":"2026-12-30","machine":true,"reviewed":true},{"id":"43249572","title":"Effects of resistance training on bone health in children and adolescents: a systematic review and meta-analysis of randomized controlled trials.","date":"2026-12-14","journal":"Front Sports Act Living","zh":"青少年练力量，骨矿含量与骨密度如何变化？","finding":"汇总 13 个试验队列后，骨矿含量和面积骨密度平均都有小幅改善。只保留偏倚风险较低的研究时，面积骨密度的结果不再明确。","limit":"研究之间差异较大，平均改善不保证每个孩子、每个骨骼部位都有相同收益。","topic":4,"added":"2026-12-30","machine":true,"reviewed":true},{"id":"43217336","title":"Resistance Training in Older Adults: A Narrative Review and Practical Recommendations for Overcoming Barriers.","date":"2026-12-19","journal":"J Aging Res","zh":"老年人的抗阻训练，哪些障碍可以克服？","finding":"这篇叙述性综述认为，老年人练力量对肌力、肌肉量和日常身体功能的益处较为一致。坚持困难也可能与交通、环境或信心有关。","limit":"对认知和心理状态的效果，研究结果没那么一致。","topic":0,"added":"2026-12-30","machine":false},{"id":"43225244","title":"Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis.","date":"2026-12-07","journal":"Front Nutr","zh":"配合力量训练补充肌酸，中老年人日常活动能力会更好吗？","finding":"这项汇总比较了力量训练配合肌酸或安慰剂。加肌酸的一组在从椅子上站起的测试中可能有额外收益。","limit":"纳入研究有限，一个起坐指标不能代表所有生活能力。","topic":0,"added":"2026-12-30","machine":false},{"id":"43236155","title":"Dietary intake, metabolic responses, and recovery during weight making in boxing: a systematic review.","date":"2026-12-09","journal":"Front Nutr","zh":"拳击运动员为称重调整体重时，饮食和恢复发生了什么？","finding":"这篇综述发现，备赛拳手记录的摄入量大幅减少，不同研究观察到的生理变化并不相同。","limit":"称重后能否完全恢复、哪种进食策略有效，证据都不足。","topic":1,"added":"2026-12-30","machine":false},{"id":"43118392","title":"Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty.","date":"2026-12-01","journal":"J Int Soc Sports Nutr","zh":"拳击研究中的快速减重幅度可信吗？","finding":"研究合并了多种样本和实验条件。排除研究者指定的实验室方案后，只剩三项贴近真实备赛的研究。","limit":"证据确定性很低，平均变化不能当成个人安全目标。","topic":1,"added":"2026-12-30","machine":false},{"id":"43251711","title":"Effects of whey protein compared with other protein sources on body composition in physically active adults: a systematic review and meta-analysis.","date":"2026-12-28","journal":"J Int Soc Sports Nutr","zh":"乳清蛋白比其他蛋白质更能改变体成分吗？","finding":"研究者汇总了 18 项研究。在有运动习惯的成年人中，乳清与其他蛋白质相比，体重、脂肪量和去脂体重等指标均未见明确差异。","limit":"比较的是不同蛋白来源，无法回答要不要摄入蛋白质。","topic":2,"added":"2026-12-30","machine":false},{"id":"43154200","title":"Relationship Between 24-Hour Movement Behaviours and Energy Availability in Free-Living Athletes.","date":"2026-12-18","journal":"Int J Sports Med","zh":"能从运动员一天怎么活动，推断能量可用性吗？","finding":"研究者在日常环境观察运动员。全天不同活动所占时间与估算出的能量可用性之间，能测到的关联有限。","limit":"看步数或久坐时间不足以诊断能量不足。","topic":2,"added":"2026-12-30","machine":false},{"id":"42841600","title":"Acute Molecular and Chronic Vastus Lateralis Adaptations to Lengthened Partial versus Full Range of Motion Resistance Training in Trained Men.","date":"2026-10-07","journal":"Med Sci Sports Exerc","zh":"肌肉拉长时练半程和练全程，大腿外侧肌肉的反应有何不同？","finding":"有训练经验的男性用两条腿分别练两种幅度。经过 8 周，两侧股外侧肌的变化相近，急性反应的差异也有限。","limit":"这是探索性研究，不能推到每块肌肉或所有半程动作。","topic":3,"added":"2026-12-30","machine":false},{"id":"42589887","title":"Effects of Low-Volume Static Stretching and Full Range-of-Motion Resistance Training on Flexibility in Physically Active Young Adults: A Randomized Controlled Trial.","date":"2026-07-23","journal":"J Clin Med","zh":"全幅度力量训练也能帮助改善柔韧性吗？","finding":"48 名活跃青年参与分析。连续 6 周、每周一次的低量静态拉伸和全幅度抗阻训练，相比对照均改善了身体后侧的柔韧性。","limit":"只测了特定人群和指标，不能推出所有拉伸都可取消。","topic":3,"added":"2026-12-30","machine":false},{"id":"43251504","title":"Individualized strength training based on the force-velocity profile for improving jump performance in adolescent basketball players.","date":"2026-12-28","journal":"J Sports Sci","zh":"按力量与速度特征定制训练，青少年篮球运动员跳得更高吗？","finding":"35 名青少年篮球运动员参加比较。个性化方案在落下后立即起跳的高度上表现更好，其他测试没有显示出同样明确的优势。","limit":"一个跳跃测试的进步不能代替对冲刺和其他跳跃表现的评估。","topic":4,"added":"2026-12-30","machine":false},{"id":"43240556","title":"Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players.","date":"2026-12-24","journal":"J Strength Cond Res","zh":"综合神经肌肉训练对青少年足球运动员的注意控制和敏捷性有何影响？","finding":"这项 12 周研究在需要压住习惯性反应的认知任务中观察到额外改善。专项反应敏捷测试没有显示同样明确的组间变化。","limit":"认知测试和场上敏捷是两件事，要分别复测。","topic":4,"added":"2026-12-30","machine":false}],"checked":"2026-12-30","topics":[0,1,2,3,4]};
 // [topic, year, kind, short name, optional url]
 const SOURCES={
   41843416:[0,2026,"立场声明","ACSM · 健康成人怎样安排抗阻训练"],
@@ -240,11 +258,33 @@ for(let stage=0;stage<3;stage++)for(let t=0;t<5;t++){
  let ids=stage?order[t].slice((stage-1)*3,stage*3):BASICS.slice(t*3,t*3+3).map(a=>a[0]);
  let k=chapters.length;chapters.push({k,t,stage,ids});ids.forEach(id=>{Q[id].k=k;Q[id].t=t;Q[id].stage=stage})
 }
+Object.assign(SOURCES,{
+ label:[2,'','读标签','FDA · 每份含量和实际食用量','https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label'],
+ muscle:[3,'','解剖教材','OpenStax · 肌肉用力与张力','https://openstax.org/books/anatomy-and-physiology-2e/pages/10-4-nervous-system-control-of-muscle-tension'],
+ joint:[3,'','解剖教材','OpenStax · 关节运动方向','https://openstax.org/books/anatomy-and-physiology/pages/9-5-types-of-body-movements'],
+ 26920240:[2,2016,'立场声明','运动营养与运动表现']
+});
+SEED.items.forEach(p=>SOURCES[p.id]=[p.topic,p.date.slice(0,4),'研究原文',p.zh]);
+MORE.forEach(([stageName,units],i)=>{
+ const stage=i+3;
+ STAGES.push(stageName);tag.push(stageName);theme.push(units.map(d=>d[0]));
+ units.forEach(([title,intro,rows],t)=>{
+  const k=chapters.length;
+  const newIds=rows.map(([src,q,a,b,c,ex,act],j)=>{
+   const id='plus'+k+'x'+j;
+   Q[id]={id,k,t,stage,src,forms:[[q,a,b,c]],ex,act,base:j===0};
+   if(!j)Object.assign(Q[id],{title,intro,rule:title+' · '+intro.split('。')[0]});
+   return id
+  });
+  chapters.push({k,t,stage,ids:newIds})
+ })
+});
+
 const ids=chapters.flatMap(c=>c.ids),intervals=[1,3,7,14,30],key='mf-coach-personal-v1';
 const day=(offset=0)=>{let d=new Date();d.setDate(d.getDate()+offset);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
-const empty=()=>({v:1,r:{},xp:0,days:[],stars:[],session:null,history:[],drafts:{},notes:[],cache:{},picks:[],papers:{},reads:[],lastDay:'',tip:true});
-let D=empty(),page='home',level=0,tab='base',feed=0,mode='guide',frameStep=0,guideOpen=false,loading={},failed={},timer,toastTimer,reviewHint=false;
-try{let old=JSON.parse(localStorage.getItem(key));if(old?.v===1)D={...D,...old}}catch{}
+const empty=()=>({v:1,r:{},xp:0,days:[],stars:[],session:null,history:[],drafts:{},notes:[],cache:{},picks:[],papers:{},reads:[],lastDay:'',tip:true,practice:{}});
+let D=empty(),page='home',level=0,tab='base',feed=0,mode='week',frameStep=0,guideOpen=false,loading={},failed={},timer,toastTimer,reviewHint=false;
+try{let old=JSON.parse(localStorage.getItem(key));if(old?.v===1)D={...D,...old};if(!Array.isArray(D.picks))D.picks=[]}catch{}
 function save(){try{localStorage.setItem(key,JSON.stringify(D));$('warn').hidden=true}catch{$('warn').hidden=false}}
 function toast(s){$('toast').textContent=s;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2200)}
 const clean=(s)=>esc(s).replace(/\n/g,'<br>');
@@ -267,14 +307,14 @@ function init(){
 }
 function setpage(p){page=p;reviewHint=false;render();window.scrollTo(0,0)}
 function top(){
- $('top').innerHTML=btn('home',pixel('cat',44)+'教练自习室','logo')+'<nav aria-label="主导航">'+[['home','今日闯关'],['map','学习地图'],['book','复习本'],['scan','前沿研究']].map(([a,n])=>btn(a,icon(a)+n+(a==='book'&&due().length?' · '+due().length:''),'navbtn '+((page===a||page==='frame'&&a==='map')?'on':''))).join('')+'</nav>'+btn('settings',pixel('star',25)+'<span>'+D.xp+' XP</span>','xp');
+ $('top').innerHTML=btn('home',pixel('cat',44)+'教练自习室','logo')+'<nav aria-label="主导航">'+[['home','今日闯关'],['map','学习地图'],['book','复习本'],['scan','前沿研究']].map(([a,n])=>btn(a,icon(a)+n+(a==='book'&&due().length?' · '+due().length:''),'navbtn '+((page===a||page==='daily'&&a==='home'||page==='frame'&&a==='map')?'on':''))).join('')+'</nav>'+btn('settings',pixel('star',25)+'<span>'+D.xp+' XP</span>','xp');
  $('pref').innerHTML=icon('save',17)+'学习存档'
 }
 function heading(title,sub=''){return '<div class="heading"><h1>'+title+'</h1>'+(sub?'<p class="muted">'+sub+'</p>':'')+'</div>'}
 function note(t,action,label){return '<div class="notice"><b>'+t+'</b>'+btn(action,label,'plain')+'</div>'}
 function render(){
- top();$('main').innerHTML=page==='home'?home():page==='map'?mapPage():page==='frame'?framework():page==='book'?book():research();
- let el=$('hero');if(el)scene(el,el.dataset.win==='true',+el.dataset.t);if(page==='scan'&&mode==='live')checkFresh()
+ top();$('main').innerHTML=page==='daily'?dailyPage():page==='home'?home():page==='map'?mapPage():page==='frame'?framework():page==='book'?book():research();
+ let el=$('hero');if(el)scene(el,el.dataset.win==='true',+el.dataset.t);if(page==='scan'&&mode==='week')checkNews()
 }
 function pin(id){let on=D.stars.includes(id);return '<button data-a="pin:'+id+'" class="pin '+(on?'active':'')+'" aria-pressed="'+on+'" aria-label="'+(on?'取消收藏':'收藏此题')+'" title="'+(on?'已收藏':'收藏此题')+'">'+icon('pin',22)+'</button>'}
 function btag(q){return '<span class="label">'+(q.base?'必记':'案例')+'</span>'}
@@ -289,7 +329,7 @@ function home(){
  const idx=r?r.form:(rec.uses||0)%q.forms.length,form=q.forms[idx],base=q.base,initial=base&&!rev&&!rec.uses;
  let right='';
  if(!r){
- right='<div class="row"><div class="flex wrap">'+(base?btag(q)+'<h2>'+(initial?'什么是'+q.title+'？':q.title)+'</h2>':'<span class="chip">'+(q.stage===1?'带课案例':'读懂证据')+'</span>')+'</div>'+pin(q.id)+'</div>';
+ right='<div class="row"><div class="flex wrap">'+(base?btag(q)+'<h2>'+(initial&&q.stage===0?'什么是'+q.title+'？':q.title)+'</h2>':'<span class="chip">'+(q.stage>2?theme[q.stage][q.t]:q.stage===1?'带课案例':'读懂证据')+'</span>')+'</div>'+pin(q.id)+'</div>';
  if(initial)right+='<p class="intro">'+q.intro+'</p>';
  if(base&&!initial)right+=reviewHint?'<p class="intro">'+q.intro+'</p>':btn('hint',icon('bulb',17)+'想不起来？看一眼讲解','plain gap');
  if(base)right+='<div class="cut"></div>';
@@ -305,8 +345,8 @@ function home(){
  return html+cards()
 }
 function cards(){
- return '<section><div class="row hgroup"><h2>五个专项</h2>'+btn('map',icon('map',18)+'学习地图','plain')+'</div><div class="subjects">'+topics.map((v,t)=>{
- let a=ids.filter(id=>Q[id].t===t),n=score(a);return '<button data-a="subject:'+t+'" class="tile" style="--bg:'+bg[t]+';--color:'+fg[t]+'"><div class="flex">'+pixel(pic[t],37)+'<strong>'+v+'</strong></div><div class="row"><div class="track"><i style="width:'+n*100/9+'%;border-width:'+(n?1:0)+'px"></i></div><small>'+n+' / 9</small></div></button>'}).join('')+'</div></section>'
+ return pathways()+'<section><div class="row hgroup"><h2>五个专项</h2>'+btn('map',icon('map',18)+'学习地图','plain')+'</div><div class="subjects">'+topics.map((v,t)=>{
+ let a=ids.filter(id=>Q[id].t===t),n=score(a);return '<button data-a="subject:'+t+'" class="tile" style="--bg:'+bg[t]+';--color:'+fg[t]+'"><div class="flex">'+pixel(pic[t],37)+'<strong>'+v+'</strong></div><div class="row"><div class="track"><i style="width:'+n*100/a.length+'%;border-width:'+(n?1:0)+'px"></i></div><small>'+n+' / '+a.length+'</small></div></button>'}).join('')+'</div></section>'
 }
 function answer(v){
  let s=D.session;if(page!=='home'||!s||s.answer||s.index>=s.list.length||![0,1,2].includes(v))return;
@@ -331,11 +371,11 @@ function summary(s,q){
  let title=mark?'该串起知识了！':s.kind==='course'&&passed(s.k)?'本关完成！':'本轮完成！';
  let primary=mark?btn('frame:'+stage,'搭建我的框架'):due().length?btn('due','接着复习'):finished?btn('scan','选一篇新研究'):btn('resume','继续下一步');
  let extra=finished?'读完一篇新研究，记下它会改变你的哪条判断。':mark?'五个专项已学完一轮，用自己的话把它们串起来。':'可以先休息，明天打开就能接着学。';
- return '<section class="panel">'+hero(q,true)+'<div class="summary"><h2>'+title+'</h2><p class="gap purple"><b>首次答对 '+s.correct+' / '+s.len+'　 +'+s.points+' XP</b></p><ul>'+first.map(id=>'<li>'+(Q[id].rule||Q[id].act)+'</li>').join('')+'</ul><p class="muted">'+extra+'</p><div class="actions">'+primary+btn('book','看复习本','btn white')+'</div></div></section>'
+ return '<section class="panel">'+hero(q,true)+'<div class="summary"><h2>'+title+'</h2><p class="gap purple"><b>首轮答对 '+s.correct+' / '+s.len+'　 +'+s.points+' XP</b></p><ul>'+first.map(id=>'<li>'+(Q[id].rule||Q[id].act)+'</li>').join('')+'</ul><p class="muted">'+extra+'</p><div class="actions">'+primary+btn('book','看复习本','btn white')+'</div></div></section>'
 }
-function graduated(){return heading('继续精进','三阶段已走完。用新研究检验旧判断，每周更新一次自己的框架。')+(due().length?note('今天有 '+due().length+' 条复习到期','due','开始复习'):'')+'<div class="card frame"><h2>这周，哪一条研究值得改变我的做法？</h2><div class="actions">'+btn('scan','读一篇研究')+btn('frame:2','更新框架','btn white')+'</div></div>'+cards()}
+function graduated(){return heading('继续精进','主课已完成。每天换一组练习，每周读新研究，每月修订自己的带课框架。')+(due().length?note('今天有 '+due().length+' 条复习到期','due','开始复习'):'')+'<div class="card frame"><h2>这周，哪一条研究值得改变我的做法？</h2><div class="actions">'+btn('scan','读一篇研究')+btn('frame:9','更新框架','btn white')+'</div></div>'+cards()}
 function mapPage(){
- return heading('学习地图','每关 3 题。按顺序走，或选一个专项先学。')+'<div class="card frame row wrap"><div><h2>我的教练框架</h2><p>每学完五关，试着把评估、安排和复评串起来。</p><p class="muted small">已答对 '+score(ids)+' / 45 题　·　保留了 '+D.history.length+' 版思考</p></div>'+btn('frame:'+level,icon('pen',18)+'自己搭框架','btn white')+'</div><div class="tabs">'+STAGES.map((n,i)=>btn('stage:'+i,(i+1)+'　'+n+'　'+stageScore(i)+'/15',i===level?'on':'')).join('')+'</div><div class="card path">'+chapters.filter(c=>c.stage===level).map(c=>{
+ return heading('学习地图','10 个阶段 · 50 关 · 150 题。每关 3 题，学完五关做一次案例复盘。')+'<div class="card frame row wrap"><div><h2>我的教练框架</h2><p>每学完五关，试着把评估、安排和复评串起来。</p><p class="muted small">已答对 '+score(ids)+' / '+ids.length+' 题　·　保留了 '+D.history.length+' 版思考</p></div>'+btn('frame:'+level,icon('pen',18)+'自己搭框架','btn white')+'</div>'+stageTabs(level,'stage')+'<div class="card path">'+chapters.filter(c=>c.stage===level).map(c=>{
  let done=passed(c.k);return '<div class="row lane"><div class="flex">'+pixel(pic[c.t],39)+'<div><h3>第 '+(c.k+1)+' 关 · '+topics[c.t]+'</h3><p class="muted small">'+theme[level][c.t]+'　'+score(c.ids)+'/3</p></div></div>'+btn('chapter:'+c.k,done?'再练':score(c.ids)?'继续':'开始','btn '+(next()===c.k?'':'white'))+'</div>'}).join('')+'</div><p class="gap muted small">每一阶段都包含五个专项。首次答对得 10 XP，到期复习答对得 5 XP。分数只记录练习。</p>'
 }
 function subject(t){
@@ -346,7 +386,7 @@ function book(){
  return heading('复习本','先回想，再翻讲解。答错本轮再练，明天再见。')+(due().length?note('今天有 '+due().length+' 条到期，先复习最多 3 条。','due','开始复习'):'')+'<div class="tabs">'+[['base','必记卡'],['due','到期复习'],['err','错题'],['stars','收藏']].map(([i,n])=>btn('tab:'+i,n,tab===i?'on':'')).join('')+'</div><div class="list">'+(all.length?all.map(id=>{
  let q=Q[id],r=D.r[id];return '<div class="flat"><div class="bookrow"><div class="grow"><div class="meta">'+topics[q.t]+'　·　'+(r?.due?(r.due<=day()?'今天复习':'下次 '+r.due):r?.uses?'已学':'待学')+(r?.errs?'　·　错过 '+r.errs+' 次':'')+'</div><h3>'+(q.title||q.forms[0][0])+'</h3></div>'+pin(id)+btn('single:'+id,'练一题','btn white')+'</div><details class="gap"><summary>'+(q.rule||'查看答案与讲解')+'</summary><p>'+(q.intro||q.forms[0][1])+'</p><p>'+q.ex+'</p><p class="ribbon">'+q.act+'</p><p>'+source(q)+'</p></details></div>'}).join(''):'<div class="flat">'+({due:'今天没有到期的卡片。可以先学新内容。',err:'还没有错题。以后答错了，这里会自动收好。',stars:'答题时点书签，可以把想再读的题放进来。'})[tab]+'</div>')+'</div>'
 }
-init(); render();
+
 
 const frameLabels=['先了解人','说清动作','安排练习','饮食与恢复','观察和复评'];
 const prompts=[
@@ -359,11 +399,25 @@ const refs=[
 '未成年人另看发育、理解和监护安排，确保合格监督。推胸中肱三头肌参与伸肘，先观察动作。把技术练习放在能集中注意的时候，两次都可覆盖主要肌群。撞头后头晕立即停训并就医评估。长期节食且恢复差时，不继续施压。能稳定完成再小步进阶，动作失控就退一级。',
 '例如，25 名练过深蹲的男性做了 8 周训练，小林是初学者。两种速度方案的力量变化没显示明确组间差异。先保留容易执行的动作记录和余力反馈。研究没比较饮食，不能用来改菜单。可约两周后核对完成次数和动作稳定度，区分执行问题与训练效果。'
 ];
+const cases=Array(3).fill(['小林的第一节课','小林是健康成年新手，每周能来两次。她想变强，也想试试健身拳击，担心练得太累。']);
+for(let [name,story,fields,ref] of [
+['看懂一周记录','小林两次推胸分别做了 3 组和 2 组。空击 4 轮，每轮 90 秒。晚饭常在路上解决。',['还缺哪些训练和恢复记录？','推胸怎么固定起点和终点？','本周推胸多少组，空击总共几分钟？','拿一件食物，按实际份量读一次标签。','下周要按同一口径记哪两件事？'],'推胸 5 个工作组，空击净时间 6 分钟。另记组间休息、动作质量和剩余次数。对照食品标签单位与实际份量，下次先问真实执行情况。'],
+['讲给第一次训练的人','小周想学平板卧推和空击。平板推到一半会停住，打直拳后容易向前多迈一步。',['你想先了解他的练习史和哪些感受？','用一句话讲清推起、停住和慢慢放下。','怎么把平衡和出拳拆开练？','怎样询问练前进食是否影响舒适度？','请他演示一次，你用什么判断听懂了？'],'先确认没有异常不适。在有保护的轻负荷下把推起、保持和控制下放分开演示。先练原地平衡，再慢速空击回位。询问上次进食及感受，最后让他复述动作要领。'],
+['时间有限，怎么排课','小方想提高推胸表现，每周只有两次 30 分钟，还想保留无接触拳击。',['哪件事是他最在意的？','怎样让两次推胸能互相比较？','写一份两天的安排，再写时间变短时先删什么。','如果训练后要赶车，怎样让吃饭更方便？','什么时候考虑加一点阻力？什么时候先不加？'],'确认目标优先级。保留热身、保护和主要动作，把一周练习分开，技术练习放在仍能专注时。时间不够就减少次要项目。商量方便的餐食，按技术和余力复评。'],
+['临时调整一堂课','小杨最近训练量大、持续少吃，今天明显疲惫。他还想临时追加强度。',['先问哪些变化，有哪些情况需要专业评估？','什么表现会让你中止这个动作？','如何回应临时加量？','怎么在保护隐私的前提下建议求助？','下次开始训练前需要确认什么？'],'不追加强度，先确认异常症状和变化时间，必要时停训。长期摄入不足和表现变差需要专业评估，避免自行诊断。私下讨论并协助联系医师或运动营养专业人员。'],
+['报表里的进步','小雨原来 10 次中稳定回位 7 次，现在 20 次中稳定回位 15 次。两次记录的节奏不详。',['除了达标次数还要问什么？','怎么定义稳定回位？','如何安排下一次可比较的小测试？','练前餐和休息怎样简单记录？','算出两次达标率，能下多大结论？'],'达标率从 70% 到 75%，提高 5 个百分点。节奏、疲劳和总次数不同，先不急着下结论。统一口令、次数和间歇，记录练前状态后复测。'],
+['研究能用到课堂吗','从中文周读选一篇新论文。假设有学员想照着论文立刻改计划。',['研究对象和学员有何不同？','论文中的动作或测量究竟是什么？','比较组、训练时长和观察到的差异是什么？','论文能回答饮食或恢复问题吗？','写一句保留意见和一个可验证的下一步。'],'先复述人群、比较、时间与结果。把未测指标、没发现差异和明确等效分开。不要用一项短期结果改整套计划。先核对原文，再选择可观察的复评指标。'],
+['独立交接一位学员','一位青少年刚结束初学阶段，下周学校将增加球训。家长希望马上加重量。',['还要征求谁的意见，了解哪些安排？','用孩子听得懂的话教一个动作。','保留什么任务，出现什么表现就降低难度？','怎样谈饮食与恢复，哪些事交给专业人员？','给下一位教练写出可核对的复评条件。'],'了解孩子意愿、校内训练与恢复，和监护人共同定目标。先看动作控制和监督条件，再考虑负荷，不因家长期待直接加重。交接要有起点、执行、反馈、边界和下次观察日期。']
+]){cases.push([name,story]);prompts.push(fields);refs.push(ref)}
+function stageTabs(selected,action){
+ return '<div class="chapgrid">'+STAGES.map((name,i)=>btn(action+':'+i,'<small>'+String(i+1).padStart(2,'0')+'</small> '+name+'<span>'+(action==='stage'?stageScore(i)+'/15':D.history.some(h=>h.stage===i)?'✓':'')+'</span>',selected===i?'on':'')).join('')+'</div>'
+}
+
 function framework(){
  let i=frameStep,d=D.drafts[i]||[],hist=[...D.history].reverse(),last=hist[0],reading=D.notes[0];
- let html=btn('map','返回学习地图','back')+heading('我的教练框架','同一个案例，分三次思考。先写下自己的判断，再对照示例。')+'<div class="tabs">'+STAGES.map((s,k)=>btn('frame:'+k,s,k===i?'on':'')).join('')+'</div><div class="card frame"><h3>小林的第一节课</h3><p>小林是健康成年新手，每周能来两次。她想变强，也想试试健身拳击，担心练得太累。</p><p class="small muted">当前阶段已答对 '+stageScore(i)+' / 15 题。可以提前尝试，写不完整的地方留到下一版。</p></div>';
- if(i===2)html+=reading?'<div class="flat gap"><b>最近一篇研究笔记</b><p>'+esc(reading.title)+'</p><p class="notetext">'+esc(reading.text)+'</p></div>':'<p class="gap">'+btn('scan','先去挑一篇研究','plain')+'</p>';
- html+='<div class="card space stack">'+frameLabels.map((l,j)=>'<div><label for="f'+j+'" class="flex"><span class="num">'+(j+1)+'</span><strong>'+l+'</strong></label><p>'+prompts[i][j]+'</p><textarea data-field="'+j+'" id="f'+j+'" maxlength="1600" placeholder="试着用自己的话说……">'+esc(d[j])+'</textarea></div>').join('')+'<div class="flat"><b>保存前，给自己过一遍</b><p>我说清了适用的人、这样做的理由和需要停下的情况吗？下次能用具体记录验证吗？</p></div><details><summary>看一份参考思路</summary><p>'+refs[i]+'</p><p class="meta">供自我对照，实际带课还需现场评估和专业指导。</p></details><div class="actions">'+btn('snapshot','保存这一版')+btn('outframe','导出框架','btn white')+'</div><span class="meta">草稿自动保存在当前浏览器。保存版本会保留当时的内容，请勿写入会员姓名和健康隐私。</span></div>';
+ let html=btn('map','返回学习地图','back')+heading('我的教练框架','每过五关，练一次完整判断。存下第一版，以后可以回来重写。')+stageTabs(i,'frame')+'<div class="card frame"><h3>'+cases[i][0]+'</h3><p>'+cases[i][1]+'</p><p class="small muted">当前阶段已答对 '+stageScore(i)+' / 15 题。可以提前尝试，写不完整的地方留到下一版。</p></div>';
+ if(i===2||i>=8)html+=reading?'<div class="flat gap"><b>最近一篇研究笔记</b><p>'+esc(reading.title)+'</p><p class="notetext">'+esc(reading.text)+'</p></div>':'<p class="gap">'+btn('scan','先去挑一篇研究','plain')+'</p>';
+ html+='<div class="card space stack">'+frameLabels.map((l,j)=>'<div><label for="f'+j+'" class="flex"><span class="num">'+(j+1)+'</span><strong>'+l+'</strong></label><p>'+prompts[i][j]+'</p><textarea data-field="'+j+'" id="f'+j+'" maxlength="1600" placeholder="试着用自己的话说……">'+esc(d[j])+'</textarea></div>').join('')+'<div class="flat"><b>保存前，给自己过一遍</b><p>我说清了适用的人、这样做的理由和需要停下的情况吗？下次能用具体记录验证吗？</p></div><details><summary>看一份参考思路</summary><p>'+refs[i]+'</p><p class="meta">供自我对照，实际带课还需现场评估和专业指导。</p></details><div class="actions">'+btn('snapshot','保存这一版')+btn('outframe','导出框架','btn white')+btn('resume',next()<0?'返回自习室':'继续主课','plain')+'</div><span class="meta">草稿自动保存在当前浏览器。保存版本会保留当时的内容，请勿写入会员姓名和健康隐私。</span></div>';
  if(last)html+='<h2 class="space">我的成长记录</h2><div class="gap list">'+hist.map((h,n)=>'<details class="flat" '+(!n?'open':'')+'><summary>第 '+(hist.length-n)+' 版 · '+esc(h.date)+' · '+STAGES[h.stage]+'</summary>'+h.fields.map((v,j)=>'<p><b>'+frameLabels[j]+'</b></p><div class="notetext">'+esc(v||'还没想好')+'</div>').join('')+'</details>').join('')+'</div>';return html
 }
 function snapshot(){
@@ -375,7 +429,7 @@ function snapshot(){
 function outframe(){
  let hist=D.history.map((h,i)=>'## 第 '+(i+1)+' 版 · '+STAGES[h.stage]+' · '+h.date+'\n'+frameLabels.map((l,j)=>'\n### '+l+'\n'+(h.fields[j]||'待补充')).join('\n')).join('\n\n');
  let drafts=Object.keys(D.drafts).map(i=>'## '+STAGES[i]+'草稿\n'+frameLabels.map((l,j)=>'\n### '+l+'\n'+(D.drafts[i][j]||'待补充')).join('\n')).join('\n\n');
- download('# 我的教练框架\n\n'+hist+'\n\n'+drafts+'\n\n# 研究笔记\n\n'+D.notes.map(n=>'## '+n.date+' · '+n.title+'\n'+n.url+'\n\n'+n.text).join('\n\n'),'教练框架-'+day()+'.md','text/markdown')
+ download('# 我的教练框架\n\n'+hist+'\n\n'+drafts+'\n\n# 研究笔记\n\n'+D.notes.map(n=>'## '+n.date+' · '+n.title+'\n'+n.url+'\n\n'+n.text).join('\n\n')+'\n\n# 每日复盘\n\n'+Object.entries(D.practice).filter(([k,v])=>v.text).map(([k,v])=>'## '+k+'\n'+v.text).join('\n\n'),'教练框架-'+day()+'.md','text/markdown')
 }
 const articles=[['s3','一节课的组数有上限吗？'],['s5','数字更大，就算研究赢了吗？'],['s1','健康成年人要练到力竭吗？'],['b1','上勾拳的力量从哪来？'],['b3','短期热身能说明长期效果吗？'],['n5','减脂要追求最快吗？'],['n3','蛋白质排名，看的是哪种效果？'],['n4','低能量与运动表现'],['a5','半程和全程可以直接比较吗？'],['a3','长肌位的优势有多大？'],['a1','比较两种腿弯举'],['y2','青少年的进步，只看肌肉量吗？'],['y1','孩子什么时候能开始练力量？']];
 const topicTabs=()=>'<div class="tabs">'+topics.map((n,i)=>btn('feed:'+i,n,feed===i?'on':'')).join('')+'</div>';
@@ -383,49 +437,156 @@ const absurl=id=>'https://pubmed.ncbi.nlm.nih.gov/'+id+'/';
 const official=t=>'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(FEEDS[t][2])+'&sort=date';
 const pid=id=>'paper'+id;
 function research(){
- let h=heading('前沿研究','每周挑一篇。看它研究了谁、量了什么，再决定自己的课堂要不要改。')+'<div class="tabs">'+[['guide','中文精读'],['live','最新论文'],['saved','我的笔记']].map(([v,n])=>btn('mode:'+v,n,mode===v?'on':'')).join('')+'</div>';
+ let h=heading('前沿研究','每周挑一篇，用两句话讲清它发现了什么，什么还不能确定。')+'<div class="tabs">'+[['week','中文周读'],['guide','专题精读'],['saved','我的笔记']].map(([v,n])=>btn('mode:'+v,n,mode===v?'on':'')).join('')+'</div>';
  if(mode==='saved')return h+'<div class="row wrap"><h2>读过 '+D.reads.length+' 篇 · 笔记 '+D.notes.length+' 条</h2>'+btn('frame:2','用笔记更新框架','plain')+'</div><div class="gap list">'+(D.notes.length?D.notes.map(n=>'<div class="flat"><p class="meta">'+esc(n.date)+'</p><h3>'+link(n.url,n.title)+'</h3><p class="notetext">'+esc(n.text)+'</p>'+btn('write:'+n.id,'修改笔记','plain gap')+'</div>').join(''):'<div class="flat">读到值得记的文章，点「写笔记」，这里就会留下你的判断。</div>')+'</div>';
- h+=topicTabs();if(mode==='guide')return h+'<div class="list">'+articles.filter(([id])=>Q[id].t===feed).map(([id,title])=>{let q=Q[id];return '<article class="card"><div class="row"><span class="chip">'+SOURCES[q.src][1]+' · '+SOURCES[q.src][2]+'</span><span class="meta">'+(D.reads.includes(String(q.src))?'已读':'')+'</span></div><h2 class="gap">'+title+'</h2><p>'+q.ex+'</p><p class="ribbon">'+q.act+'</p><p>'+source(q)+'</p><div class="actions">'+btn('write:'+q.src,icon('pen',17)+'写笔记','btn white')+readButton(q.src)+btn('single:'+id,'练一道题','plain')+'</div></article>'}).join('')+'</div>';
- let cache=D.cache[feed],a=cache?.list||SNAPSHOT[feed];
- return h+'<div class="card"><div class="row wrap"><h3>Europe PMC · '+topics[feed]+'</h3>'+btn('refresh',icon('refresh',17)+(loading[feed]?'检索中…':'刷新'),'plain')+'</div><p class="muted small">打开本页时按专项查新，每天首次自动刷新。新收录的论文只显示题录，尚未逐篇评读。</p><p class="small">'+(loading[feed]?'正在检索最新论文。':failed[feed]?'暂时连不上文献库。可以稍后重试或直接查 PubMed。':'')+(cache?' 最近成功检索于 '+esc(cache.at)+'。':' 当前为 2026 年 12 月 30 日保存的题录。')+'</p><p class="small">'+link(official(feed),'在 PubMed 按日期查看')+'</p><details class="gap"><summary>怎么读英文摘要？</summary><p>先用浏览器翻译。找 Methods（研究方法），确认人群、比较组和时长。再读 Results（结果），分清组间差异和组内变化。最后看限制，别只读标题。</p></details></div><div class="list gap">'+a.map(p=>'<div class="flat"><div class="meta">'+esc(p.date)+' · '+esc(p.journal)+' · '+esc(p.type)+'</div><h3 class="gap">'+link(absurl(p.id),p.title)+'</h3><div class="actions">'+btn('write:'+p.id,'写笔记','plain')+readButton(p.id)+'</div></div>').join('')+'</div>'
+ h+=topicTabs();if(mode==='week')return h+weekPage();if(mode==='guide')return h+'<div class="list">'+articles.filter(([id])=>Q[id].t===feed).map(([id,title])=>{let q=Q[id];return '<article class="card"><div class="row"><span class="chip">'+SOURCES[q.src][1]+' · '+SOURCES[q.src][2]+'</span><span class="meta">'+(D.reads.includes(String(q.src))?'已读':'')+'</span></div><h2 class="gap">'+title+'</h2><p>'+q.ex+'</p><p class="ribbon">'+q.act+'</p><p>'+source(q)+'</p><div class="actions">'+btn('write:'+q.src,icon('pen',17)+'写笔记','btn white')+readButton(q.src)+btn('single:'+id,'练一道题','plain')+'</div></article>'}).join('')+'</div>';
+ return h
 }
 function readButton(id){return btn('read:'+id,D.reads.includes(String(id))?icon('check',16)+'已读':'标记已读','plain')}
-function checkFresh(){if(!failed[feed]&&!loading[feed]&&D.cache[feed]?.day!==day())fetchPapers(feed)}
-function tidy(s){return String(s||'').replace(/&lt;.*?&gt;|<[^>]+>/gi,'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").slice(0,420)}
-async function fetchPapers(t){
- if(loading[t])return;loading[t]=true;failed[t]=false;
- if(page==='scan'&&mode==='live'&&feed===t)render();
- let ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),8000);
- try{
-  let query='SRC:MED AND ('+FEEDS[t][1]+') AND FIRST_PDATE:['+(Number(day().slice(0,4))-1)+'-01-01 TO '+day()+'] sort_date:y';
-  const resp=await fetch('https://www.ebi.ac.uk/europepmc/webservices/rest/search?'+new URLSearchParams({query,format:'json',pageSize:'15',resultType:'lite'}),{signal:ctrl.signal,credentials:'omit',referrerPolicy:'no-referrer'});
-  if(!resp.ok)throw Error('network');let items=(await resp.json()).resultList.result;
-  let list=items.filter(p=>/^\d+$/.test(p.pmid)&&p.title&&!/retract|erratum|correction to/i.test(p.pubType+' '+p.title)).slice(0,10).map(p=>({id:p.pmid,title:tidy(p.title),date:p.firstPublicationDate,journal:tidy(p.journalTitle),type:/meta-analysis/i.test(p.pubType)?'荟萃分析':/systematic review/i.test(p.pubType)?'系统综述':/randomized controlled/i.test(p.pubType)?'随机对照试验':/review/i.test(p.pubType)?'综述':'期刊论文'}));
-  if(!list.length)throw Error('none');D.cache[t]={list,day:day(),at:day()+' '+new Date().toTimeString().slice(0,5)};save()
- }catch{failed[t]=true}
- finally{clearTimeout(timeout);loading[t]=false;if(page==='scan'&&mode==='live'&&feed===t)render()}
+let edition=SEED,newsState='',requestedAt=0,visibleNews=6;
+const publicFeed='https://peipei19970924.github.io/sike-study/coach-news.json';
+function usableEdition(d){
+ if(!d||!Array.isArray(d.items)||d.items.length>2500||d.items.length<SEED.items.length||!/^\d{4}-\d\d-\d\d$/.test(d.checked)||d.checked<SEED.checked)return false;
+ return d.items.every(p=>p&&typeof p.id==='string'&&/^\d{5,11}$/.test(p.id)&&Number.isInteger(p.topic)&&topics[p.topic]&&['title','date','zh','journal','limit','finding','added'].every(k=>typeof p[k]==='string'&&p[k].length<1100)&&p.finding&&p.zh);
 }
+function applyEdition(d){
+ if(!usableEdition(d)||d.checked<edition.checked)return false;
+ // Never lose the edited first issue to an older CDN copy.
+ let seeds=new Map(SEED.items.map(x=>[x.id,x]));
+ edition={...d,items:d.items.map(x=>seeds.get(x.id)||x)};
+ return true
+}
+try{applyEdition(JSON.parse(localStorage.getItem('mf-reading-feed-v2')))}catch{}
+async function checkNews(force=false){
+ if(newsState==='loading'||(!force&&Date.now()-requestedAt<900000))return;
+ requestedAt=Date.now();newsState='loading';if($('newsStatus'))$('newsStatus').textContent='检查周读更新中…';
+ const ctrl=new AbortController(),alarm=setTimeout(()=>ctrl.abort(),9000);
+ try{
+   const response=await fetch(publicFeed,{credentials:'omit',cache:'no-store',referrerPolicy:'no-referrer',signal:ctrl.signal});
+   if(!response.ok||!applyEdition(await response.json()))throw Error('feed');
+   newsState='ok';try{localStorage.setItem('mf-reading-feed-v2',JSON.stringify(edition))}catch{}
+ }catch{newsState='offline'}finally{
+   clearTimeout(alarm);if(page==='scan'&&mode==='week'){let opened=[...document.querySelectorAll('#main details[open]')].map(d=>d.id);render();opened.forEach(k=>{if($(k))$(k).open=true})}
+ }
+}
+const weeklyItems=t=>edition.items.filter(x=>x.topic===t).sort((a,b)=>b.added.localeCompare(a.added)||b.date.localeCompare(a.date));
+function weekPage(){
+ let a=weeklyItems(feed),count=a.filter(p=>!D.reads.includes(p.id)).length;
+ let status=newsState==='offline'?'暂时无法联网，已保留上次的中文内容。':newsState==='loading'?'正在检查更新…':'';
+ let h=dueReadNotice()+'<div class="card frame"><div class="row wrap"><h3 class="flex">'+pixel('cat',30)+'中文周读 · '+count+' 篇未读</h3>'+btn('reloadNews',icon('refresh',16)+'检查更新','plain')+'</div><p class="small">每周一自动查找五个专项的新论文，每项最多选一篇。机译可能有误，做决定前请核对英文摘要。</p><p class="meta">最近检索 '+esc(edition.checked)+'　·　共 '+edition.items.length+' 篇　<span id="newsStatus" aria-live="polite">'+status+'</span></p></div><div class="list gap">';
+ h+=a.slice(0,visibleNews).map(p=>{
+  let q=ids.find(id=>String(Q[id].src)===p.id);
+  let question=['这篇论文测的是力量、肌肉变化，还是日常功能？','它测的是出拳表现、经验分组，还是恢复？','对照组吃了什么？研究测的是实际表现还是其他指标？','练的是哪一段动作，量的是哪块肌肉、哪个时间点？','孩子的年龄、训练经验和我带的学员接近吗？'][feed];
+  return '<article class="card newsitem"><div class="row wrap"><span class="chip">'+(p.reviewed?'中译已核对':p.machine?'机器编译 · 待核对':'中文导读')+'</span><span class="meta">收录 '+esc(p.added)+'</span></div><h2 class="gap">'+esc(p.zh)+'</h2><p>'+esc(p.finding)+'</p><p class="ribbon"><b>读到这里，先想一步</b><br>'+esc(p.limit)+'</p><details class="gap" id="orig'+p.id+'"><summary>对照英文原文</summary><p lang="en">'+link(absurl(p.id),p.title)+'</p>'+(p.excerpt?'<p lang="en">'+esc(p.excerpt)+'</p>':'')+'<p class="small">'+esc(p.journal)+' · '+esc(p.date)+' · '+link(absurl(p.id),'查阅完整摘要 ↗')+'</p></details><details class="gap" id="idea'+p.id+'"><summary>把它讲给会员听</summary><p>'+question+'</p><p>先说一句“研究在什么条件下发现了什么”，再说一句“这还不能证明什么”。想好下次要看哪个指标，写进笔记。</p></details><div class="actions">'+btn('write:'+p.id,icon('pen',17)+(D.notes.some(n=>n.id===p.id)?'我的笔记':'写笔记'),'btn white')+btn('quiz:'+p.id,'读后测','plain')+readButton(p.id)+(q?btn('single:'+q,'练相关题','plain'):'')+'</div></article>'
+ }).join('');
+ return h+'</div>'+(visibleNews<a.length?btn('moreNews','再看 6 篇','btn white gap'):'')+'<p class="gap small muted">检索来源为 Europe PMC 收录的 PubMed 记录。'+link(official(feed),'自己查阅更多原文 ↗')+'</p>'
+}
+function pathways(){
+ let log=D.practice[day()],n=log?.answers.length||0;
+ return (recallDue().length?'<div class="gap">'+dueReadNotice()+'</div>':'')+'<div class="extras"><button data-a="daily" class="card" style="background:#fff4d7">'+pixel('star',36)+'<span><strong>每日加练　'+n+'/3</strong><small>'+(n===3?'今天已完成，回看讲解':'换组数据，练一次带课判断')+'</small></span><b>›</b></button><button data-a="weekly" class="card" style="background:#e5f8ee">'+icon('scan',31)+'<span><strong>中文周读</strong><small>每周一查新 · 读懂研究结论</small></span><b>›</b></button></div>'
+}
+
+let activeReading=null;
+function quizReading(id){
+ let paper=edition.items.find(x=>x.id===id);if(!paper)return;
+ let others=weeklyItems(paper.topic).filter(p=>p.id!==id&&p.zh!==paper.zh);
+ if(others.length<2)return;
+ const i=Math.floor(Math.random()*others.length),opt=[paper,others[i],others[(i+1)%others.length]];
+ activeReading={paper,opt};
+ pop('读后测 · 找回这项研究','<p class="meta">下面的中文内容来自哪篇论文？</p><div class="ribbon">'+esc(paper.finding)+'</div><div class="choices gap">'+shuffle().map((j,k)=>btn('match:'+j,'<span class="key">'+'ABC'[k]+'</span><span>'+esc(opt[j].zh)+'</span>','opt')).join('')+'</div><p class="meta gap">练习把一项发现与对应研究联系起来。机译内容请对照原文。</p>');
+ $('modal').scrollTop=0
+}
+function matchReading(n){
+ if(!activeReading||![0,1,2].includes(n))return;
+ let {paper:p,opt}=activeReading;activeReading=null;
+ let ok=n===0;
+ D.picks=D.picks.filter(x=>x.id!==p.id);
+ D.picks.push({id:p.id,ok,date:day(),due:day(ok?7:1)});
+ if(!D.days.includes(day()))D.days.push(day());
+ save();
+ pop(ok?'答对了 · 一周后回看':'再看一眼 · 明天回想','<h3>'+esc(p.zh)+'</h3><p class="gap">'+esc(p.finding)+'</p>'+(ok?'':'<p class="gap muted">你选的研究另有关注点。</p><p>'+esc(opt[n].finding)+'</p>')+'<div class="ribbon">'+esc(p.limit)+'</div><div class="actions">'+btn('write:'+p.id,'记下我的判断')+btn('close','完成','btn white')+'</div>');$('modal').scrollTop=0;render()
+}
+function recallDue(){
+ return D.picks.filter(r=>r?.due<=day()&&edition.items.some(x=>x.id===r.id)).sort((a,b)=>a.due.localeCompare(b.due))
+}
+function dueReadNotice(){
+ let a=recallDue();
+ return a.length?note('有 '+a.length+' 篇周读到了回想时间。','quiz:'+a[0].id,'练一篇'):''
+}
+
+function todaysDrills(date=day()){
+ let seed=Math.floor(Date.parse(date+'T00:00:00Z')/86400000),n=seed*991;
+ const pick=k=>{n=(Math.imul(n,1664525)+1013904223)>>>0;return Math.floor(n/4294967296*k)};
+ const name=['小乔','阿文','小柳','小林','阿杰','小朗'][pick(6)];
+ let a=2+pick(4),b=1+pick(4),s=3+pick(4),m=8+pick(6),rate=2+pick(7),pack=2+pick(4),deg=10+pick(6)*5,stop=75+pick(8)*5;
+ let set=[
+ [0,name+'周二做了 '+a+' 组划船，周五又做 '+b+' 组。周五另有 2 组热身。按工作组算，本周划船多少组？',a+b,a+b+2,a+b+1,'组','只加工作组。'+a+' ＋ '+b+' ＝ '+(a+b)+'，热身组单列。'],
+ [1,name+'做了 '+s+' 轮无接触空击，每轮 '+a+' 分钟，轮与轮之间休息 1 分钟。最后一轮结束时共用多久？',s*a+s-1,s*a,s*a+s,'分钟','空击 '+s*a+' 分钟，加中间 '+(s-1)+' 次间歇。最后一轮结束就停表。'],
+ [2,name+'吃了一份 '+pack*100+' 克的食物，每 100 克含蛋白质 '+rate+' 克。整份含多少蛋白质？',rate*pack,rate,rate*(pack+1),'克','实际份量是标示单位的 '+pack+' 倍。蛋白质含量乘 '+pack+'。'],
+ [3,'同一侧测量，膝关节由屈曲 '+deg+'° 到屈曲 '+stop+'°。这一段活动的幅度是多少？',stop-deg,stop,stop+deg,'°','两个端点相减。'+stop+' − '+deg+' ＝ '+(stop-deg)+'。'],
+ [4,'孩子做了 '+m+' 次坐站，其中 '+a+' 次需要提醒才能站稳。按事先标准，能独立完成的是几次？',m-a,m,m-a+1,'次','总次数减去需要帮助的次数。'+m+' − '+a+' ＝ '+(m-a)+'。'],
+ [0,'同一动作做 '+s+' 组，前 '+(s-1)+' 组各 '+m+' 次，最后一组做了 '+(m-b)+' 次。总共多少次？',m*s-b,m*s,m*s+b,'次','先按每组 '+m+' 次算，再减去最后一组少做的 '+b+' 次。'],
+ [1,'无接触组合每轮 '+a+' 分钟，共 '+s+' 轮。训练记录里只算活动时间，应填多少？',a*s,a*s+s-1,a*s+s,'分钟','活动时间不含休息。'+a+' × '+s+' ＝ '+a*s+'。'],
+ [2,'一盒饮品有 '+a+' 份，每份标注 '+m+' 克碳水。还剩一份没喝，共喝了多少克碳水？',(a-1)*m,a*m,(a+1)*m,'克','喝掉的是 '+(a-1)+' 份，每份 '+m+' 克。'],
+ [3,'肘从屈曲 '+stop+'° 开始，向伸直方向移动 '+deg+'°，此时屈曲角度是多少？',stop-deg,stop+deg,deg,'°','用伸直为零的计法，伸肘时屈曲角度减小。'],
+ [4,'小组里 '+a+' 位小朋友轮流示范。每人 '+b+' 次，每次只看一人。需要观察多少次？',a*b,a*b+a,a*b+1,'次','人数乘每人的次数。别漏掉轮流观察需要的时间。']
+ ];
+ const make=([t,q,x,y,z,u,ex])=>({t,form:[q,...[x,y,z].map(v=>v+' '+u)],ex});
+ let first=seed%10,second=(first+1+pick(4))%10;
+ let pool=ids.filter(id=>Q[id].stage>=1&&!Q[id].base&&![first%5,second%5].includes(Q[id].t));
+ let q=Q[pool[pick(pool.length)]];
+ return [make(set[first]),make(set[second]),{t:q.t,form:q.forms[0],ex:q.ex+' '+q.act,src:q.src}]
+}
+function dailyPage(){
+ let log=D.practice[day()]||{answers:[],text:''},pack=todaysDrills(),i=log.answers.length,done=i===3;
+ let html=btn('home','返回今日闯关','back')+heading('每日加练','两道换数字的应用题，加一道主课案例。按手机日期换题，独立于主课进度。');
+ html+='<div class="row gap wrap"><span class="chip">'+day()+'</span><strong>已练 '+i+' / 3　·　累计 '+Object.values(D.practice).filter(x=>x.answers.length===3).length+' 天</strong></div>';
+ if(done){
+  html+='<div class="card space frame"><h2 class="flex">'+pixel('star',36)+'今日答对 '+log.answers.filter(v=>v===0).length+' / 3</h2><p>选一个今天最容易出错的地方，试着讲给刚入门的会员听。</p><textarea id="recap" aria-label="今日复盘" maxlength="1200" placeholder="我会这样讲……">'+esc(log.text)+'</textarea><small>只保存在本机，可随框架一起导出。</small><div class="actions">'+btn('weekly','读中文周读')+btn('map','回到主课','btn white')+'</div></div>'
+ }else{
+  let q=pack[i],order=[0,1,2],off=(Math.floor(Date.parse(day()+'T00:00:00Z')/86400000)*7+i*11)%6;
+  order=[[1,0,2],[0,2,1],[2,1,0],[1,2,0],[2,0,1],[0,1,2]][off];
+  if(i>0){let prev=pack[i-1];html+='<div class="flat gap" role="status"><b class="purple">'+(log.answers[i-1]===0?'上一题答对了':'上一题再想想')+'　'+prev.form[1]+'</b><p class="small">'+prev.ex+'</p></div>'}
+  html+='<div class="card space"><div class="flex">'+pixel(pic[q.t],38)+'<b>'+topics[q.t]+'　·　'+(i<2?'算一算':'带课判断')+'</b></div><h2 class="gap">'+q.form[0]+'</h2><div class="choices gap">'+order.map((v,j)=>btn('practice:'+v,'<span class="key">'+'ABC'[j]+'</span>'+q.form[1+v],'opt')).join('')+'</div></div>'
+ }
+ html+='<div class="list gap">'+pack.slice(0,done?i:0).map((q,j)=>'<article class="flat"><h3>'+(log.answers[j]===0?'答对了':'再想一下')+' · 第 '+(j+1)+' 题</h3><p>'+q.form[0]+'</p><p class="purple"><b>答案　'+q.form[1]+'</b></p><p>'+q.ex+'</p>'+(q.src?source(q):'')+'</article>').reverse().join('')+'</div>';
+ const hist=Object.entries(D.practice).filter(([d,v])=>d!==day()&&v.text.trim()).sort((a,b)=>b[0].localeCompare(a[0]));
+ if(hist.length)html+='<details class="flat gap"><summary>以前的复盘 · '+hist.length+' 篇</summary>'+hist.map(([d,v])=>'<p><b>'+esc(d)+'</b></p><p>'+clean(v.text)+'</p>').join('')+'</details>';
+ return html
+}
+function tryDaily(v){
+ if(page!=='daily'||![0,1,2].includes(v))return;
+ let log=D.practice[day()]??={answers:[],text:''};if(log.answers.length>=3)return;
+ log.answers.push(v);if(!D.days.includes(day()))D.days.push(day());
+ save();render();if(v===0)celebrate(10);window.scrollTo(0,0)
+}
+
 let workingPaper;
 function writePaper(id){
- let saved=D.notes.find(n=>n.id===id),p=(D.cache[feed]?.list||SNAPSHOT[feed]).find(a=>a.id===id),title=saved?.title||p?.title||SOURCES[id]?.[3];if(!title)return;
+ let saved=D.notes.find(n=>n.id===id),p=edition.items.find(a=>a.id===id),title=saved?.title||p?.zh||SOURCES[id]?.[3];if(!title)return;
  workingPaper={id,title,url:absurl(id)};
- pop('研究笔记','<h3>'+link(workingPaper.url,title)+'</h3><p class="gap muted">谁和谁比？多久？结果是什么？哪些人不能直接照搬？我会改哪一步，何时再看？</p><textarea maxlength="4000" id="papertext" rows="7" aria-label="研究笔记" placeholder="用自己的话，记下一条判断和一条疑问。">'+esc(saved?.text||D.papers[id]||'')+'</textarea><div class="actions">'+btn('storepaper','保存笔记')+btn('close','先留草稿','plain')+'</div>')
+ pop('研究笔记','<h3>'+link(workingPaper.url,title)+'</h3><p class="gap muted">谁和谁比？多久？结果是什么？哪些人不能直接照搬？我会改哪一步，何时再看？</p><textarea maxlength="4000" id="papertext" rows="7" aria-label="研究笔记" placeholder="用自己的话，记下一条判断和一条疑问。">'+esc(D.papers[id]??saved?.text??'')+'</textarea><div class="actions">'+btn('storepaper','保存笔记')+btn('close','先留草稿','plain')+'</div>')
 }
 function savePaper(){let text=$('papertext').value.trim(),id=workingPaper.id;if(!text){$('papertext').placeholder='先记一句自己的判断。';$('papertext').focus();return}D.notes=D.notes.filter(n=>n.id!==id);D.notes.unshift({...workingPaper,date:day(),text});delete D.papers[id];if(!D.reads.includes(id))D.reads.push(id);save();$('modal').close();render();toast('已保存到研究笔记')}
 
 
 function prefs(){
- pop('学习存档','<div class="flat"><h3>'+D.xp+' XP　·　累计学习 '+D.days.length+' 天</h3><p>答对 '+score(ids)+' / 45 题　·　写下 '+D.history.length+' 版框架</p><div class="track"><i style="width:'+score(ids)*100/45+'%"></i></div></div><p class="gap">每次学一关，先学基础，再带课、读研究。必记卡和错题在答对后隔 1、3、7、14、30 天复习，之后每 30 天再练。答错会在本轮末尾重练一次，明天再复习。</p><p class="gap">课程页面公开，进度和笔记只存在当前浏览器，不会自动同步。更换浏览器、清理数据或移动本地文件前，请先导出存档。</p><div class="actions">'+btn('export','导出存档')+btn('import','导入存档','btn white')+'</div><p class="small muted gap">用于个人学习和复盘。遇到伤病或特殊营养需求，请由合适的专业人员评估。练习分数不代表执教资质。</p>')
+ pop('学习存档','<div class="flat"><h3>'+D.xp+' XP　·　累计学习 '+D.days.length+' 天</h3><p>答对 '+score(ids)+' / '+ids.length+' 题　·　写下 '+D.history.length+' 版框架</p><div class="track"><i style="width:'+score(ids)*100/ids.length+'%"></i></div></div><p class="gap">主课 50 关，每关 3 题。每日加练另计，每周看一篇中文研究。必记卡和错题在答对后隔 1、3、7、14、30 天复习，之后每 30 天再练。答错会在本轮末尾重练一次，明天再复习。</p><p class="gap">课程页面公开，进度和笔记只存在当前浏览器，不会自动同步。更换浏览器、清理数据或移动本地文件前，请先导出存档。</p><div class="actions">'+btn('export','导出存档')+btn('import','导入存档','btn white')+'</div><p class="small muted gap">用于个人学习和复盘。遇到伤病或特殊营养需求，请由合适的专业人员评估。练习分数不代表执教资质。</p>')
 }
 function download(value,name,type){let b=new Blob([value],{type:type+';charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},3000)}
 function valid(old){
  const isid=id=>typeof id==='string'&&ids.includes(id),str=s=>typeof s==='string',date=s=>str(s)&&/^\d{4}-\d{2}-\d{2}$/.test(s),num=n=>Number.isSafeInteger(n)&&n>=0,paper=s=>str(s)&&/^\d{4,12}$/.test(s),arr=a=>Array.isArray(a);
  if(old?.v!==1||!num(old.xp)||!arr(old.days)||!old.days.every(date)||!arr(old.stars)||!old.stars.every(isid)||!arr(old.reads)||!old.reads.every(paper)||!arr(old.history)||!arr(old.notes)||!old.drafts||!old.r)throw Error();
- if(!Object.entries(old.r).every(([i,r])=>isid(i)&&num(r.uses)&&num(r.errs)&&num(r.step)&&r.step<5&&(!r.due||date(r.due)))||!Object.entries(old.drafts).every(([s,f])=>['0','1','2'].includes(s)&&arr(f)&&f.length<=5&&f.every(j=>str(j)||j===null)))throw Error();
- if(!old.history.every(h=>[0,1,2].includes(h.stage)&&date(h.date)&&arr(h.fields)&&h.fields.length===5&&h.fields.every(str))||!old.notes.every(n=>paper(n.id)&&str(n.title)&&str(n.text)&&date(n.date)))throw Error();
+ if(!Object.entries(old.r).every(([i,r])=>isid(i)&&num(r.uses)&&num(r.errs)&&num(r.step)&&r.step<5&&(!r.due||date(r.due)))||!Object.entries(old.drafts).every(([s,f])=>STAGES.map((_,i)=>String(i)).includes(s)&&arr(f)&&f.length<=5&&f.every(j=>str(j)||j===null)))throw Error();
+ if(!old.history.every(h=>Number.isInteger(h.stage)&&!!STAGES[h.stage]&&date(h.date)&&arr(h.fields)&&h.fields.length===5&&h.fields.every(str))||!old.notes.every(n=>paper(n.id)&&str(n.title)&&str(n.text)&&date(n.date)))throw Error();
  let z=empty();for(let k of ['xp','days','r','stars','history','drafts','reads'])z[k]=old[k];z.notes=old.notes.map(n=>({...n,url:absurl(n.id)}));if(old.papers&&Object.entries(old.papers).every(([id,s])=>paper(id)&&str(s)))z.papers=old.papers;
+ if(arr(old.picks))z.picks=old.picks.filter(x=>x&&paper(x.id)&&date(x.date)&&date(x.due)&&typeof x.ok==='boolean').map(x=>({id:x.id,date:x.date,due:x.due,ok:x.ok}));
+ if(old.practice){for(const [k,v] of Object.entries(old.practice)){
+ if(!date(k)||!v||!arr(v.answers)||v.answers.length>3||!v.answers.every(a=>[0,1,2].includes(a))||!str(v.text)||v.text.length>1200)throw Error();
+ z.practice[k]={answers:v.answers,text:v.text}
+ }}
  let s=old.session;
- if(s&&arr(s.list)&&s.list.length>0&&s.list.length<=6&&s.list.every(isid)&&num(s.k)&&s.k<15&&num(s.len)&&s.len<=3&&num(s.index)&&s.index<=s.list.length&&arr(s.opts)&&[0,1,2].every(v=>s.opts.includes(v))&&s.opts.length===3&&arr(s.retried)&&s.retried.every(isid)&&num(s.points)&&num(s.correct)&&(!s.answer||num(s.answer.gain)&&num(s.answer.form)&&Q[s.list[s.index]]?.forms[s.answer.form])){z.session=s;z.lastDay=date(old.lastDay)?old.lastDay:''}
+ if(s&&arr(s.list)&&s.list.length>0&&s.list.length<=6&&s.list.every(isid)&&num(s.k)&&s.k<chapters.length&&num(s.len)&&s.len<=3&&num(s.index)&&s.index<=s.list.length&&arr(s.opts)&&[0,1,2].every(v=>s.opts.includes(v))&&s.opts.length===3&&arr(s.retried)&&s.retried.every(isid)&&num(s.points)&&num(s.correct)&&(!s.answer||num(s.answer.gain)&&num(s.answer.form)&&Q[s.list[s.index]]?.forms[s.answer.form])){z.session=s;z.lastDay=date(old.lastDay)?old.lastDay:''}
  return z
 }
 let incoming;
@@ -435,16 +596,16 @@ $('upload').onchange=async e=>{let file=e.target.files[0];if(!file)return;try{
  }catch{pop('没能读入','请使用从教练自习室导出的 JSON 存档。原来的记录仍在。')}finally{e.target.value=''}};
 function review(){if(due().length){start(due().slice(0,3),'review');setpage('home')}else{tab='due';setpage('book')}}
 function openCourse(k){let c=chapters[k],s=D.session;if(s&&s.kind==='course'&&s.k===k&&s.index<s.list.length){setpage('home');return}let list=passed(k)?c.ids:c.ids.filter(id=>!D.r[id]?.ok);start(list,'course',k);setpage('home')}
-document.addEventListener('input',e=>{let i=e.target.dataset.field;if(i!==undefined){(D.drafts[frameStep]??=[])[+i]=e.target.value;save()}if(e.target.id==='papertext'&&workingPaper){D.papers[workingPaper.id]=e.target.value;save()}});
+document.addEventListener('input',e=>{if(e.target.id==='recap'&&D.practice[day()]){D.practice[day()].text=e.target.value;save();return}let i=e.target.dataset.field;if(i!==undefined){(D.drafts[frameStep]??=[])[+i]=e.target.value;save()}if(e.target.id==='papertext'&&workingPaper){D.papers[workingPaper.id]=e.target.value;save()}});
 document.addEventListener('click',ev=>{
  let b=ev.target.closest('[data-a]');if(!b)return;
  let [a,v]=b.dataset.a.split(':'),n=Number(v),m=$('modal');
  if(m.open&&['close','chapter','restore'].includes(a))m.close();
  switch(a){
  case 'home':init();setpage('home');break;
- case 'map':level=next()<0?2:chapters[next()].stage;setpage('map');break;
+ case 'map':level=next()<0?STAGES.length-1:chapters[next()].stage;setpage('map');break;
  case 'book':tab=due().length?'due':'base';setpage('book');break;
- case 'scan':setpage('scan');break;
+ case 'scan':mode='week';setpage('scan');break;
  case 'settings':prefs();break;
  case 'answer':answer(n);break;
  case 'advance':advance();break;
@@ -460,19 +621,27 @@ document.addEventListener('click',ev=>{
  case 'frame':frameStep=n;setpage('frame');break;
  case 'snapshot':snapshot();break;
  case 'outframe':outframe();break;
- case 'feed':feed=n;render();break;
+ case 'feed':visibleNews=6;feed=n;render();break;
  case 'mode':mode=v;render();break;
  case 'write':writePaper(v);break;
  case 'storepaper':savePaper();break;
  case 'read':D.reads=D.reads.includes(v)?D.reads.filter(id=>id!==v):D.reads.concat(v);save();render();break;
- case 'refresh':fetchPapers(feed);break;
+ case 'weekly':mode='week';feed=D.session?Q[D.session.list[0]].t:0;visibleNews=6;setpage('scan');break;
+ case 'quiz':quizReading(v);break;
+ case 'match':matchReading(n);break;
+ case 'reloadNews':checkNews(true);break;
+ case 'moreNews':visibleNews+=6;render();break;
+ case 'daily':setpage('daily');break;
+ case 'practice':tryDaily(n);break;
  case 'export':download(JSON.stringify({...D,cache:{}},null,2),'教练自习室-'+day()+'.json','application/json');break;
  case 'import':$('upload').click();break;
  case 'restore':if(incoming){D=incoming;incoming=null;save();init();setpage('home');toast('存档已恢复')}break;
  }
 });
 let stamp=day();
-document.addEventListener('visibilitychange',()=>{if(!document.hidden&&day()!==stamp){stamp=day();if(page==='home'){init();render()}if(page==='book'||page==='scan')render()}});
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&day()!==stamp){stamp=day();if(page==='home'){init();render()}if(page==='book'||page==='scan'||page==='daily')render()}});
 
+
+init();render();
 
 })();</script></body></html>
