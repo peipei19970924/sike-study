@@ -1,6 +1,66 @@
 {
  "items": [
   {
+   "id": "43155345",
+   "title": "The impact of biological mechanisms of aging on response variability to resistance training in older adults (BRIO): design and methods of a randomized, placebo-controlled trial.",
+   "date": "2026-12-09",
+   "journal": "Geroscience",
+   "zh": "衰老生物机制对老年人抗阻训练反应变异的影响（BRIO）：一项随机、安慰剂对照试验的设计和方法",
+   "finding": "研究探讨了衰老生物机制对老年人抗阻训练反应变异的影响，发现细胞衰老和DNA甲基化模式与运动功能和胰岛素敏感性变异相关。",
+   "limit": "本研究无法推断抗阻训练对所有老年人的普遍效果。",
+   "topic": 0,
+   "added": "2026-12-30",
+   "machine": true
+  },
+  {
+   "id": "43177326",
+   "title": "Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing.",
+   "date": "2026-12-07",
+   "journal": "Sensors (Basel)",
+   "zh": "拳击技能分析系统SPAR：可穿戴设备在拳击中的应用",
+   "finding": "SPAR系统通过可穿戴传感器分析拳击动作，区分不同运动员的技能水平。系统能提供多层级反馈，帮助教练和运动员理解动作细节。",
+   "limit": "本研究无法确定动作质量与经验水平之间的直接关系。",
+   "topic": 1,
+   "added": "2026-12-30",
+   "machine": true
+  },
+  {
+   "id": "43200232",
+   "title": "Translation, cultural adaptation, and psychometric evaluation of the 49-item sports nutrition knowledge instrument (49-SNKI) in Arabic-speaking athletes and recreationally active adults.",
+   "date": "2026-12-16",
+   "journal": "J Int Soc Sports Nutr",
+   "zh": "阿拉伯语运动员和休闲成年人的49项体育营养知识量表（49-SNKI）的翻译、文化适应与心理测量评估",
+   "finding": "研究评估了阿拉伯语49-SNKI的信效度，发现总体可靠性尚可，但部分领域内部一致性不足，且存在一个项目拟合不良。",
+   "limit": "本研究无法推断不同运动水平或营养教育背景人群间的差异性影响。",
+   "topic": 2,
+   "added": "2026-12-30",
+   "machine": true
+  },
+  {
+   "id": "42730851",
+   "title": "Resistance training performed under a partial range of motion elicits favorable hormonal responses in untrained young men.",
+   "date": "2026-09-12",
+   "journal": "Eur J Appl Physiol",
+   "zh": "部分活动范围抗阻训练引发未训练青年男性有利激素反应",
+   "finding": "部分活动范围抗阻训练使乳酸显著升高，总睾酮水平提升，但未显著影响生长激素。部分活动范围训练在15分钟后仍维持较高睾酮水平，而完全活动范围训练导致皮质醇显著升高。",
+   "limit": "本研究无法推断不同训练方式对长期肌肉增长或运动表现的影响",
+   "topic": 3,
+   "added": "2026-12-30",
+   "machine": true
+  },
+  {
+   "id": "43249572",
+   "title": "Effects of resistance training on bone health in children and adolescents: a systematic review and meta-analysis of randomized controlled trials.",
+   "date": "2026-12-14",
+   "journal": "Front Sports Act Living",
+   "zh": "抗阻训练对儿童和青少年骨骼健康的影响：系统综述和元分析",
+   "finding": "抗阻训练对儿童和青少年的骨矿物质含量有小幅度提升，但效果存在不确定性。骨面积密度提升不显著，且结果受多种因素影响。",
+   "limit": "本研究无法确定抗阻训练在不同环境中的确切有效性。",
+   "topic": 4,
+   "added": "2026-12-30",
+   "machine": true
+  },
+  {
    "id": "43217336",
    "title": "Resistance Training in Older Adults: A Narrative Review and Practical Recommendations for Overcoming Barriers.",
    "date": "2026-12-19",
