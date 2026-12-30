@@ -1,0 +1,46 @@
+name: Coach weekly readings
+on:
+  schedule:
+    - cron: '23 22 * * 0'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['coach_weekly.py', '.github/workflows/coach-weekly.yml']
+permissions:
+  contents: write
+  pages: write
+concurrency: coach-weekly
+jobs:
+  translate:
+    if: github.repository == 'peipei19970924/sike-study' && github.ref == 'refs/heads/main' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            coach_weekly.py
+            coach-news.json
+          sparse-checkout-cone-mode: false
+      - name: Download and verify pinned CPU translator and model
+        run: |
+          set -eu
+          curl --fail --location --retry 4 --max-time 360 -o cpu.tar.gz https://github.com/ggml-org/llama.cpp/releases/download/b13810/llama-b13810-bin-ubuntu-x64.tar.gz
+          echo "b706b790b13ab9320bcfe9e1c6ea9c7d0bd67b9f29d6859cb7fa708b3fa6438d  cpu.tar.gz" | sha256sum -c -
+          mkdir llama
+          tar xzf cpu.tar.gz -C llama
+          curl --fail --location --retry 4 --max-time 480 -o model.gguf https://huggingface.co/Qwen/Qwen3-4B-GGUF/resolve/bc640142c66e1fdd12af0bd68f40445458f3869b/Qwen3-4B-Q4_K_M.gguf
+          echo "7485fe6f11af29433bc51cab58009521f205840f5b4ae3a32fa7f92e8534fdf5  model.gguf" | sha256sum -c -
+      - name: Translate public research with local inference
+        run: python3 -u coach_weekly.py
+      - name: Update the reading feed only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -eu
+          if git diff --quiet -- coach-news.json; then exit 0; fi
+          sha=$(git rev-parse HEAD:coach-news.json)
+          base64 -w0 coach-news.json > feed.txt
+          jq -n --arg sha "$sha" --rawfile content feed.txt '{message:"更新教练自习室中文周读",branch:"main",sha:$sha,content:$content}' | gh api --method PUT "repos/$GITHUB_REPOSITORY/contents/coach-news.json" --input - --silent
+          gh api --method POST "repos/$GITHUB_REPOSITORY/pages/builds" --silent || echo '::warning::Pages rebuild deferred. Use the public repository feed until the next Pages build.'
