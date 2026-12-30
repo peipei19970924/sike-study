@@ -1,0 +1,478 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="referrer" content="no-referrer"><meta name="robots" content="noindex,nofollow"><title>教练自习室 · 魔方健身</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#242139;--alt:#625e79;--purple:#6643d6;--edge:#28243f;--line:#dfdeed;--tint:#eeeaff;--shadow:0 4px 0 var(--edge);font-family:"Microsoft YaHei UI","PingFang SC","Noto Sans SC",system-ui,sans-serif;color:var(--ink);background:#f7f7ff}
+body{margin:0;min-height:100vh;line-height:1.62;background-image:linear-gradient(#8164d00c 1px,transparent 1px),linear-gradient(90deg,#8164d00c 1px,transparent 1px);background-size:28px 28px}
+button,textarea,input{font:inherit;color:inherit}button,a{touch-action:manipulation;cursor:pointer}a{color:var(--purple);text-underline-offset:3px;font-weight:700}button{background:none;border:none;padding:0;font-weight:700;line-height:1.5}button:disabled{cursor:default}button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #9c85ff;outline-offset:3px}h1,h2,h3,p{margin:0}h1,h2,h3{line-height:1.42}h1{font-size:1.85rem;letter-spacing:-.03em;font-weight:900}h2{font-size:1.38rem}h3{font-size:1.13rem}svg,.sprite{display:inline-block;vertical-align:middle;flex-shrink:0}.sprite,canvas{image-rendering:pixelated}b,strong{font-weight:800}.flex,.row,.chip,.navbtn,.logo,.xp,.btn,.plain,.label{display:flex;align-items:center;gap:9px}.row{justify-content:space-between}.wrap{flex-wrap:wrap}.grow{flex:1;min-width:0}.muted,small{color:var(--alt)}.small,small{font-size:.875rem}.meta{font-size:.81rem;font-weight:600;color:var(--alt)}.purple,.plain{color:var(--purple)}.plain{gap:6px;font-size:.94rem}.plain:hover{text-decoration:underline}.stack{display:grid;gap:16px}.space{margin-top:24px}.gap{margin-top:14px}
+header{background:#fff;border-bottom:2px solid var(--edge)}.top,main,footer{margin:auto;width:min(1060px,92%)}.top{display:flex;align-items:center;justify-content:space-between;gap:10px;height:78px}.logo{font-size:1.36rem;font-weight:900;gap:9px;white-space:nowrap}.logo img{width:44px;height:44px}nav{display:flex;gap:12px}.navbtn{border-radius:12px;padding:10px 16px;gap:8px;font-size:1rem;color:var(--alt);white-space:nowrap}.navbtn.on{background:var(--tint);color:#5836bd}.navbtn:hover{background:#f3f0ff}.xp{font:900 1rem Arial,sans-serif;border:2px solid var(--edge);border-radius:22px;padding:5px 13px 5px 9px;background:#fff3bb;gap:6px;box-shadow:0 2px 0 var(--edge)}.xp:hover{background:#ffe990}.xp span{white-space:nowrap}
+main{padding:32px 0 12px}.heading{margin:0 0 19px}.heading .flex{gap:12px}.heading p{margin-top:6px}.chip,.label{display:inline-flex;font-weight:700;font-size:.87rem;line-height:1.55;border-radius:8px;gap:6px;padding:4px 10px;background:var(--tint);color:#5e39c8}.label{color:var(--ink);background:#ffe697;border:1.6px solid var(--edge);border-radius:7px;font-weight:800}.meter{gap:5px}.meter i{width:37px;height:11px;border:2px solid var(--edge);border-radius:3px;background:white}.meter i.done{background:#55dfa6}.meter i.now{background:#a389ff}.counter{font:700 1rem Arial;margin-left:6px;white-space:nowrap}.panel,.card,.tile{background:white;border:2px solid var(--edge);border-radius:20px;box-shadow:var(--shadow)}.panel{display:grid;grid-template-columns:39% 61%;overflow:hidden}.art{min-height:438px;position:relative;overflow:hidden;background:#998be7;border-right:2px solid var(--edge);isolation:isolate}.art canvas{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-1}.artTag{position:absolute;top:19px;left:19px;border:2px solid var(--edge);border-radius:9px;box-shadow:0 2px 0 var(--edge);background:#fff;padding:5px 12px 5px 9px;font-size:.93rem;font-weight:800;gap:6px}.lesson{padding:29px 35px 30px;align-self:center}.lesson h2{font-size:1.55rem;font-weight:900}.lesson p{line-height:1.82}.lesson .intro{margin-top:13px;color:#4d4961;font-size:1.04rem}.lesson .ask{margin-top:9px;font-size:1.12rem;line-height:1.65}.cut{border-top:2px dashed var(--line);margin:19px 0 16px}.pin{color:var(--alt);width:34px;height:34px;display:grid;place-items:center;border-radius:8px;flex-shrink:0}.pin:hover{background:#f3f0fc}.pin.active{color:#5836bc;background:#f3edff}.pin.active svg{fill:#c4b3ff}.tip{color:#573eae;font-weight:800;font-size:.91rem}.choices{display:grid;gap:11px;margin-top:16px}.choices.short{grid-template-columns:repeat(3,1fr);gap:13px}.opt{display:flex;align-items:center;gap:12px;border-radius:12px;background:#fff;text-align:left;border:2px solid #d9d7ea;box-shadow:0 2px 0 #dfddec;padding:10px 14px;min-height:54px;transition:transform .13s}.short .opt{padding:14px;gap:10px}.key{background:#eeebff;color:#5f43b3;min-width:29px;height:29px;border-radius:7px;font:800 1rem/29px Arial;text-align:center}.opt:hover,.opt:focus-visible{background:#f3efff;border-color:#7652e2;box-shadow:0 3px 0 #734ee0;transform:translateY(-2px)}.ribbon{background:#f3f0ff;color:#483589;padding:12px 15px;border-radius:12px;margin-top:14px}.result{border-radius:13px;padding:13px 16px;margin:14px 0;color:#175644;background:#e3f9eb}.result.try{color:#814211;background:#fff0d9}.result b{display:block;margin:2px 0}.result span{display:block}.answertext{font-size:1rem;line-height:1.75}.citation{font-size:.875rem;color:#5a5378;overflow-wrap:anywhere}.btn{background:var(--purple);color:white;justify-content:center;display:inline-flex;gap:7px;border:2px solid var(--edge);border-radius:11px;padding:10px 19px;box-shadow:0 3px 0 var(--edge);text-decoration:none}.btn:hover{background:#5031b0}.btn:active,.tile:active,.opt:active{box-shadow:none;transform:translateY(2px)}.btn.white{color:var(--ink);background:#fff}.btn.white:hover{background:#eeeaff}.btn.mint{background:#79ebbe;color:#222338}.btn.mint:hover{background:#50dda8}.success{font-size:1rem;font-weight:bold;color:#187357}.source{margin-top:14px}.back{display:inline-flex;color:var(--purple);margin-bottom:14px}.hgroup{margin:35px 0 15px}.hgroup h2{font-size:1.32rem}.subjects{display:grid;grid-template-columns:repeat(5,1fr);gap:15px}.tile{text-align:left;position:relative;border-radius:15px;box-shadow:0 3px 0 var(--edge);padding:17px 15px;background:var(--bg,#fff);transition:transform .18s}.tile:hover{transform:translateY(-3px)}.tile .flex{gap:10px}.tile strong{font-size:1rem}.tile small{font:700 .85rem Arial;color:#514a67}.track{height:9px;border:1.5px solid var(--edge);background:#fffc;border-radius:6px;overflow:hidden;margin-top:14px}.track i{display:block;background:var(--color,#8565ec);height:100%;border-right:1px solid var(--edge)}.tile .track{margin:0;flex:1}.tile .row{margin-top:14px;gap:9px}.notice{display:flex;align-items:center;justify-content:space-between;gap:15px;background:#e0faee;border:1.5px solid #94dcc1;border-radius:12px;padding:13px 18px;margin:0 0 18px}.notice .plain{color:#165448;white-space:nowrap}.notice b{color:#1d584b}.card{padding:22px 25px;box-shadow:0 3px 0 var(--edge);border-radius:16px}.flat{background:white;border-radius:14px;border:1.5px solid var(--line);padding:18px 19px}.flat p,.card p{margin-top:8px}.flat h3{overflow-wrap:anywhere}.flat:hover{border-color:#bab0e2}.summary{padding:28px}.summary li{margin:8px 0}.summary ul{padding-left:22px}.list{display:grid;gap:12px}.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.tabs{gap:9px;display:flex;flex-wrap:wrap;margin:18px 0}.tabs button{border-radius:12px;border:1.5px solid #dcd8ee;background:white;padding:8px 16px;color:var(--alt);font-size:.96rem}.tabs button.on{background:#e3dcff;border-color:#644bb6;color:#5136ad}.tabs button:hover{border-color:var(--purple)}.path{padding:8px 23px}.path .lane{padding:17px 0;border-bottom:1.5px dashed #d8d5e7}.path .lane:last-child{border:0}.lane p{margin-top:5px}.lane .btn{padding:8px 15px;flex-shrink:0}.lane .sprite{margin-right:9px}.bookrow{display:flex;align-items:flex-start;gap:14px}.bookrow .btn{flex-shrink:0;padding:8px 13px}.frame{background:#eee9ff}.num{width:30px;height:30px;color:#fff;background:var(--purple);border-radius:9px;font:bold 1rem/30px Arial;flex-shrink:0;text-align:center}textarea{resize:vertical;background:#fff;border:1.5px solid #c9c4df;border-radius:10px;width:100%;display:block;min-height:86px;padding:11px;margin:9px 0 0}textarea:focus{outline:2px solid #906aff}.notetext{white-space:pre-wrap;word-break:break-word}.actions{display:flex;gap:13px;flex-wrap:wrap;margin-top:18px;align-items:center}.bottom{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-top:20px;flex-wrap:wrap}.tiny{font-size:.88rem}details summary{cursor:pointer;color:var(--purple);font-weight:700}details[open] summary{margin-bottom:9px}dialog{width:min(92%,550px);padding:25px;border:2px solid;border-radius:18px;box-shadow:var(--shadow);color:var(--ink);max-height:85dvh}dialog::backdrop{background:#241d4770}.toast{position:fixed;bottom:26px;left:50%;z-index:10;transform:translate(-50%,15px);opacity:0;transition:.2s;background:var(--ink);padding:11px 20px;color:white;border-radius:12px;max-width:94%;width:max-content;pointer-events:none}.toast.show{transform:translate(-50%,0);opacity:1}.close{font-size:1.5rem;line-height:1;padding:5px}.confetti{position:fixed;pointer-events:none;animation:fly 1.25s ease-out forwards;width:9px;height:10px;left:var(--x);top:40%;background:var(--c);z-index:12}@keyframes fly{to{transform:translate(var(--delta),55vh) rotate(560deg);opacity:0}}footer{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:24px 0 30px;gap:8px;font-size:.85rem;color:var(--alt)}footer button{display:inline-flex;gap:6px;align-items:center;font-size:.87rem}.warn{background:#ffedc6;padding:10px 20px;text-align:center;font-size:1rem}
+@media(max-width:1010px){.top,main,footer{width:94%}.top{gap:7px}.navbtn{padding:9px;gap:5px;font-size:.94rem}nav{gap:4px}.subjects{gap:10px}.tile{padding:13px 9px}.tile .flex{gap:6px}.tile strong{font-size:.95rem}.lesson{padding:25px}.short .opt{padding:11px 9px}.panel{grid-template-columns:38% 62%}.art canvas{object-fit:fill;min-width:0}.art{min-height:410px}.art canvas{width:auto;height:100%;left:50%;transform:translateX(-50%);max-height:510px;top:50%;transform:translate(-50%,-50%)}.art{background:linear-gradient(#7876ea 50%,#786dba 50%)}}
+@media(min-width:1011px){.art canvas{top:50%;left:50%;transform:translate(-50%,-50%);width:auto;max-height:560px}.art{background:linear-gradient(#7876ea 50%,#786dba 50%)}}
+@media(max-width:810px){.top{display:grid;grid-template-columns:1fr auto;height:auto;gap:8px;padding:10px 0}.logo{font-size:1.23rem}.logo img{width:37px;height:37px}.xp{font-size:.9rem}.xp img{width:22px;height:22px}nav{grid-row:2;grid-column:1/-1;justify-content:space-between}.navbtn{font-size:.94rem;flex:1;justify-content:center;padding:9px 6px}.panel{grid-template-columns:1fr}.art{border:none;border-bottom:2px solid var(--edge);height:235px;min-height:0}.art canvas{width:100%;height:auto;min-height:100%;max-height:none;max-width:540px;object-fit:cover}.art{background:#9585e8}.artTag{left:13px;top:13px;font-size:.83rem;padding:3px 8px}.artTag img{width:24px;height:24px}.subjects{grid-template-columns:repeat(3,1fr)}.tile{padding:14px}.two,.three{grid-template-columns:1fr}.heading{margin-bottom:16px}main{padding-top:22px}.lesson{padding:23px}.hgroup{margin-top:27px}.heading h1{font-size:1.58rem}.panel.answered .art{height:150px}.panel.answered .art canvas{width:auto;height:125%}.panel.answered .artTag{display:none}}
+@media(max-width:560px){.top,main,footer{width:92%}nav{gap:0}.navbtn{font-size:.9rem;padding:8px 4px;gap:3px}.navbtn svg{display:none}.top{gap:6px}.heading .flex{gap:7px}.heading .chip{font-size:.8rem;padding:3px 7px}.heading h1{font-size:1.42rem}.meter i{width:18px;height:9px;border-width:1.5px}.counter{font-size:.9rem;margin-left:1px}.art{height:clamp(172px,49vw,220px)}.art canvas{height:119%;width:100%;object-fit:cover}.artTag{left:10px;top:10px;font-size:.78rem;border-width:1.5px}.artTag img{width:19px;height:19px}.panel{border-radius:16px}.lesson{padding:18px}.lesson h2{font-size:1.25rem}.lesson .intro{font-size:1rem;line-height:1.7;margin-top:8px}.lesson .ask{font-size:1.02rem;margin-top:5px}.cut{margin:13px 0}.choices{gap:10px;margin-top:12px}.choices.short{gap:8px}.opt,.short .opt{font-size:1rem;min-height:49px;gap:8px;padding:9px 11px}.short .opt{padding:8px 3px;justify-content:center;gap:5px}.key{min-width:24px;height:25px;font-size:.9rem;line-height:25px}.subjects{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.tile{padding:12px}.tile .sprite{width:33px;height:33px}.tile strong{font-size:.94rem}.label{padding:3px 7px;font-size:.82rem}.hgroup h2{font-size:1.14rem}.hgroup .plain{font-size:.9rem}.actions{gap:10px}.card,.flat{padding:17px}.tabs{gap:8px}.tabs button{padding:7px 11px;font-size:.92rem}.lane .sprite{width:29px;height:29px;margin:0}.lane h3{font-size:1rem}.lane .btn,.bookrow .btn{padding:7px 9px;font-size:.9rem}.lane .flex{align-items:start}.bookrow{flex-wrap:wrap;gap:7px}.bookrow .grow{min-width:70%}.btn{font-size:.95rem;padding:10px 13px}.summary{padding:21px}.notice{font-size:.92rem;align-items:start;padding:11px;gap:7px;flex-wrap:wrap}footer{font-size:.81rem}.hgroup{gap:12px}.heading .row{gap:4px}.bottom .citation{width:100%}.bottom .btn{width:100%}.row{gap:6px}.lesson .row.wrap .flex{gap:5px}}
+@media(max-width:359px){.lesson{padding:14px}.chip{padding:4px 7px}.short .key{display:none}.tile{padding:9px}.tile .sprite{width:25px;height:25px}.label{font-size:.78rem}.navbtn{font-size:.84rem}.logo{font-size:1.1rem}.meter i{width:15px}.heading h1{font-size:1.28rem}.lane .sprite{display:none}.lesson h2{font-size:1.16rem}.artTag{font-size:.76rem}.artTag img{display:none}.heading .flex{gap:5px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.confetti{display:none}}
+</style></head><body>
+<header><div class="top" id="top"></div></header><div id="warn" hidden class="warn">当前浏览器无法保存，请从「学习存档」导出备份，再关闭页面。</div>
+<main id="main" tabindex="-1" style="outline:0"></main>
+<footer><span>魔方健身 · 个人学习版</span><button data-a="settings" id="pref">学习存档</button></footer>
+<dialog id="modal" aria-label="学习详情"></dialog><div id="toast" role="status" class="toast"></div><input type="file" id="upload" accept="application/json,.json" hidden>
+<script>(()=>{
+'use strict';
+const SNAPSHOT=[[{"title":"Resistance Training in Older Adults: A Narrative Review and Practical Recommendations for Overcoming Barriers.","journal":"J Aging Res","id":"43217336","date":"2026-12-19","type":"综述"},{"title":"Metabolic Mechanisms of Resistance Training: Multi-Organ Adaptations and Relevance to Obesity and Metabolic Disease.","journal":"Obes Rev","id":"43194254","date":"2026-12-15","type":"综述"},{"title":"Curcuma longa supplementation during resistance training: muscle, strength, cortisol, and cytokine responses in a randomized, double-blind, placebo-controlled trial.","journal":"Food Funct","id":"43183101","date":"2026-12-14","type":"期刊论文"},{"title":"The impact of biological mechanisms of aging on response variability to resistance training in older adults (BRIO): design and methods of a randomized, placebo-controlled trial.","journal":"Geroscience","id":"43155345","date":"2026-12-09","type":"期刊论文"},{"title":"Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis.","journal":"Front Nutr","id":"43225244","date":"2026-12-07","type":"系统综述"},{"title":"Toward an Evidence-Informed Framework for Load Prescription, Velocity Monitoring, and Fatigue Management in Flywheel Resistance Training: A Narrative Review.","journal":"Sports (Basel)","id":"43239291","date":"2026-12-01","type":"综述"},{"title":"Lactate responses to incremental loading and muscle-specific transcriptional adaptation to moderate- versus high-intensity resistance training in male rats.","journal":"Physiol Rep","id":"43224927","date":"2026-12-01","type":"期刊论文"},{"title":"Resistance Training to Failure Improves Strength and Performance in Frail Older Adults Regardless of Intensity.","journal":"J Cachexia Sarcopenia Muscle","id":"43095819","date":"2026-12-01","type":"期刊论文"},{"title":"Comparing Knee Kinematics After Progressive Hip Abductor Resistance Training and Neuromuscular Exercise: A Randomized Controlled Trial.","journal":"JOSPT Open","id":"43101921","date":"2026-11-27","type":"期刊论文"},{"title":"Effects of Functional Strength Training Added to Progressive Muscle Relaxation on Physical Performance in Informal Caregivers of People with Dementia: A Randomized Controlled Trial.","journal":"Healthcare (Basel)","id":"43173602","date":"2026-11-25","type":"期刊论文"}],[{"title":"Dietary intake, metabolic responses, and recovery during weight making in boxing: a systematic review.","journal":"Front Nutr","id":"43236155","date":"2026-12-09","type":"系统综述"},{"title":"Skill Profiling with Attributable Reasoning (SPAR): A Wearable Analysis System for Boxing.","journal":"Sensors (Basel)","id":"43177326","date":"2026-12-07","type":"期刊论文"},{"title":"Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty.","journal":"J Int Soc Sports Nutr","id":"43118392","date":"2026-12-01","type":"荟萃分析"},{"title":"Effects of menstrual cycle phase on straight punch performance and explosive power in elite female boxers.","journal":"Front Physiol","id":"43100706","date":"2026-11-12","type":"期刊论文"},{"title":"Boxing Medicine Beyond the Ringside.","journal":"Curr Sports Med Rep","id":"43007324","date":"2026-11-09","type":"综述"},{"title":"Rapid Weight Loss in Competitive Boxers: Salivary Neuroendocrine and Neurotrophic Responses, Executive Function, and Eating Behavior Across Weight Cutting and Recovery.","journal":"Behav Sci (Basel)","id":"43087361","date":"2026-11-02","type":"期刊论文"},{"title":"In Sight of Insights: Virtual Representation of Boxing for Interactive Viewpoint in Tactical Analysis through 3D Human Motion Reconstruction.","journal":"IEEE Trans Vis Comput Graph","id":"42945090","date":"2026-11-01","type":"期刊论文"},{"title":"Boxing-associated cephalic vein dissection: A novel cause of upper-extremity superficial venous thrombosis.","journal":"J Vasc Surg Cases Innov Tech","id":"43107335","date":"2026-10-30","type":"期刊论文"},{"title":"Acute effects of bench press conditioning performed with different velocity-loss thresholds on punch performance in elite adolescent boxers.","journal":"Front Physiol","id":"42952512","date":"2026-10-14","type":"期刊论文"},{"title":"From partner synchrony to corner support: interpersonal co-regulation and performance recovery in DanceSport and boxing.","journal":"Front Psychol","id":"42908555","date":"2026-10-07","type":"期刊论文"}],[{"title":"Relationship Between 24-Hour Movement Behaviours and Energy Availability in Free-Living Athletes.","journal":"Int J Sports Med","id":"43154200","date":"2026-12-18","type":"期刊论文"},{"title":"Translation, cultural adaptation, and psychometric evaluation of the 49-item sports nutrition knowledge instrument (49-SNKI) in Arabic-speaking athletes and recreationally active adults.","journal":"J Int Soc Sports Nutr","id":"43200232","date":"2026-12-16","type":"期刊论文"},{"title":"High-protein diet and resistance training for fat-mass loss in adults with obesity (PRO-FIT): protocol for a randomised controlled trial.","journal":"BMJ Open","id":"43187210","date":"2026-12-14","type":"期刊论文"},{"title":"The Effects of Acute Carbohydrate Mouth Rinsing on Muscle Strength and Endurance: A Systematic Review with Network Meta-analysis.","journal":"Sports Med Open","id":"43171007","date":"2026-12-11","type":"系统综述"},{"title":"Beyond gut tolerance: a sensory-acceptance bottleneck model of carbohydrate fueling during endurance exercise.","journal":"Front Nutr","id":"43245889","date":"2026-12-09","type":"期刊论文"},{"title":"Formulation and Optimization of a High-Protein Dessert Containing Soy-Whey Protein Blends, Inulin Fiber, and MCT Oil Using Response Surface Methodology: Effects of Transglutaminase and Protein Ratio on Textural, Rheological, Syneresis, and Sensory Properties.","journal":"J Texture Stud","id":"43148980","date":"2026-12-01","type":"期刊论文"},{"title":"Effects of Energy and Carbohydrate Availability on Testosterone, Cortisol, and Testosterone-to-Cortisol Outcomes in Athletes: A Systematic Review and Meta-Analysis.","journal":"Nutrients","id":"43174990","date":"2026-11-30","type":"荟萃分析"},{"title":"Metabolomic Profiling as a Tool for Personalizing Protein and Immunonutrient Supply in the Prevention of Sarcopenic Obesity and Myosteatosis in Children and Adolescents After Anticancer Treatment: A Systematized Narrative Review and Translational Research Framework.","journal":"Nutrients","id":"43174949","date":"2026-11-27","type":"综述"},{"title":"High-protein diets and kidney health: A critical review of their risks in the general population and the sports setting.","journal":"Nefrologia (Engl Ed)","id":"43103875","date":"2026-11-27","type":"综述"},{"title":"Sports Nutrition Knowledge Among Chinese Collegiate Athletes: A Cross-Sectional Study.","journal":"Nutrients","id":"43174925","date":"2026-11-26","type":"期刊论文"}],[{"title":"Acute Molecular and Chronic Vastus Lateralis Adaptations to Lengthened Partial versus Full Range of Motion Resistance Training in Trained Men.","journal":"Med Sci Sports Exerc","id":"42841600","date":"2026-10-07","type":"期刊论文"},{"title":"Resistance training performed under a partial range of motion elicits favorable hormonal responses in untrained young men.","journal":"Eur J Appl Physiol","id":"42730851","date":"2026-09-12","type":"期刊论文"},{"title":"Eight Weeks of 448 kHz Radiofrequency Therapy Increases Multifidus Muscle Cross-Sectional Area and Modulates Thoracolumbar Range of Motion in Horses with Chronic Back Pain.","journal":"Animals (Basel)","id":"42589074","date":"2026-08-06","type":"期刊论文"},{"title":"Effects of Low-Volume Static Stretching and Full Range-of-Motion Resistance Training on Flexibility in Physically Active Young Adults: A Randomized Controlled Trial.","journal":"J Clin Med","id":"42589887","date":"2026-07-23","type":"期刊论文"},{"title":"Effects of progressive multimodal resistance training with varied muscle actions and range of motion on bone mineral density in osteopenic older women: a pilot study.","journal":"Front Physiol","id":"42519540","date":"2026-07-06","type":"期刊论文"},{"title":"Moderate Intensity Resistance Training With Partial Range-of-Motion at Long Muscle Lengths Elicits Similar Hypertrophy and Architectural Adaptations as High Intensity Resistance Training Using Full Range-of-Motion.","journal":"J Strength Cond Res","id":"42392615","date":"2026-07-02","type":"期刊论文"},{"title":"The effects of an 8-week resistance training program on shoulder strength and range of motion in firefighters with subacromial impingement syndrome: a randomized controlled trial.","journal":"Int J Occup Saf Ergon","id":"42336366","date":"2026-06-23","type":"期刊论文"},{"title":"The interplay between muscle length, range of motion, and exercise selection: a review.","journal":"Sports Med Int Open","id":"41777276","date":"2026-02-17","type":"综述"},{"title":"The Training Specificity Versus Structural Adaptation Paradox: Differential Effects of Isokinetic Concentric and Eccentric Resistance Training on Muscle Architecture and Function in Young Men.","journal":"Scand J Med Sci Sports","id":"41427667","date":"2025-12-01","type":"期刊论文"},{"title":"Partial Range, Full Gains? The Effect of 8 Weeks of Partial Range of Motion Training at Long Muscle Lengths on Elbow Flexor Hypertrophy and Strength in Trained Individuals.","journal":"Eur J Sport Sci","id":"41247250","date":"2025-12-01","type":"期刊论文"}],[{"title":"Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players.","journal":"J Strength Cond Res","id":"43240556","date":"2026-12-24","type":"期刊论文"},{"title":"Effects of resistance training on bone health in children and adolescents: a systematic review and meta-analysis of randomized controlled trials. ","journal":"Front Sports Act Living","id":"43249572","date":"2026-12-14","type":"系统综述"},{"title":"Effects of Diactive-1 mHealth-supported progressive resistance training on adipokine profile, cardiovascular risk factors, and hematological parameters in youth with type 1 diabetes: secondary analysis of a randomized controlled trial.","journal":"Front Endocrinol (Lausanne)","id":"43246282","date":"2026-12-11","type":"期刊论文"},{"title":"Effects of ChatGPT generated resistance training on physical fitness in 11-12-year-old children: A randomized controlled trial.","journal":"J Sports Sci","id":"43155981","date":"2026-12-08","type":"期刊论文"},{"title":"Feasibility of a structured progressive resistance training programme and responsiveness of ultrasound-derived muscle echo intensity in children aged 10-14 years in Prague, Czech Republic: a protocol of a single-arm non-randomised feasibility study with a run-in period.","journal":"BMJ Open","id":"43149331","date":"2026-12-07","type":"期刊论文"},{"title":"MAGNITUDE study: a randomised controlled trial to investigate the effects of home-based personalised progressive resistance training in children and adults with spinal muscular atrophy and congenital myopathies - study protocol.","journal":"BMJ Open","id":"43139387","date":"2026-12-04","type":"期刊论文"},{"title":"Effects of neuromuscular training on physical performance in youth athletes: a systematic review and meta-analysis.","journal":"Front Physiol","id":"43201130","date":"2026-12-02","type":"系统综述"},{"title":"Increases in Agility and Quantitative Movement Quality Following a Coach-Led, Basketball-Specific Neuromuscular Training Warm-Up Programme in Adolescent Athletes.","journal":"Musculoskeletal Care","id":"43010727","date":"2026-12-01","type":"期刊论文"},{"title":"Geniohyoid Muscle and Diaphragm Ultrasonography and Maximal Expiratory Pressure During Four Weeks of Expiratory Muscle Strength Training in Healthy Young Men: An Exploratory Pilot Study.","journal":"Muscles","id":"43081445","date":"2026-11-18","type":"期刊论文"},{"title":"Strength Training in Youth: A Scoping Review with Evidence Gap Map.","journal":"Sports Med Open","id":"43052581","date":"2026-11-18","type":"综述"}]];
+const FEEDS=[
+  [
+    "力量训练",
+    "(TITLE:\"resistance training\" OR TITLE:\"strength training\") AND (TITLE_ABS:hypertrophy OR TITLE_ABS:\"muscle strength\") NOT (TITLE:patients OR TITLE:rehabilitation)",
+    "(\"resistance training\"[ti] OR \"strength training\"[ti]) AND (hypertrophy OR \"muscle strength\")"
+  ],
+  [
+    "拳击专项",
+    "(TITLE:boxers OR TITLE:boxing) AND (TITLE_ABS:punch* OR TITLE_ABS:boxing) NOT (TITLE:parkinson* OR TITLE:\"boxing therapy\")",
+    "(boxing[ti] OR boxers[ti]) AND (punch* OR boxing) NOT parkinson*"
+  ],
+  [
+    "运动营养",
+    "(TITLE:protein OR TITLE:\"energy availability\" OR TITLE:carbohydrate* OR TITLE:\"sports nutrition\") AND (TITLE_ABS:athletes OR TITLE_ABS:\"resistance training\")",
+    "(protein[ti] OR \"energy availability\"[ti] OR carbohydrate*[ti]) AND (athletes OR \"resistance training\")"
+  ],
+  [
+    "功能解剖",
+    "(TITLE:\"muscle length\" OR TITLE:\"range of motion\" OR TITLE:\"muscle architecture\" OR TITLE:\"muscle lengths\") AND (TITLE_ABS:hypertrophy OR TITLE_ABS:\"resistance training\")",
+    "(\"muscle length\"[ti] OR \"range of motion\"[ti] OR \"muscle architecture\"[ti]) AND (hypertrophy OR \"resistance training\")"
+  ],
+  [
+    "青少年训练",
+    "(TITLE:\"resistance training\" OR TITLE:\"strength training\" OR TITLE:\"neuromuscular training\") AND (TITLE:youth OR TITLE:adolescen* OR TITLE:children OR TITLE:young) NOT TITLE:\"young adults\"",
+    "(\"resistance training\"[ti] OR \"strength training\"[ti] OR \"neuromuscular training\"[ti]) AND (youth[ti] OR adolescen*[ti] OR children[ti])"
+  ]
+]
+;
+// [topic, year, kind, short name, optional url]
+const SOURCES={
+  41843416:[0,2026,"立场声明","ACSM · 健康成人怎样安排抗阻训练"],
+  38393985:[0,2024,"对侧肢体试验","练到力竭与保留次数的八周对照"],
+  43155272:[0,2026,"系统综述","单次训练的组数与收益递减"],
+  41343037:[0,2026,"荟萃回归","周训练量和频率怎样影响增肌与力量"],
+  43198517:[0,2026,"随机试验","深蹲时，速度下降多少就该收组"],
+  42885929:[1,2026,"随机试验","上勾拳的多关节协调训练"],
+  38349345:[1,2024,"交叉试验","拳击热身的个体差异"],
+  40756588:[1,2025,"短期试验","专项激活与出拳的即时表现"],
+  35380916:[1,2023,"系统综述","业余拳击不同场景下的即时负荷"],
+  40403184:[1,2025,"问卷调查","拳击教练如何安排力量训练"],
+  cdc:[1,2025,"安全指南","CDC · 运动中疑似脑震荡的处置","https://www.cdc.gov/heads-up/response/"],
+  42867412:[2,2026,"立场声明","ISSN · 成年人减重饮食"],
+  40647175:[2,2025,"荟萃分析","训练前后补充蛋白质的时机"],
+  42862730:[2,2026,"网络荟萃分析","不同蛋白来源与短时肌蛋白合成"],
+  37752011:[2,2023,"专家共识","IOC · 运动中相对能量不足"],
+  33009197:[3,2021,"对侧肢体试验","坐姿和俯卧腿弯举的训练差异"],
+  40570881:[3,2025,"荟萃分析","肌肉长度与不同部位的增肌效果"],
+  35819335:[3,2023,"对侧肢体试验","过顶臂屈伸与体侧下压"],
+  42392615:[3,2026,"随机试验","膝伸展训练的幅度与股外侧肌厚度"],
+  42752819:[4,2026,"荟萃分析","抗阻训练能让儿童青少年增肌吗"],
+  41365694:[4,2025,"实践综述","7 至 18 岁力量训练指南"],
+  32457216:[4,2020,"临床报告","美国儿科学会 · 儿童青少年抗阻训练"],
+  danger:[4,2025,"安全指南","CDC · 脑震荡的危险信号","https://www.cdc.gov/heads-up/signs-symptoms/"],
+  return:[4,2025,"安全指南","CDC · 重返运动的六个阶段","https://www.cdc.gov/heads-up/guidelines/returning-to-sports.html"]
+};
+// 每行首选项为答案，显示顺序在出题时打乱
+const BANK=[
+["s1",41843416,"教练，想增肌，每一组都得练到力竭吗？","不用，留一点余力也能有效增肌","需要，做不动才算练到位","大重量要力竭，轻重量可以留力","美国运动医学会汇总了 137 篇系统综述。对健康成年人，练到当下再也做不出一次，并没有稳定的额外优势。","下一组推胸，在动作还稳、估计还能做一两次时收组。记下重量、次数和余力，下次对照。"],
+["s2",38393985,"腿举练完更累，说明这组长肌肉更多吗？","要看数周变化，疲劳和增肌得分开看","只要后几次明显变慢就说明长得更多","同重量下掉的次数越多，增肌越好","18 名有训练经验的成年人一侧腿练到力竭，另一侧保留一两次。8 周后两侧股四头肌厚度增幅相近，力竭侧速度和次数下降更多。","带会员看四周的同动作记录，别只看今天下楼时腿有多抖。"],
+["s3",43155272,"网上说一节课练到第 11 组，再练就白费了？","那是模型里的估计，边际收益会变小","第 12 组开始一定影响肌肉生长","每个部位每节课最少要做 11 组","2026 年 12 月的综述用折算组估计增肌收益，额外组的优势越来越难区分。间接刺激算半组只是一种假设，极高组数的数据也少。","先分清推胸给胸肌和肱三头肌的刺激。看后几组质量和下次恢复，再决定加不加。"],
+["s4",41343037,"同样的周训练量，胸肌分三天练一定比两天长得快吗？","没有把握，先看分开后每组的质量","肯定更快，频率翻倍就能多长一倍","一定更慢，分开练会抵消刺激","研究把周组数和频率拆开分析。频率与力量增长的关联较清楚，对增肌的独立作用则不够稳定。","如果后半节推胸质量明显下滑，试着分到两天做，周总量先保持不变。"],
+["s5",43198517,"一篇深蹲新论文里，渐进组肌肉增长数字更大，能直接说它赢了吗？","先查两组变化的差异是否有统计支持","看两组里最大的那次增幅就够了","只要渐进组自己练前练后有变化就行","25 名有训练经验的男性练了 8 周深蹲。逐步改变收组速度阈值的一组，部分增肌指标更亮眼，但两组随时间变化的差异没有达到统计显著。","和会员说两种方案都提高了力量。渐进方案值得跟踪，暂时没必要让全店换计划。"],
+["s6",41843416,"新会员每周只能来两次，想先把力量练起来。你会先安排什么？","两次都覆盖主要肌群，动作熟了再逐步加量","先学复杂的周期表，等排好再开始练","只练一次全身，另一天专门测最大重量","ACSM 对健康成人的建议强调规律、循序渐进地训练主要肌群。普通练习者不必先掌握复杂周期安排。","先让他在日历上选两个能稳定到店的日子，配好能完成的推、拉和下肢动作。"],
+
+["b1",42885929,"打上勾拳时只顾着抡胳膊，先看哪里？","观察下肢、骨盆和上肢能否协调发力","只看最后一刻肘关节弯了多少","先加快拳频，让手臂带动全身","24 名有经验的男性业余拳手参加了 8 周试验。协调训练组上勾拳时多个关节的最大角速度提高。研究没有直接验证新手减伤或比赛胜率。","让会员做一次慢速空击，观察骨盆和肩臂的先后配合。一次只改一个提示。"],
+["b2",38349345,"两位拳手做同一种热身，只有一位出拳更有力。该怎么办？","分几次在同样条件下比较各自的反应","按全组平均结果给两个人统一热身","没变强的那位再加一倍热身量","10 名高水平业余男拳手分别试了三种条件。等长激活对 6 人的专项表现最有帮助，另有拳手更适合别的方案，样本很小。","固定回合时长和测试顺序，记录个人感受及同一靶练习的完成质量。"],
+["b3",40756588,"专项热身后第 12 分钟直拳更快，能证明练一个月也有效吗？","只能支持特定条件下的短时表现变化","足以证明一个月后速度也提高","足以证明这种方法适合所有初学者","18 名男性业余拳手的研究比较了两种激活方式，观察窗口只有几分钟。某一负荷和时间点的差异无法回答长期适应问题。","给这篇文章标注“短时效果”。带新手先用熟悉的空击和步法，不照搬负重抛掷。"],
+["b4",35380916,"沙袋、实战对练、比赛都打三回合，训练负荷一样吗？","不一定，场景也会改变身体反应","只要回合数相同就能直接相加","只要出拳总数接近就可以视作相同","汇总 25 项研究后，比赛引起的多种生理变化通常大于对练，模拟练习较小。出拳表现暂时没掉，也可能已经有较大负荷。","记录练习方式、有效时长和自觉用力程度。健身拳击可以用无接触练习调节强度。"],
+["b5",40403184,"很多拳击教练爱用专项力量练习，能证明它比其他方法更好吗？","调查能说明大家怎么练，优劣还要看对照研究","使用比例最高的练法就是效果最好的","只要职业教练在用，普通会员也该照搬","72 名拳击教练及支持人员报告了训练习惯。问卷能揭示常见做法和顾虑，没有把拳手随机分组来比较训练结果。","读新文章先找研究对象。被调查的是教练时，别把回答当成拳手实测的进步。"],
+["b6","cdc","学员撞头后头晕，坐了十分钟说好了，今天能继续打靶吗？","立即停训，当天不回场，安排医疗评估","先空击两分钟，没不舒服就恢复打靶","只做脚步训练，结束后再观察","疑似脑震荡需要立即离场，当天不能回场，症状消失也不能自行放行。先排查危险信号，交由医务人员评估。","出现意识恶化、反复呕吐或抽搐等危险信号，立即呼叫 120。回归运动需要医务人员许可和分步安排。"],
+
+["n1",40647175,"练完半小时没喝蛋白粉，今天算白练了吗？","不用补救，先看一天的蛋白质和饮食安排","晚了就要把下顿蛋白质翻倍","训练后没喝就等下次运动时再吃","2025 年荟萃分析比较训练前后补充蛋白质，瘦体重变化没有发现明确差异。不能据此划出精确到分钟的截止线。","先问他上顿什么时候吃的、吃了什么、下一顿怎么安排，再讨论方便的蛋白质来源。"],
+["n2",42867412,"减脂时体重停了几天，马上砍掉一顿饭吗？","先核对一段时间的趋势和实际执行情况","马上删掉晚饭，直到体重重新下降","保持热量不变，只把三顿并成一顿","国际运动营养学会的成人立场声明把维持成果也视作减重的一部分。短期平台并不能单独说明需要更大热量缺口。","先看同条件下的体重趋势、饥饿感和训练表现，约好下次复盘的时间。"],
+["n3",42862730,"某种蛋白让练后几小时合成率更高，就能保证三个月后增肌更多吗？","还需要长期追踪肌肉变化的研究","可以，按小时合成率直接乘以天数","只看网络排名最高的那种就够了","这项网络荟萃分析考察短时肌蛋白合成。部分来源的研究很少，排名有不确定性，也无法直接预测数月后的肌肉体积。","对照研究实际测了什么。选择食物时也问问会员能不能长期接受它的口味和成本。"],
+["n4",37752011,"一位会员持续节食，最近停经、训练成绩也在掉。下一步怎么做？","暂停加码减脂，建议尽快就医评估","维持节食，换成低强度有氧再观察一个月","根据饮食记录直接诊断能量不足","长期或严重供能不足可能影响健康和表现。月经变化还有其他原因，单个症状或热量数字不足以确诊。","私下沟通并建议医疗评估，必要时与运动营养专业人员合作。教练不自行诊断。"],
+["n5",42867412,"会员只问哪种减脂饮食掉秤最快，你会追问什么？","能坚持多久、平时怎么吃、能否保住训练表现","最少能忍几天不吃主食","愿意把每餐热量再减掉一半吗","严格限能量可能短期降得更快，长期优势并不稳定，还可能增加瘦体重流失。声明讨论的是成年人日常减重。","请他选一顿最容易失控的外卖，先一起改成一顿能重复执行的搭配。"],
+["n6",37752011,"男拳手长期压体重，恢复越来越差，也要警惕供能不足吗？","需要，男性运动员也可能受到影响","只要体重没再下降，就能完全排除","没有月经变化就无需考虑这一问题","国际奥委会共识涵盖男女运动员。运动消耗后剩余能量长期不足，可能影响多项生理功能及表现，体重不是唯一线索。","停下进一步压体重的安排，询问持续时间、恢复和饮食变化，建议专业评估。"],
+
+["a1",33009197,"坐姿和俯卧都是屈膝，为什么训练感受不同？","髋的位置改变了部分大腿后侧肌肉的长度","坐姿时所有腿后侧肌肉都不再出力","俯卧时膝关节不再参与运动","大腿后侧有些肌肉同时跨过髋和膝。坐姿屈髋会让它们处于较长的位置，只有一端跨膝的股二头肌短头受髋角度影响较小。","让会员看相同的屈膝动作，再观察两种姿势下大腿与躯干的夹角。"],
+["a2",35819335,"过顶臂屈伸用的重量比下压小，就练得差吗？","肩的位置会改变肱三头肌长头的长度","两种姿势都伸肘，只用比配重片就行","手臂举高后主要练的是肱二头肌","肱三头肌长头跨过肩和肘。研究中，过顶侧使用的绝对负荷较低，肱三头肌体积增长却更大，长头尤其明显。","先看肩部能否舒适地举起。分别记录两种动作的重量和进步，别横向比配重。"],
+["a3",40570881,"练腿时把肌肉拉得越长，就一定长得越多吗？","不同肌群效果可能不同，不必强求极端幅度","所有动作都应追求最深位置","只做肌肉缩短的那一半就完全够了","12 项研究的汇总中，长短肌位训练的平均增肌差异很小。研究之间对肌肉长度的操控幅度也有限，某一动作的结果不能包办所有动作。","在可控、舒适的范围内练习。留意目标肌群、关节位置和负荷怎样一起变化。"],
+["a4",33009197,"一篇研究说腿弯举增肌 14% 对 9%，能承诺会员也差 5 个百分点吗？","不能，先看样本、周期、测量指标","能，每位会员训练 12 周都应达到","能，把腿围增加的厘米数按比例换算就行","20 人连续 12 周，一条腿练坐姿，另一条腿练俯卧。数字指研究中腘绳肌总体积的平均增幅，不能直接换算个人腿围或伤病风险。","介绍证据时把“平均”“这批人”“肌肉体积”三个条件说完整。"],
+["a5",42392615,"研究中长肌位半程与全程效果相近，这能单独证明幅度不重要吗？","不能，两组的训练重量也不同","能，有一次结果相近就足够确定","能，所有上肢动作也该改半程","45 人参加的膝伸展研究比较了不同组合。长肌位半程用了最大单次重量的 55%，全程用了 80%，股外侧肌厚度变化未见明确组间差异。","比较两种练法时，把幅度和相对负荷都写下来，想想一次改变了几个条件。"],
+["a6",33009197,"坐姿腿弯举增肌更多，能推断它更能预防拉伤吗？","不能，还要看实际伤病这个结果","能，肌肉体积越大就一定越安全","能，练后不酸就证明以后不会拉伤","这项试验还测了离心运动后的影像变化和力量下降，两种练法的保护效果未见明确差异。它没有直接追踪运动拉伤发生率。","给会员讲一篇研究前先问自己，论文到底量的是肌肉、酸痛，还是受伤人数。"],
+
+["y1",41365694,"家长问孩子能不能练力量，第一步看什么？","孩子能否听懂、控制动作，有无合格指导","先看能不能举起成人用的空杆","先量臂围，达到同龄平均再开始","针对 7 至 18 岁人群的综述支持按发育情况设计、有人监督的抗阻训练。年龄数字无法代替动作能力和理解程度。","安排一个能示范、能模仿、随时能停的徒手任务，确认孩子会听口令再进阶。"],
+["y2",42752819,"孩子练了几周，胳膊没明显变粗，是不是没进步？","可以先看动作控制、力量和参与意愿","没长围度就只能加重量","儿童的训练只有围度一个有效指标","2026 年汇总 23 项研究后发现，与不训练的对照相比，青少年肌肉量平均增幅较小。力量、动作熟练度和肌肉体积是不同指标。","给家长演示孩子现在能否稳定完成以前需要帮助的动作，用具体变化反馈。"],
+["y3","danger","青少年磕头后反复呕吐，头痛也越来越重，该怎么做？","立即呼叫 120，紧急就医","让家长接回观察，明早再决定","先补水，在旁边坐到下课","撞击后反复呕吐、逐渐加重且不缓解的头痛、抽搐或越来越难唤醒等，都是需要立即急诊评估的危险信号。","让同事联系监护人或在保证照看的前提下通知家长，别等家长到场才呼救。"],
+["y4",42752819,"论文写着增肌效应量 0.22，家长问是不是长了 22%？","它表示标准化差异，不能读成百分比","对，可以承诺平均增肌 22%","它表示每人平均多长了 0.22 公斤","这项分析纳入 1,443 名未满 18 岁者。和被动对照比较的 0.22 是用标准差作单位的组间差异，不带公斤或百分比单位。","把统计术语翻译成“平均有小幅改善，个体变化不同”，不要给孩子下体重或围度指标。"],
+["y5","return","获得医务人员许可开始回归运动，下一步就是恢复完整对抗吗？","按医护安排分阶段回归，每一步观察症状","只要能跑步就能直接打比赛","当天把所有测试一次做完就能恢复对抗","CDC 的六阶段流程从回归日常活动开始，逐步增加运动需求，每阶段通常至少 24 小时。新发或复现症状要停止并联系医务人员。","向监护人确认医务人员允许的阶段，课前再核对本次允许做什么，教练不自行放行。"],
+["y6",41365694,"同龄孩子一起上小班课，能按年龄统一用一个重量吗？","同一个动作给不同难度，分别观察","统一重量才方便比较谁更强","按身高排队，最高的一定用最重的","发育进度、练习经验和动作控制存在差异。在合格监督下可选徒手、弹力带或合身的器械，进阶取决于个人准备程度。","同一轮安排扶物起坐和独立起坐两种选择。让孩子在能控制的难度上获得成功。"]
+];
+
+Object.assign(SOURCES,{
+ stance:[1,2026,"教练手册","England Boxing · 站姿和步法，第 66–68 页","https://www.englandboxing.org/wp-content/uploads/2026/02/EB_Boxing-Coaching-Handbook-Part-1_09_02_26.pdf#page=66"],
+ food:[2,"","基础读物","NCBI Bookshelf · 食物中的营养素","https://www.ncbi.nlm.nih.gov/books/NBK594226/"],
+ joint:[3,"","基础教材","OpenStax · 关节怎么动","https://openstax.org/books/anatomy-and-physiology/pages/9-5-types-of-body-movements"]
+});
+// 编号、出处、核心词、先学、易记句、首次题、迁移题、示例、实践
+const BASICS=[
+["f01",38393985,"训练余力","做完一组，还能按原来的标准再做几次，就有几次余力。比如推胸做了 8 次，感觉还能做 2 次，余力就是 2。","数的是还能做几次。","深蹲做了 10 次，还能标准地做 3 次。余力是几次？","3 次","10 次","13 次","划船做到第 8 次，估计最多能标准地完成 10 次。这组还剩多少余力？","2 次","8 次","10 次","余力的英文缩写是 RIR。做了多少与还剩多少要分开记。刚开始估不准很正常，不用为了验证而硬撑。","下次推胸做完一组，问会员“动作不变形，你感觉还能做几个？”"],
+["f02",41843416,"组和次数","一次完整动作叫 1 次。连续做几次再休息，算 1 组。做 8 次，休息，接着再做 8 次，就是 2 组，每组 8 次。","一组里可以有很多次。","课表上写着 3 组，每组 6 次。一共完成多少次？","18 次","9 次","3 次","小李做 5 次划船休息一会儿，重复这个过程共 4 轮。该怎么记？","4 组，每组 5 次","5 组，每组 4 次","1 组，一次做完 20 次","组数表示分了几轮，次数表示每轮做了几个。总次数相同，练习的分配也可能不一样。","在手机里试写一条记录，比如“坐姿推胸，20 公斤，2 组，每组 8 次，最后一组余力 2 次”。"],
+["f03",41843416,"循序加量","身体适应后，可以把训练要求提高一点。重量不变，动作同样稳，多完成一次也是进步。","先稳住动作，再小步进阶。","上周推胸稳稳做 8 次，这周同样轻松。可以怎样进步？","保持重量，尝试标准地做 9 次","立刻把重量和组数都翻倍","缩短动作幅度，凑到 15 次","增加重量后，会员明显甩动身体才能完成。你会怎么做？","回到能控制的难度，再逐步进阶","保持重量，再加两组适应一下","忽略动作变化，只看总重量","逐渐提高训练要求叫渐进超负荷。要在相近的动作标准下比较，疲劳或恢复差时也可以维持或降低难度。","这次只选一个变化，练后记下来，下次再看。"],
+
+["f04","cdc","撞头后先停","头部或身体受撞后出现头晕、反应慢等症状，要怀疑脑震荡。立即停训，当天不回场，安排医疗评估。","有疑虑就停，当天不回场。","学员刚撞到头，说有点晕。第一件事做什么？","立即停训，排查危险信号并安排医疗评估","换成不接触的练习","喝口水，继续完成这一回合","撞头后短暂头晕，现在感觉好了。他想继续练，能同意吗？","今天不能恢复，需医务人员评估","能，只练步法就好","能，自己觉得没事就行","症状有时会延迟出现。教练不能靠询问几句话或一次平衡测试自行排除脑震荡。反复呕吐、头痛加重或抽搐等情况立即拨打 120。","记住这句现场口令“先停下来，我陪你做进一步评估，今天不再训练。”"],
+["f05","stance","稳定站姿","练拳先学站稳。双脚前后错开，左右也要留出距离。想象脚下有两条平行的轨道，每只脚各在一条上。","两脚有间距，停下能站稳。","新手双脚前后踩在同一条线上，总是左右晃。怎么提示？","双脚左右稍微分开，再找平衡","把脚靠得更近，减少晃动","先快速出拳带动身体","前手一伸，身体就往前栽。先检查哪一点？","脚下是否稳定，身体有没有够得太远","拳套颜色是否醒目","出拳次数是不是太少","有稳定的支撑，才方便移动和收回。具体间距受体型与动作影响，让会员能随时停稳。","只做无接触站姿练习，喊停时看他是否需要额外跨步才能站住。"],
+["f06","stance","移动时的平衡","初学步法先用小步。移动时两只脚相互配合，尽量保留原来的间距，不交叉、不并脚。","走得动，也要停得稳。","会员一后退就把两只脚并到一起，怎么改？","放慢，用小步移动并保留脚间距","加快步频，让两脚交替交叉","每一步都尽量跨到最远","侧移时两脚绊住了，先练什么？","慢速侧移，随时停住检查站姿","加入快速组合拳分散注意力","先连续大跳再练侧移","步法的目的之一是让身体在改变位置后仍有稳定支撑。步子太大或双脚交叉，调整方向就更难。","在空地用两条想象中的轨道练慢速移动。先不出拳，停稳了再继续。"],
+
+["f07","food","蛋白质从哪来","蛋白质给身体提供修建和修复组织需要的原料。鸡蛋、鱼、奶和大豆制品都是日常来源。","先认食物，再谈补剂。","早餐只有白粥和咸菜，想增加蛋白质，可以加什么？","鸡蛋或无糖豆浆","白糖或蜂蜜","一勺食用油","不吃肉的会员，哪种选择也能提供蛋白质？","豆腐和豆浆","果汁和果酱","橄榄油和白糖","食物里常有多种营养素。补充蛋白质可以先从能长期吃到的日常食物入手，再根据个人情况调整。","回想昨天的三顿饭，自己说出每一顿的主要蛋白质来源。"],
+["f08",42867412,"能量收支","食物提供能量，生活和运动消耗能量。一段时间里，平均吃进来的能量少于用掉的，叫能量缺口。","看一段时间的平均收支。","怎样理解能量缺口？","平均摄入的能量比消耗的少","只要出汗就有缺口","不吃晚饭就一定有缺口","早上没吃饭，晚上把能量都补回来了。全天一定有缺口吗？","不一定，要看全天总摄入和总消耗","一定有，空腹时间足够长","一定有，只要运动时出汗","单看某一餐、运动出汗量或一次称重，无法确定长期能量收支。也不能从这个概念直接推出某个人应该吃多少。","和成年会员聊饮食时，先还原一个完整的普通日，别漏了饮料和零食。"],
+["f09",42867412,"全天与单餐","成年人减脂时，如果想尽量保住肌肉，要兼顾抗阻训练和足够的蛋白质。先看全天摄入，再考虑分到哪几顿。","先看全天够不够，再看怎么分。","会员问蛋白质分几顿吃，你会先了解什么？","一整天实际吃了哪些食物、各有多少","早餐具体是几点几分","蛋白粉选了什么口味","只知道会员训练后喝了牛奶，能确定全天蛋白质够吗？","不能，还要看其余饮食和个人需要","能，只看练后这一餐就够了","不能，因为牛奶完全没有蛋白质","蛋白质总量、分配和饮食可持续性是不同问题。分餐可以优化，不必先把注意力全花在分钟和餐次上。","请会员描述平时的一天，指出容易少吃蛋白质的那一餐。"],
+
+["f10","joint","屈和伸","拿肘关节举例。把手往肩膀方向弯，叫屈肘。把弯着的手臂伸直，叫伸肘。膝盖也一样。","弯起来叫屈，打开叫伸。","坐在椅子上，把弯着的膝盖慢慢伸直，叫什么？","伸膝","屈膝","屈肘","把水杯送到嘴边时，手肘从直变弯。这个动作叫什么？","屈肘","伸肘","伸膝","先说关节的名字，再看它往哪个方向动。肘和膝弯曲时，两段肢体之间的夹角通常变小。","用自己的手臂慢做一次屈肘、一次伸肘，边做边说名称。"],
+["f11",35819335,"伸肘的肌肉","上臂后面的肱三头肌是伸肘的主要肌肉之一。推开门时，手肘从弯到直，你就用到了它。","看见伸肘，想到上臂后侧。","绳索下压时，肘从弯变直。哪块肌肉主要帮助伸肘？","肱三头肌","大腿前侧的股四头肌","小腿后侧的腓肠肌","推胸时除了胸肌，哪块肌肉会参与把肘伸开？","上臂后侧的肱三头肌","大腿后侧的腘绳肌","小腿后侧的比目鱼肌","一个动作可以由多块肌肉配合完成。推胸既有肩部动作，又有伸肘，不能只凭动作名字判断参与肌肉。","先空手模拟推门，再分别观察肩和肘发生了什么变化。"],
+["f12",33009197,"大腿后侧","大腿后侧的一组肌肉叫腘绳肌，“腘”读 guó。把脚跟往臀部方向收时，膝盖弯曲，它们会参与发力。","腿弯举，想大腿后侧。","俯卧腿弯举向上收脚跟时，主要在练哪里？","大腿后侧","上臂后侧","胸部","教练说“腘绳肌参与屈膝”，换成大白话是哪句？","大腿后侧帮助把膝盖弯起来","大腿前侧帮助把手臂伸直","小腿后侧帮助肩膀抬高","腘绳肌里有多块肌肉，大部分同时经过髋和膝。以后比较两种腿弯举时，要记得也看看髋的位置。","对会员先说“大腿后侧”，再补上专业名称，让他能把名字和位置对上。"],
+
+["f13",32457216,"先学会再加重","孩子接触力量练习，先在合格指导下用徒手或很轻的阻力学动作。能稳定控制，再考虑加一点难度。","技术稳定，才往上加。","孩子第一次学深蹲，先做哪一步？","先徒手示范，看他能不能稳稳模仿","先测试最大重量，再决定教什么","直接照搬成人的训练量","孩子刚加负重就明显失去平衡，怎么办？","降低难度，回到能控制的动作","让他硬做完这组来适应","提高速度，尽快过掉难点","当前能否听懂提示、控制动作和及时停下，比急着增加重量更值得关注。需要有人在旁观察并及时反馈。","给出一句清楚的提示，示范一次，请孩子慢慢做给你看。"],
+["f14",41365694,"同龄不等于同水平","年龄相同，身体发育、理解能力和练习经验也可能不同。训练难度要适合每一个孩子。","先观察这个孩子。","两个同岁的孩子，一个熟练，一个初学。怎么安排？","同一目标，分别给合适的难度","必须用一样的重量","体型大的那个直接加倍","个子高的孩子动作不稳，小个子反而控制得好。先根据什么调整？","各自表现出的控制能力","只看身高排名","只看出生月份","成熟度和练习经历都会影响表现。和自己过去的表现比较，才能看到个人的进步。","每个孩子记录一件这次可以独立完成的小事，下次带他回顾。"],
+["f15",32457216,"监督与反馈","监督是看得到动作，发现问题能及时停下、讲清和修正。孩子掌握动作前，教练要能随时提供帮助。","看得见，叫得停，能纠正。","你需要离开训练区去接电话，孩子还在学新器械，先做什么？","暂停练习，确保器械安全并安排好看护","让孩子自己多练几轮","交给同组第一次来的小伙伴看着","三人小班里，有一个孩子的动作你被器械挡住看不到。怎么办？","先暂停，调整站位或改为轮流练","只听声音来判断动作质量","等全部做完再问有没有问题","人数少也可能存在观察盲区。合格监督需要看清动作，并能根据每个人的表现及时调整。","开始前检查站位，让每个孩子都知道听到停止口令时该怎么做。"]
+];
+
+const ink='#292447';
+function pixel(kind,sz=32){
+ const ctx=document.createElement('canvas');ctx.width=ctx.height=24;const g=ctx.getContext('2d');
+ const r=(x,y,w,h,c=ink)=>{g.fillStyle=c;g.fillRect(x,y,w,h)};
+ const pal={X:ink,o:'#ff9147',O:'#cf5531',b:'#8570f8',B:'#5443b4',v:'#c0b7ff',w:'#fffdf4',h:'#fff297',y:'#ffcd3e',Y:'#f68d29',p:'#ff8785',P:'#e24f60',l:'#8ce85e',L:'#3cac6e',t:'#58dbcf',T:'#178985',s:'#9ab2d8'};
+ const sprite=(x,y,arr)=>arr.forEach((row,j)=>[...row].forEach((c,i)=>{if(pal[c])r(x+i,y+j,1,1,pal[c])}));
+ if(kind==='cat')sprite(1,2,[
+ '...XX............XX','..XooXX........XXooX','..XooooXXXXXXXXooooX','..XopoooooooooooppoX','..XoowwwwwwwwwwwwooX','.XXttttttttttttttttXX','.XTTTTTTTTTTTTTTTTTTX','XooooooowwwwwooooooooX','XowwwwwwwwwwwwwwwwwooX','XwwwXXwwwwwwwwwXXwwwX','XwwwXXwwwwwwwwwXXwwwX','XwppwwwwwwXwwwwwwppwX','XwwwwwwwwXwXwwwwwwwwX','.XwwwwwwwwwwwwwwwwwX','..XXwwwwwwwwwwwwwXX','....XXXXXXXXXXXXX']);
+ if(kind==='star')sprite(2,2,['.........XX','........XhhX','........XhyX','.......XhyyyX','.......XhyyyX','......XhyyyyyX','.XXXXXhyyyyyyyXXXXX','XhhhhhhyyyyyyyyyyyYX','XyyyyyyyyyyyyyyyyyYX','.XyyyyyyyyyyyyyyyYX','..XyyyyyyyyyyyyyYX','...XyyyyyyyyyyyYX','....XyyyyyyyyyyX','....XyyyyyyyyyyX','...XyyyyyYYyyyyYX','...XyyyYX..XYyyyX','...XyyX......XyyX','..XYXX........XXYX','..XX............XX']);
+ if(kind==='dumb') {g.translate(12,12);g.rotate(-Math.PI/4);g.translate(-12,-12);r(0,10,24,5);r(1,11,22,2,'#fff');r(1,13,22,1,'#97a4d8');for(let x of [2,17]){r(x,6,5,13);r(x+1,5,3,15);r(x+1,6,3,13,pal.b);r(x+1,6,3,2,pal.v);r(x+1,15,3,4,pal.B);r(x<8?x+3:x+1,7,1,11,'#4b388f')}}
+ if(kind==='box')sprite(3,1,['.....XXXXXXXX','...XXppppppppXX','..XpwwpppppppppX','.XpwpppppppppppX','.XpwpppppppppppX','.XppppppppppppPX','XXppppppppppppPX','XpXppppppppppPPX','XppXppppppppPPPX','XpppXXXPPPPPPPX','XppppppXXXXXXX','.XppppppppppPX','..XppppppppPX','...XXXXXXXXX','...XwwwwwwwX','...XwwXXwwwX','...XwwwwwwwX','...XXXXXXXXX']);
+ if(kind==='food')sprite(3,1,['.........X...XXX','........X.X.XllX','........X.XXllLX','........X.XLLLX.','....XXXXXX.XXX','..XXpppppXXpppXX','.XppppppppppppppX','XppwwpppppppppppPX','XpwwppppppppppppPX','XpwwppppppppppppPX','XppppppppppppppPPX','XppppppppppppppPPX','.XppppppppppppPPX','.XpppppppppppPPPX','..XpppppppppPPPX','..XpppppPPPppPPX','...XppPPXXXPPPX','....XXXX...XXX']);
+ if(kind==='bone')sprite(2,2,['............XXXX','...........XwwwwX','...........XwwwwX','...........XwwwwXXX','..........XwwwwwwwX','.........XwwwwwwwwX','........XwwwwsXsssX','.......XwwwwsX.XXX','......XwwwwsX','.....XwwwwsX','....XwwwwsX','.XXXwwwwsX','XwwwwwwsX','XwwwwwsX','XwwwwwX','.XXwwwX','..XwwsX','..XsssX','...XXX']);
+ if(kind==='grow')sprite(2,3,['.............XXXXXX','...........XXlllllX','..........XlllhlllX','XXXXXX....XllhlLlX','XlhlllXX.XllhLLLX','XllhlllX.XLLLXXX','.XLLhllXXXXXX','..XXXLLXlX','.....XXXlX','.......XlX','.......XlX','....XXXoooXXX','...XooOooooOoX','..XoooOoooOoooX','.XXXXXXXXXXXXXXX']);
+ return '<img class="sprite" alt="" width="'+sz+'" height="'+sz+'" src="'+ctx.toDataURL()+'">';
+}
+function scene(el,win=false,topic=0){
+ if(!el)return;
+ let W=300,H=188;el.width=W;el.height=H;const g=el.getContext('2d');
+ const r=(x,y,w,h,c=ink)=>{g.fillStyle=c;g.fillRect(Math.round(x),Math.round(y),w,h)};
+ const oval=(x,y,a,b,c)=>{for(let i=-b;i<=b;i++){let u=Math.round(a*Math.sqrt(1-(i/b)**2));r(x-u,y+i,u*2+1,1,c)}};
+ const spark=(x,y,n,c='#fff6be')=>{r(x-n,y,n*2+1,1,c);r(x,y-n,1,2*n+1,c);if(n>=3)r(x-1,y-1,3,3,c)};
+ let seeds=79;const rng=n=>{seeds=seeds*16807%2147483647;return seeds%n};
+ let sky=g.createLinearGradient(0,0,0,133);sky.addColorStop(0,'#7775ea');sky.addColorStop(.32,'#a09afb');sky.addColorStop(.7,'#ffc7ce');sky.addColorStop(1,'#ffdfaa');r(0,0,W,140,sky);
+ oval(199,79,24,24,'#ffecad');for(let j=0;j<4;j++)r(174,83+j*5,52,1+j%2,'#ffd1be');
+ function cloud(x,y,n){let c='#ffe6dc';r(x,y,n,4,c);r(x+6,y-3,n-13,3,c);r(x+12,y-7,n-23,4,c);r(x+16,y-9,9,2,c);r(x+5,y+4,n-12,2,'#f3cfed');r(x-6,y+4,5,1,c);r(x+n+3,y+2,7,1,c)}
+ cloud(48,43,46);cloud(202,32,45);cloud(83,80,32);cloud(6,68,48);cloud(230,87,58);cloud(52,96,32);
+ for(let i=0;i<33;i++)spark(rng(300),rng(81),rng(2),'#fff1fa');
+ for(let j=0;j<2;j++){let x=0;while(x<W){let w=6+rng(15),h=11+rng(34)-j*9,y=135-h,co=j?'#8170bd':'#b398d3';r(x,y,w,h+1,co);r(x+1,y-2,w-4,2,co);if(rng(3)===1)r(x+3,y-10,1,10,co);r(x+w-3,y,3,h,j?'#6f60a7':'#9680bf');for(let a=x+2;a<x+w-4;a+=4)for(let b=y+3;b<134;b+=6)if(rng(3))r(a,b,2,3,rng(4)?'#c6b2dc':'#ffd998');x+=w+rng(4)}}
+ r(0,119,W,3,'#50478c');r(0,119,W,1,'#e6bbdc');r(0,135,W,4,'#4b4480');for(let x=7;x<300;x+=19){r(x,121,2,15,'#5b518d');r(x,121,1,15,'#8e78b6')}
+ for(let x=0;x<300;x+=9){let y=138-rng(5);oval(x,y,8,6,'#474678');oval(x,y-4,7,4,'#6670a0');r(x,y-7,4,1,'#8ba4ba')}
+ r(0,139,W,49,'#786dba');r(0,139,W,3,'#322f64');r(0,142,W,1,'#ffcebf');
+ for(let y of [146,156,172]){r(0,y,W,1,'#4b468a');r(0,y+1,W,1,'#a397df')}
+ for(let k=-7;k<=7;k++){for(let y=0;y<47;y++){let x=150+k*(26+y*.59);r(x,142+y,2,1,'#524990')}}
+ for(let i=0;i<42;i++)r(rng(W),144+rng(40),2+rng(9),1,'#9686d1');
+ // rooftop equipment
+ oval(149,157,44,5,'#4a427c');oval(149,156,33,3,'#332f5c');
+ function dumb(x,y){r(x,y,32,5);r(x+1,y+1,30,2,'#cfceea');r(x+1,y+3,30,1,'#7977ae');for(let u of [x+3,x+23]){r(u,y-5,6,15);r(u+1,y-6,4,17);r(u+1,y-4,4,13,'#534680');r(u+1,y-3,4,2,'#a193fb');r(u+1,y+6,4,3,'#3b3460')}}
+ dumb(74,154);dumb(205,165);
+ r(192,139,10,20);r(193,136,8,4);r(194,133,6,4);r(195,134,4,2,'#f5ddba');r(193,140,8,17,'#48dbce');r(194,141,2,14,'#bdfff2');r(192,145,10,5,'#fff7e0');r(199,141,2,16,'#359396');r(194,137,6,2,'#b5a7f7');
+ // cat, hand drawn on pixel grid
+ g.save();g.translate(150,2);
+ const fur='#ffa546',amber='#eb7337',cream='#fff8e4',shade='#f8ce9f',mint=['#5cf2c6','#ff707a','#b5ed63','#78dbff','#ffcf49'][topic],dark='#3a335f';
+ function pair(fn){g.save();fn();g.scale(-1,1);fn();g.restore()}
+ function body(rows){for(const [y,h,n,c] of rows)r(-n,y,2*n,h,c)}
+ function foot(){r(6,136,16,14);r(7,145,19,9);r(9,143,16,4);r(7,138,13,9,fur);r(9,146,14,6,cream);r(11,144,8,4,cream);r(17,147,1,4,shade);r(13,147,1,4,shade);r(9,151,14,1,shade)}
+ // curled tail
+ for(let [x,y,a,b] of [[21,136,11,6],[30,133,7,7],[35,126,6,8],[36,120,6,6]])oval(x,y,a,b,ink);
+ for(let [x,y,a,b,c] of [[21,136,9,4,fur],[30,133,5,5,fur],[35,126,4,6,fur],[36,120,4,4,cream]])oval(x,y,a,b,c);r(30,128,9,3,amber);r(33,123,7,2,cream);
+ pair(foot);body([[106,8,19,ink],[114,23,22,ink],[136,5,20,ink],[113,12,20,fur],[124,13,20,dark],[137,2,18,dark],[111,4,17,mint],[115,7,18,mint],[120,5,19,mint],[124,2,19,'#269b97'],[127,2,19,'#a59aef'],[132,8,2,ink],[127,5,1,'#fffce7']]);
+ pair(()=>{r(16,130,3,7,'#7576b5');r(15,116,3,7,'#239b99');r(11,127,2,4,cream)});
+ // arms
+ pair(()=>{r(23,59,12,48);r(18,87,14,29);r(16,103,11,16);r(25,61,8,40,fur);r(22,92,8,21,fur);r(20,104,6,11,amber);r(25,71,8,6,mint);r(25,75,8,2,'#238e8b')});
+ // face silhouette and ears
+ pair(()=>{r(13,67,14,22);r(16,63,10,9);r(19,60,6,6);r(22,58,3,3);r(16,69,9,17,fur);r(18,66,6,7,fur);r(21,62,3,9,fur);r(19,70,4,8,'#fa7372');r(21,67,2,6,'#fa7372')});
+ body([[68,4,15,ink],[71,4,19,ink],[75,5,25,ink],[80,5,28,ink],[85,18,30,ink],[103,4,28,ink],[107,3,25,ink],[110,3,21,ink],[113,2,15,ink],[71,4,16,fur],[75,7,23,fur],[81,5,26,fur],[86,17,28,fur],[102,3,26,fur],[105,3,23,fur],[108,3,19,fur],[111,2,14,shade],[84,4,5,cream],[88,3,7,cream],[91,4,10,cream],[95,6,16,cream],[99,5,23,cream],[104,3,22,cream],[107,2,18,cream],[109,2,14,cream]]);
+ // band knot, trim
+ r(24,75,10,8);r(31,71,6,8);r(35,68,6,8);r(28,81,8,6);r(34,84,7,7);r(37,87,7,6);r(26,77,6,4,mint);r(32,73,4,4,mint);r(36,70,3,4,mint);r(30,83,4,2,mint);r(35,86,4,3,mint);r(39,89,3,2,mint);
+ body([[76,10,28,ink],[78,6,26,mint],[78,2,25,'#effff1'],[83,1,26,'#267878']]);
+ r(-3,77,6,8,cream);r(-1,78,2,6,ink);r(-2,81,4,1,ink);
+ pair(()=>{r(19,86,9,3,amber);r(23,89,5,3,amber);r(22,95,6,3,amber);r(15,99,8,3,'#ff8e86');r(22,101,9,1);r(24,105,6,1);if(win){r(8,93,8,2);r(9,91,6,2);r(11,90,2,2)}else{r(9,91,6,8);r(10,90,4,1);r(10,92,2,2,cream);r(8,87,4,2);r(12,86,4,2)}});
+ r(-2,97,4,2);r(-1,99,2,2);pair(()=>{r(1,101,4,2);r(5,99,2,2)});if(win){r(-4,102,8,5);r(-2,104,4,2,'#ff8094')}
+ // bar and bumper plates
+ r(-60,50,120,8);r(-58,52,116,4,'#a5a4cf');r(-58,52,116,2,'#f2f3ff');
+ pair(()=>{r(38,39,11,30);r(40,36,7,36);r(49,43,7,22);r(50,41,4,26);r(40,40,7,28,'#6658bd');r(42,38,3,32,'#8d7aec');r(40,41,7,3,'#cbc0ff');r(40,61,7,5,'#40387d');r(51,44,3,20,'#8971e6');r(51,45,3,3,'#dad1ff');r(51,59,3,4,'#504387');r(22,50,14,13);r(24,48,10,17);r(24,52,10,9,cream);r(26,50,6,13,cream);r(24,59,10,2,shade);r(26,51,1,4,shade);r(30,51,1,4,shade)});
+ spark(-43,86,5);spark(-52,97,2,'white');spark(45,107,4);spark(32,23,3,'white');spark(-26,29,2);spark(-66,45,2);spark(61,69,3,'white');
+ if(win)for(let i=0;i<55;i++){let x=rng(156)-78;if(Math.abs(x)<36)continue;r(x,rng(146),2,3,['#fffa8f','#78ffcd','#fff','#ff93b5'][i%4])}
+ g.restore()
+}
+
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const glyph={
+ home:'M3 11 12 3 21 11 M5 10V21H10V15H14V21H19V10',
+ map:'M3 5 9 3 15 5 21 3V19L15 21 9 19 3 21Z M9 3V19 M15 5V21',
+ book:'M12 6Q7 3 2 5V19Q7 17 12 20Q17 17 22 19V5Q17 3 12 6V20',
+ scan:'M15 4H9 M10 4V10L4 19Q3 21 6 21H18Q21 21 20 19L14 10V4 M8 14H16',
+ pin:'M6 3H18V21L12 17L6 21Z',
+ save:'M4 3H16L21 8V21H3V3Z M8 3V9H16V3 M8 21V14H16V21',
+ check:'M4 12 9 17 20 6',
+ bulb:'M9 18H15 M10 21H14 M9 15Q9 14 7 12A7 7 0 1 1 17 12Q15 14 15 15Z',
+ game:'M7 5H17Q20 5 21 11L22 17Q22 21 18 19L15 16H9L6 19Q2 21 2 17L3 11Q4 5 7 5Z M6 11H10 M8 9V13 M15 12H15.2 M18 10H18.2',
+ clock:'M21 12A9 9 0 1 1 3 12A9 9 0 1 1 21 12 M12 7V12L15 14',
+ pen:'M4 16 16 4Q18 2 20 4Q22 6 20 8L8 20L3 21Z M14 6L18 10',
+ refresh:'M4 11A8 8 0 0 1 18 7L20 9 M20 4V9H15 M20 13A8 8 0 0 1 6 17L4 15 M4 20V15H9'
+};
+const icon=(n,size=20)=>'<svg aria-hidden="true" width="'+size+'" height="'+size+'" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="'+glyph[n]+'"/></svg>';
+const btn=(action,name,cl='btn')=>'<button class="'+cl+'" data-a="'+esc(action)+'">'+name+'</button>';
+const link=(url,name)=>'<a rel="noopener noreferrer" target="_blank" href="'+esc(url)+'">'+esc(name)+'</a>';
+const topics=FEEDS.map(v=>v[0]),pic=['dumb','box','food','bone','grow'],bg=['#ebe6ff','#ffe4e6','#fff0c9','#def1ff','#dbf6dd'],fg=['#a28beb','#ff818c','#ffb727','#6cbcf9','#61cb7c'];
+const STAGES=['基础入门','带课实战','研究判断'],tag=['基础篇','实战篇','研究篇'];
+const theme=[['认识余力、组数和渐进加量','安全停训、站稳和移动','日常食物、能量和蛋白质','认识屈伸与肌肉位置','技术、个体差异与现场监督'],['力量训练怎么进阶','空击协调、热身和安全','练后饮食与减重平台','从关节位置看动作选择','入门、进步和紧急情况'],['看懂训练量和速度研究','看懂短期表现和问卷调查','区分短期指标与长期效果','区分肌肉增长与伤病风险','读懂效应量，判断适用人群']];
+const order=[['s1','s2','s6','s3','s4','s5'],['b1','b2','b6','b3','b4','b5'],['n1','n2','n5','n3','n4','n6'],['a1','a2','a3','a4','a5','a6'],['y1','y2','y3','y4','y5','y6']];
+const Q={},chapters=[];
+BASICS.forEach(([id,src,title,intro,rule,q,a,b,c,q2,d,e,f,ex,act])=>Q[id]={id,src,title,intro,rule,forms:[[q,a,b,c],[q2,d,e,f]],ex,act,base:true});
+BANK.forEach(([id,src,q,a,b,c,ex,act])=>Q[id]={id,src,forms:[[q,a,b,c]],ex,act});
+for(let stage=0;stage<3;stage++)for(let t=0;t<5;t++){
+ let ids=stage?order[t].slice((stage-1)*3,stage*3):BASICS.slice(t*3,t*3+3).map(a=>a[0]);
+ let k=chapters.length;chapters.push({k,t,stage,ids});ids.forEach(id=>{Q[id].k=k;Q[id].t=t;Q[id].stage=stage})
+}
+const ids=chapters.flatMap(c=>c.ids),intervals=[1,3,7,14,30],key='mf-coach-personal-v1';
+const day=(offset=0)=>{let d=new Date();d.setDate(d.getDate()+offset);return [d.getFullYear(),String(d.getMonth()+1).padStart(2,'0'),String(d.getDate()).padStart(2,'0')].join('-')};
+const empty=()=>({v:1,r:{},xp:0,days:[],stars:[],session:null,history:[],drafts:{},notes:[],cache:{},picks:[],papers:{},reads:[],lastDay:'',tip:true});
+let D=empty(),page='home',level=0,tab='base',feed=0,mode='guide',frameStep=0,guideOpen=false,loading={},failed={},timer,toastTimer,reviewHint=false;
+try{let old=JSON.parse(localStorage.getItem(key));if(old?.v===1)D={...D,...old}}catch{}
+function save(){try{localStorage.setItem(key,JSON.stringify(D));$('warn').hidden=true}catch{$('warn').hidden=false}}
+function toast(s){$('toast').textContent=s;$('toast').classList.add('show');clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').classList.remove('show'),2200)}
+const clean=(s)=>esc(s).replace(/\n/g,'<br>');
+function pop(title,content){let m=$('modal');m.innerHTML='<div class="row"><h2>'+title+'</h2><button data-a="close" class="close" aria-label="关闭">×</button></div><div class="gap">'+content+'</div>';if(!m.open)m.showModal()}
+function source(q){let [topic,year,kind,name,url]=SOURCES[q.src];return '<span class="citation">'+link(url||'https://pubmed.ncbi.nlm.nih.gov/'+q.src+'/',[year,kind,name].filter(Boolean).join(' · '))+'</span>'}
+const score=arr=>arr.filter(id=>D.r[id]?.ok).length,passed=k=>score(chapters[k].ids)===3,stageScore=i=>score(ids.slice(i*15,i*15+15)),next=()=>chapters.findIndex(c=>!passed(c.k));
+const due=()=>ids.filter(id=>D.r[id]?.due&&D.r[id].due<=day()).sort((a,b)=>D.r[a].due.localeCompare(D.r[b].due)||Number(!!D.r[b].wrong)-Number(!!D.r[a].wrong));
+function shuffle(){let a=[0,1,2];for(let i=2;i>0;i--){let j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function start(list,kind='course',k=Q[list[0]].k){
+ D.session={kind,k,list:[...list],len:list.length,index:0,points:0,correct:0,answer:null,opts:shuffle(),date:day(),retried:[],prevStage:stageScore(chapters[k].stage)};
+ reviewHint=false;D.lastDay=day();save()
+}
+function continueCourse(){let k=next();if(k<0){D.session=null;save();return}let c=chapters[k];start(c.ids.filter(id=>!D.r[id]?.ok),'course',k)}
+function init(){
+ let s=D.session;
+ if(s&&(!s.list?.length||s.list.some(id=>!Q[id])))s=D.session=null;
+ if(D.lastDay!==day()&&(!s||s.index>=s.list.length||(!s.index&&!s.answer&&s.kind==='course'))){
+   if(due().length)start(due().slice(0,3),'review');else continueCourse()
+ }else if(!s&&next()>=0)continueCourse();
+}
+function setpage(p){page=p;reviewHint=false;render();window.scrollTo(0,0)}
+function top(){
+ $('top').innerHTML=btn('home',pixel('cat',44)+'教练自习室','logo')+'<nav aria-label="主导航">'+[['home','今日闯关'],['map','学习地图'],['book','复习本'],['scan','前沿研究']].map(([a,n])=>btn(a,icon(a)+n+(a==='book'&&due().length?' · '+due().length:''),'navbtn '+((page===a||page==='frame'&&a==='map')?'on':''))).join('')+'</nav>'+btn('settings',pixel('star',25)+'<span>'+D.xp+' XP</span>','xp');
+ $('pref').innerHTML=icon('save',17)+'学习存档'
+}
+function heading(title,sub=''){return '<div class="heading"><h1>'+title+'</h1>'+(sub?'<p class="muted">'+sub+'</p>':'')+'</div>'}
+function note(t,action,label){return '<div class="notice"><b>'+t+'</b>'+btn(action,label,'plain')+'</div>'}
+function render(){
+ top();$('main').innerHTML=page==='home'?home():page==='map'?mapPage():page==='frame'?framework():page==='book'?book():research();
+ let el=$('hero');if(el)scene(el,el.dataset.win==='true',+el.dataset.t);if(page==='scan'&&mode==='live')checkFresh()
+}
+function pin(id){let on=D.stars.includes(id);return '<button data-a="pin:'+id+'" class="pin '+(on?'active':'')+'" aria-pressed="'+on+'" aria-label="'+(on?'取消收藏':'收藏此题')+'" title="'+(on?'已收藏':'收藏此题')+'">'+icon('pin',22)+'</button>'}
+function btag(q){return '<span class="label">'+(q.base?'必记':'案例')+'</span>'}
+function hero(q,win){return '<div class="art"><canvas id="hero" data-t="'+q.t+'" data-win="'+!!win+'" role="img" aria-label="戴着发带的橘猫在天台举起杠铃"></canvas><div class="artTag flex">'+pixel(pic[q.t],26)+'第 '+(q.k+1)+' 关 · '+topics[q.t]+'</div></div>'}
+function home(){
+ const s=D.session;if(!s)return graduated();
+ let end=s.index>=s.list.length,q=Q[s.list[end?0:s.index]],rec=D.r[q.id]||{},r=s.answer,rev=s.kind!=='course'||s.index>=s.len;
+ let headline=s.kind==='review'?'到期复习':s.kind==='single'?'再练一次':s.index>=s.len&&!end?'错题回顾':'今日闯关';
+ let n=Math.min(s.index+1,s.list.length),html='<div class="row heading"><div class="flex"><h1>'+headline+'</h1><span class="chip">'+tag[q.stage]+'</span></div><div class="flex meter" aria-label="本轮进度">'+s.list.map((_,i)=>'<i class="'+(i<s.index||r&&i===s.index?'done':i===s.index?'now':'')+'"></i>').join('')+'<span class="counter">'+n+' / '+s.list.length+'</span></div></div>';
+ if(due().length&&s.kind!=='review'&&!r&&!end)html+=note('今天有 '+due().length+' 个知识点等你回忆。','due','先复习');
+ if(end)return html+summary(s,q)+cards();
+ const idx=r?r.form:(rec.uses||0)%q.forms.length,form=q.forms[idx],base=q.base,initial=base&&!rev&&!rec.uses;
+ let right='';
+ if(!r){
+ right='<div class="row"><div class="flex wrap">'+(base?btag(q)+'<h2>'+(initial?'什么是'+q.title+'？':q.title)+'</h2>':'<span class="chip">'+(q.stage===1?'带课案例':'读懂证据')+'</span>')+'</div>'+pin(q.id)+'</div>';
+ if(initial)right+='<p class="intro">'+q.intro+'</p>';
+ if(base&&!initial)right+=reviewHint?'<p class="intro">'+q.intro+'</p>':btn('hint',icon('bulb',17)+'想不起来？看一眼讲解','plain gap');
+ if(base)right+='<div class="cut"></div>';
+ right+='<div class="flex tip">'+icon('game',22)+(rev?'换你来答':'试一试')+'</div><h3 class="ask">'+form[0]+'</h3><div class="choices '+(form.slice(1).every(a=>a.length<=5)?'short':'')+'">'+s.opts.map((v,i)=>btn('answer:'+v,'<span class="key">'+('ABC'[i])+'</span><span>'+form[v+1]+'</span>','opt')).join('')+'</div>';
+ }else{
+ let wrong=!r.ok,again=wrong&&s.index<s.len;
+ right='<div class="row"><div class="flex">'+pixel(r.ok?'star':'cat',34)+'<h2>'+(r.ok?(r.gain?'答对了！ +'+r.gain+' XP':'答对了！'):'没关系，再看一遍')+'</h2></div>'+pin(q.id)+'</div><div class="result '+(wrong?'try':'')+'"><span class="small">'+form[0]+'</span><b>'+form[1]+'</b></div>';
+ if(base)right+='<p class="flex tip">'+icon('bulb',19)+q.rule+'</p>';
+ right+='<p class="answertext">'+(wrong&&base?q.intro+' ':'')+q.ex+'</p><div class="ribbon"><b>带课试试</b>　'+q.act+'</div><div class="source">'+source(q)+'</div>';
+ right+='<div class="bottom"><span class="meta">'+(again?'本轮再练一次，明天再复习':rec.due?'下次复习　'+rec.due:'本题已练习')+'</span>'+btn('advance',s.index+1>=s.list.length?'本轮小结':s.index+1>=s.len?'再试一次':'下一题')+'</div>'
+ }
+ html+='<section class="panel '+(r?'answered':'')+'">'+hero(q,r?.ok)+'<div class="lesson">'+right+'</div></section>';
+ return html+cards()
+}
+function cards(){
+ return '<section><div class="row hgroup"><h2>五个专项</h2>'+btn('map',icon('map',18)+'学习地图','plain')+'</div><div class="subjects">'+topics.map((v,t)=>{
+ let a=ids.filter(id=>Q[id].t===t),n=score(a);return '<button data-a="subject:'+t+'" class="tile" style="--bg:'+bg[t]+';--color:'+fg[t]+'"><div class="flex">'+pixel(pic[t],37)+'<strong>'+v+'</strong></div><div class="row"><div class="track"><i style="width:'+n*100/9+'%;border-width:'+(n?1:0)+'px"></i></div><small>'+n+' / 9</small></div></button>'}).join('')+'</div></section>'
+}
+function answer(v){
+ let s=D.session;if(page!=='home'||!s||s.answer||s.index>=s.list.length||![0,1,2].includes(v))return;
+ let id=s.list[s.index],q=Q[id],r=D.r[id]??={uses:0,step:0,errs:0},form=r.uses%q.forms.length,ok=v===0,gain=0,wasDue=r.due&&r.due<=day(),first=!r.ok;
+ r.uses++;r.last=day();
+ if(ok){
+   r.ok=true;r.wrong=false;gain=first?10:(wasDue&&r.reward!==day()?5:0);
+   if(q.base||r.errs){
+      if(first||wasDue||!r.due){r.step=wasDue&&!reviewHint?Math.min(r.step+1,4):0;r.due=day(intervals[r.step])}
+   }
+   if(gain)r.reward=day();if(s.index<s.len)s.correct++
+ }else{
+   r.errs++;r.wrong=true;r.step=0;r.due=day(1);
+   if(s.index<s.len&&!s.retried.includes(id)){s.list.push(id);s.retried.push(id)}
+ }
+ if(!D.days.includes(day()))D.days.push(day());s.points+=gain;D.xp+=gain;s.answer={form,ok,gain,v};save();render();if(ok)celebrate(13);window.scrollTo(0,0)
+}
+function celebrate(count=32){for(let i=0;i<count;i++){let p=document.createElement('i');p.className='confetti';p.style.cssText='--x:'+(25+Math.random()*50)+'%;--delta:'+(Math.random()*420-210)+'px;--c:'+['#fdbb33','#8462f6','#ff8799','#3bd89b'][i%4]+';animation-delay:'+(Math.random()*.23)+'s';document.body.append(p);setTimeout(()=>p.remove(),1700)}}
+function advance(){let s=D.session;if(!s?.answer)return;s.answer=null;s.index++;s.opts=shuffle();reviewHint=false;save();render();window.scrollTo(0,0);if(s.index>=s.list.length)celebrate()}
+function summary(s,q){
+ let first=s.list.slice(0,s.len),stage=chapters[s.k].stage,mark=stageScore(stage)===15&&!D.history.some(h=>h.stage===stage),finished=next()===-1;
+ let title=mark?'该串起知识了！':s.kind==='course'&&passed(s.k)?'本关完成！':'本轮完成！';
+ let primary=mark?btn('frame:'+stage,'搭建我的框架'):due().length?btn('due','接着复习'):finished?btn('scan','选一篇新研究'):btn('resume','继续下一步');
+ let extra=finished?'读完一篇新研究，记下它会改变你的哪条判断。':mark?'五个专项已学完一轮，用自己的话把它们串起来。':'可以先休息，明天打开就能接着学。';
+ return '<section class="panel">'+hero(q,true)+'<div class="summary"><h2>'+title+'</h2><p class="gap purple"><b>首次答对 '+s.correct+' / '+s.len+'　 +'+s.points+' XP</b></p><ul>'+first.map(id=>'<li>'+(Q[id].rule||Q[id].act)+'</li>').join('')+'</ul><p class="muted">'+extra+'</p><div class="actions">'+primary+btn('book','看复习本','btn white')+'</div></div></section>'
+}
+function graduated(){return heading('继续精进','三阶段已走完。用新研究检验旧判断，每周更新一次自己的框架。')+(due().length?note('今天有 '+due().length+' 条复习到期','due','开始复习'):'')+'<div class="card frame"><h2>这周，哪一条研究值得改变我的做法？</h2><div class="actions">'+btn('scan','读一篇研究')+btn('frame:2','更新框架','btn white')+'</div></div>'+cards()}
+function mapPage(){
+ return heading('学习地图','每关 3 题。按顺序走，或选一个专项先学。')+'<div class="card frame row wrap"><div><h2>我的教练框架</h2><p>每学完五关，试着把评估、安排和复评串起来。</p><p class="muted small">已答对 '+score(ids)+' / 45 题　·　保留了 '+D.history.length+' 版思考</p></div>'+btn('frame:'+level,icon('pen',18)+'自己搭框架','btn white')+'</div><div class="tabs">'+STAGES.map((n,i)=>btn('stage:'+i,(i+1)+'　'+n+'　'+stageScore(i)+'/15',i===level?'on':'')).join('')+'</div><div class="card path">'+chapters.filter(c=>c.stage===level).map(c=>{
+ let done=passed(c.k);return '<div class="row lane"><div class="flex">'+pixel(pic[c.t],39)+'<div><h3>第 '+(c.k+1)+' 关 · '+topics[c.t]+'</h3><p class="muted small">'+theme[level][c.t]+'　'+score(c.ids)+'/3</p></div></div>'+btn('chapter:'+c.k,done?'再练':score(c.ids)?'继续':'开始','btn '+(next()===c.k?'':'white'))+'</div>'}).join('')+'</div><p class="gap muted small">每一阶段都包含五个专项。首次答对得 10 XP，到期复习答对得 5 XP。分数只记录练习。</p>'
+}
+function subject(t){
+ pop(topics[t],'<div class="list">'+chapters.filter(c=>c.t===t).map(c=>'<div class="flat"><h3>'+STAGES[c.stage]+'　'+score(c.ids)+' / 3</h3><p>'+theme[c.stage][t]+'</p>'+btn('chapter:'+c.k,passed(c.k)?'重练本关':'进入本关','plain gap')+'</div>').join('')+'</div>')
+}
+function book(){
+ let all=tab==='base'?ids.filter(id=>Q[id].base):tab==='err'?ids.filter(id=>D.r[id]?.errs):tab==='stars'?D.stars:due();
+ return heading('复习本','先回想，再翻讲解。答错本轮再练，明天再见。')+(due().length?note('今天有 '+due().length+' 条到期，先复习最多 3 条。','due','开始复习'):'')+'<div class="tabs">'+[['base','必记卡'],['due','到期复习'],['err','错题'],['stars','收藏']].map(([i,n])=>btn('tab:'+i,n,tab===i?'on':'')).join('')+'</div><div class="list">'+(all.length?all.map(id=>{
+ let q=Q[id],r=D.r[id];return '<div class="flat"><div class="bookrow"><div class="grow"><div class="meta">'+topics[q.t]+'　·　'+(r?.due?(r.due<=day()?'今天复习':'下次 '+r.due):r?.uses?'已学':'待学')+(r?.errs?'　·　错过 '+r.errs+' 次':'')+'</div><h3>'+(q.title||q.forms[0][0])+'</h3></div>'+pin(id)+btn('single:'+id,'练一题','btn white')+'</div><details class="gap"><summary>'+(q.rule||'查看答案与讲解')+'</summary><p>'+(q.intro||q.forms[0][1])+'</p><p>'+q.ex+'</p><p class="ribbon">'+q.act+'</p><p>'+source(q)+'</p></details></div>'}).join(''):'<div class="flat">'+({due:'今天没有到期的卡片。可以先学新内容。',err:'还没有错题。以后答错了，这里会自动收好。',stars:'答题时点书签，可以把想再读的题放进来。'})[tab]+'</div>')+'</div>'
+}
+init(); render();
+
+const frameLabels=['先了解人','说清动作','安排练习','饮食与恢复','观察和复评'];
+const prompts=[
+['还需要知道她的目标、身体情况和经验里的哪些信息？','用一句话解释屈膝或伸肘。','选一个力量动作和一个无接触拳击练习，怎么知道强度合适？','先问她哪一顿怎么吃？为什么？','下次课看哪两个变化？'],
+['如果换成未成年人，哪些条件要重新确认？','推胸时会员总说手臂累。你怎么解释，准备观察什么？','每周两次，怎么安排技术和力量？出现什么信号立即停？','如果长期压体重、恢复差，你会怎样沟通或转介？','加量和降低难度的条件各写一条。'],
+['选一篇最近的文章。参与者和小林有哪些不同？','研究测的是力量、肌肉厚度、短期速度，还是别的指标？','哪条训练安排值得改？什么暂时不改？','这个结论能推广到饮食或恢复吗？还缺什么证据？','用什么指标、多久后复评？什么结果会让你改主意？']
+];
+const refs=[
+'先问目标、既往训练和不适，再根据实际表现决定起点。比如推胸时手肘打开叫伸肘。可先试轻阻力推胸和不接触的基础步法，用动作稳定性和余力沟通。了解三餐和恢复。下次对照动作、次数和主观感受。',
+'未成年人另看发育、理解和监护安排，确保合格监督。推胸中肱三头肌参与伸肘，先观察动作。把技术练习放在能集中注意的时候，两次都可覆盖主要肌群。撞头后头晕立即停训并就医评估。长期节食且恢复差时，不继续施压。能稳定完成再小步进阶，动作失控就退一级。',
+'例如，25 名练过深蹲的男性做了 8 周训练，小林是初学者。两种速度方案的力量变化没显示明确组间差异。先保留容易执行的动作记录和余力反馈。研究没比较饮食，不能用来改菜单。可约两周后核对完成次数和动作稳定度，区分执行问题与训练效果。'
+];
+function framework(){
+ let i=frameStep,d=D.drafts[i]||[],hist=[...D.history].reverse(),last=hist[0],reading=D.notes[0];
+ let html=btn('map','返回学习地图','back')+heading('我的教练框架','同一个案例，分三次思考。先写下自己的判断，再对照示例。')+'<div class="tabs">'+STAGES.map((s,k)=>btn('frame:'+k,s,k===i?'on':'')).join('')+'</div><div class="card frame"><h3>小林的第一节课</h3><p>小林是健康成年新手，每周能来两次。她想变强，也想试试健身拳击，担心练得太累。</p><p class="small muted">当前阶段已答对 '+stageScore(i)+' / 15 题。可以提前尝试，写不完整的地方留到下一版。</p></div>';
+ if(i===2)html+=reading?'<div class="flat gap"><b>最近一篇研究笔记</b><p>'+esc(reading.title)+'</p><p class="notetext">'+esc(reading.text)+'</p></div>':'<p class="gap">'+btn('scan','先去挑一篇研究','plain')+'</p>';
+ html+='<div class="card space stack">'+frameLabels.map((l,j)=>'<div><label for="f'+j+'" class="flex"><span class="num">'+(j+1)+'</span><strong>'+l+'</strong></label><p>'+prompts[i][j]+'</p><textarea data-field="'+j+'" id="f'+j+'" maxlength="1600" placeholder="试着用自己的话说……">'+esc(d[j])+'</textarea></div>').join('')+'<div class="flat"><b>保存前，给自己过一遍</b><p>我说清了适用的人、这样做的理由和需要停下的情况吗？下次能用具体记录验证吗？</p></div><details><summary>看一份参考思路</summary><p>'+refs[i]+'</p><p class="meta">供自我对照，实际带课还需现场评估和专业指导。</p></details><div class="actions">'+btn('snapshot','保存这一版')+btn('outframe','导出框架','btn white')+'</div><span class="meta">草稿自动保存在当前浏览器。保存版本会保留当时的内容，请勿写入会员姓名和健康隐私。</span></div>';
+ if(last)html+='<h2 class="space">我的成长记录</h2><div class="gap list">'+hist.map((h,n)=>'<details class="flat" '+(!n?'open':'')+'><summary>第 '+(hist.length-n)+' 版 · '+esc(h.date)+' · '+STAGES[h.stage]+'</summary>'+h.fields.map((v,j)=>'<p><b>'+frameLabels[j]+'</b></p><div class="notetext">'+esc(v||'还没想好')+'</div>').join('')+'</details>').join('')+'</div>';return html
+}
+function snapshot(){
+ let fields=Array.from({length:5},(_,i)=>($('f'+i).value||'').trim());
+ if(!fields.some(Boolean)){toast('先写下一条自己的判断。');$('f0').focus();return}
+ let l=D.history.at(-1);if(l&&l.stage===frameStep&&JSON.stringify(fields)===JSON.stringify(l.fields)){toast('这一版已经保存了');return}
+ D.history.push({stage:frameStep,fields,date:day()});save();render();toast('已保存第 '+D.history.length+' 版，可以继续修改');celebrate(10)
+}
+function outframe(){
+ let hist=D.history.map((h,i)=>'## 第 '+(i+1)+' 版 · '+STAGES[h.stage]+' · '+h.date+'\n'+frameLabels.map((l,j)=>'\n### '+l+'\n'+(h.fields[j]||'待补充')).join('\n')).join('\n\n');
+ let drafts=Object.keys(D.drafts).map(i=>'## '+STAGES[i]+'草稿\n'+frameLabels.map((l,j)=>'\n### '+l+'\n'+(D.drafts[i][j]||'待补充')).join('\n')).join('\n\n');
+ download('# 我的教练框架\n\n'+hist+'\n\n'+drafts+'\n\n# 研究笔记\n\n'+D.notes.map(n=>'## '+n.date+' · '+n.title+'\n'+n.url+'\n\n'+n.text).join('\n\n'),'教练框架-'+day()+'.md','text/markdown')
+}
+const articles=[['s3','一节课的组数有上限吗？'],['s5','数字更大，就算研究赢了吗？'],['s1','健康成年人要练到力竭吗？'],['b1','上勾拳的力量从哪来？'],['b3','短期热身能说明长期效果吗？'],['n5','减脂要追求最快吗？'],['n3','蛋白质排名，看的是哪种效果？'],['n4','低能量与运动表现'],['a5','半程和全程可以直接比较吗？'],['a3','长肌位的优势有多大？'],['a1','比较两种腿弯举'],['y2','青少年的进步，只看肌肉量吗？'],['y1','孩子什么时候能开始练力量？']];
+const topicTabs=()=>'<div class="tabs">'+topics.map((n,i)=>btn('feed:'+i,n,feed===i?'on':'')).join('')+'</div>';
+const absurl=id=>'https://pubmed.ncbi.nlm.nih.gov/'+id+'/';
+const official=t=>'https://pubmed.ncbi.nlm.nih.gov/?term='+encodeURIComponent(FEEDS[t][2])+'&sort=date';
+const pid=id=>'paper'+id;
+function research(){
+ let h=heading('前沿研究','每周挑一篇。看它研究了谁、量了什么，再决定自己的课堂要不要改。')+'<div class="tabs">'+[['guide','中文精读'],['live','最新论文'],['saved','我的笔记']].map(([v,n])=>btn('mode:'+v,n,mode===v?'on':'')).join('')+'</div>';
+ if(mode==='saved')return h+'<div class="row wrap"><h2>读过 '+D.reads.length+' 篇 · 笔记 '+D.notes.length+' 条</h2>'+btn('frame:2','用笔记更新框架','plain')+'</div><div class="gap list">'+(D.notes.length?D.notes.map(n=>'<div class="flat"><p class="meta">'+esc(n.date)+'</p><h3>'+link(n.url,n.title)+'</h3><p class="notetext">'+esc(n.text)+'</p>'+btn('write:'+n.id,'修改笔记','plain gap')+'</div>').join(''):'<div class="flat">读到值得记的文章，点「写笔记」，这里就会留下你的判断。</div>')+'</div>';
+ h+=topicTabs();if(mode==='guide')return h+'<div class="list">'+articles.filter(([id])=>Q[id].t===feed).map(([id,title])=>{let q=Q[id];return '<article class="card"><div class="row"><span class="chip">'+SOURCES[q.src][1]+' · '+SOURCES[q.src][2]+'</span><span class="meta">'+(D.reads.includes(String(q.src))?'已读':'')+'</span></div><h2 class="gap">'+title+'</h2><p>'+q.ex+'</p><p class="ribbon">'+q.act+'</p><p>'+source(q)+'</p><div class="actions">'+btn('write:'+q.src,icon('pen',17)+'写笔记','btn white')+readButton(q.src)+btn('single:'+id,'练一道题','plain')+'</div></article>'}).join('')+'</div>';
+ let cache=D.cache[feed],a=cache?.list||SNAPSHOT[feed];
+ return h+'<div class="card"><div class="row wrap"><h3>Europe PMC · '+topics[feed]+'</h3>'+btn('refresh',icon('refresh',17)+(loading[feed]?'检索中…':'刷新'),'plain')+'</div><p class="muted small">打开本页时按专项查新，每天首次自动刷新。新收录的论文只显示题录，尚未逐篇评读。</p><p class="small">'+(loading[feed]?'正在检索最新论文。':failed[feed]?'暂时连不上文献库。可以稍后重试或直接查 PubMed。':'')+(cache?' 最近成功检索于 '+esc(cache.at)+'。':' 当前为 2026 年 12 月 30 日保存的题录。')+'</p><p class="small">'+link(official(feed),'在 PubMed 按日期查看')+'</p><details class="gap"><summary>怎么读英文摘要？</summary><p>先用浏览器翻译。找 Methods（研究方法），确认人群、比较组和时长。再读 Results（结果），分清组间差异和组内变化。最后看限制，别只读标题。</p></details></div><div class="list gap">'+a.map(p=>'<div class="flat"><div class="meta">'+esc(p.date)+' · '+esc(p.journal)+' · '+esc(p.type)+'</div><h3 class="gap">'+link(absurl(p.id),p.title)+'</h3><div class="actions">'+btn('write:'+p.id,'写笔记','plain')+readButton(p.id)+'</div></div>').join('')+'</div>'
+}
+function readButton(id){return btn('read:'+id,D.reads.includes(String(id))?icon('check',16)+'已读':'标记已读','plain')}
+function checkFresh(){if(!failed[feed]&&!loading[feed]&&D.cache[feed]?.day!==day())fetchPapers(feed)}
+function tidy(s){return String(s||'').replace(/&lt;.*?&gt;|<[^>]+>/gi,'').replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'").slice(0,420)}
+async function fetchPapers(t){
+ if(loading[t])return;loading[t]=true;failed[t]=false;
+ if(page==='scan'&&mode==='live'&&feed===t)render();
+ let ctrl=new AbortController(),timeout=setTimeout(()=>ctrl.abort(),8000);
+ try{
+  let query='SRC:MED AND ('+FEEDS[t][1]+') AND FIRST_PDATE:['+(Number(day().slice(0,4))-1)+'-01-01 TO '+day()+'] sort_date:y';
+  const resp=await fetch('https://www.ebi.ac.uk/europepmc/webservices/rest/search?'+new URLSearchParams({query,format:'json',pageSize:'15',resultType:'lite'}),{signal:ctrl.signal,credentials:'omit',referrerPolicy:'no-referrer'});
+  if(!resp.ok)throw Error('network');let items=(await resp.json()).resultList.result;
+  let list=items.filter(p=>/^\d+$/.test(p.pmid)&&p.title&&!/retract|erratum|correction to/i.test(p.pubType+' '+p.title)).slice(0,10).map(p=>({id:p.pmid,title:tidy(p.title),date:p.firstPublicationDate,journal:tidy(p.journalTitle),type:/meta-analysis/i.test(p.pubType)?'荟萃分析':/systematic review/i.test(p.pubType)?'系统综述':/randomized controlled/i.test(p.pubType)?'随机对照试验':/review/i.test(p.pubType)?'综述':'期刊论文'}));
+  if(!list.length)throw Error('none');D.cache[t]={list,day:day(),at:day()+' '+new Date().toTimeString().slice(0,5)};save()
+ }catch{failed[t]=true}
+ finally{clearTimeout(timeout);loading[t]=false;if(page==='scan'&&mode==='live'&&feed===t)render()}
+}
+let workingPaper;
+function writePaper(id){
+ let saved=D.notes.find(n=>n.id===id),p=(D.cache[feed]?.list||SNAPSHOT[feed]).find(a=>a.id===id),title=saved?.title||p?.title||SOURCES[id]?.[3];if(!title)return;
+ workingPaper={id,title,url:absurl(id)};
+ pop('研究笔记','<h3>'+link(workingPaper.url,title)+'</h3><p class="gap muted">谁和谁比？多久？结果是什么？哪些人不能直接照搬？我会改哪一步，何时再看？</p><textarea maxlength="4000" id="papertext" rows="7" aria-label="研究笔记" placeholder="用自己的话，记下一条判断和一条疑问。">'+esc(saved?.text||D.papers[id]||'')+'</textarea><div class="actions">'+btn('storepaper','保存笔记')+btn('close','先留草稿','plain')+'</div>')
+}
+function savePaper(){let text=$('papertext').value.trim(),id=workingPaper.id;if(!text){$('papertext').placeholder='先记一句自己的判断。';$('papertext').focus();return}D.notes=D.notes.filter(n=>n.id!==id);D.notes.unshift({...workingPaper,date:day(),text});delete D.papers[id];if(!D.reads.includes(id))D.reads.push(id);save();$('modal').close();render();toast('已保存到研究笔记')}
+
+
+function prefs(){
+ pop('学习存档','<div class="flat"><h3>'+D.xp+' XP　·　累计学习 '+D.days.length+' 天</h3><p>答对 '+score(ids)+' / 45 题　·　写下 '+D.history.length+' 版框架</p><div class="track"><i style="width:'+score(ids)*100/45+'%"></i></div></div><p class="gap">每次学一关，先学基础，再带课、读研究。必记卡和错题在答对后隔 1、3、7、14、30 天复习，之后每 30 天再练。答错会在本轮末尾重练一次，明天再复习。</p><p class="gap">课程页面公开，进度和笔记只存在当前浏览器，不会自动同步。更换浏览器、清理数据或移动本地文件前，请先导出存档。</p><div class="actions">'+btn('export','导出存档')+btn('import','导入存档','btn white')+'</div><p class="small muted gap">用于个人学习和复盘。遇到伤病或特殊营养需求，请由合适的专业人员评估。练习分数不代表执教资质。</p>')
+}
+function download(value,name,type){let b=new Blob([value],{type:type+';charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},3000)}
+function valid(old){
+ const isid=id=>typeof id==='string'&&ids.includes(id),str=s=>typeof s==='string',date=s=>str(s)&&/^\d{4}-\d{2}-\d{2}$/.test(s),num=n=>Number.isSafeInteger(n)&&n>=0,paper=s=>str(s)&&/^\d{4,12}$/.test(s),arr=a=>Array.isArray(a);
+ if(old?.v!==1||!num(old.xp)||!arr(old.days)||!old.days.every(date)||!arr(old.stars)||!old.stars.every(isid)||!arr(old.reads)||!old.reads.every(paper)||!arr(old.history)||!arr(old.notes)||!old.drafts||!old.r)throw Error();
+ if(!Object.entries(old.r).every(([i,r])=>isid(i)&&num(r.uses)&&num(r.errs)&&num(r.step)&&r.step<5&&(!r.due||date(r.due)))||!Object.entries(old.drafts).every(([s,f])=>['0','1','2'].includes(s)&&arr(f)&&f.length<=5&&f.every(j=>str(j)||j===null)))throw Error();
+ if(!old.history.every(h=>[0,1,2].includes(h.stage)&&date(h.date)&&arr(h.fields)&&h.fields.length===5&&h.fields.every(str))||!old.notes.every(n=>paper(n.id)&&str(n.title)&&str(n.text)&&date(n.date)))throw Error();
+ let z=empty();for(let k of ['xp','days','r','stars','history','drafts','reads'])z[k]=old[k];z.notes=old.notes.map(n=>({...n,url:absurl(n.id)}));if(old.papers&&Object.entries(old.papers).every(([id,s])=>paper(id)&&str(s)))z.papers=old.papers;
+ let s=old.session;
+ if(s&&arr(s.list)&&s.list.length>0&&s.list.length<=6&&s.list.every(isid)&&num(s.k)&&s.k<15&&num(s.len)&&s.len<=3&&num(s.index)&&s.index<=s.list.length&&arr(s.opts)&&[0,1,2].every(v=>s.opts.includes(v))&&s.opts.length===3&&arr(s.retried)&&s.retried.every(isid)&&num(s.points)&&num(s.correct)&&(!s.answer||num(s.answer.gain)&&num(s.answer.form)&&Q[s.list[s.index]]?.forms[s.answer.form])){z.session=s;z.lastDay=date(old.lastDay)?old.lastDay:''}
+ return z
+}
+let incoming;
+$('upload').onchange=async e=>{let file=e.target.files[0];if(!file)return;try{
+ if(file.size>8e6)throw Error();incoming=valid(JSON.parse(await file.text()));
+ pop('确认恢复存档','<p>备份有 '+incoming.xp+' XP 和 '+incoming.history.length+' 版框架。恢复后会替换当前浏览器里的记录。</p><div class="actions">'+btn('restore','确认恢复')+btn('close','取消','btn white')+'</div>')
+ }catch{pop('没能读入','请使用从教练自习室导出的 JSON 存档。原来的记录仍在。')}finally{e.target.value=''}};
+function review(){if(due().length){start(due().slice(0,3),'review');setpage('home')}else{tab='due';setpage('book')}}
+function openCourse(k){let c=chapters[k],s=D.session;if(s&&s.kind==='course'&&s.k===k&&s.index<s.list.length){setpage('home');return}let list=passed(k)?c.ids:c.ids.filter(id=>!D.r[id]?.ok);start(list,'course',k);setpage('home')}
+document.addEventListener('input',e=>{let i=e.target.dataset.field;if(i!==undefined){(D.drafts[frameStep]??=[])[+i]=e.target.value;save()}if(e.target.id==='papertext'&&workingPaper){D.papers[workingPaper.id]=e.target.value;save()}});
+document.addEventListener('click',ev=>{
+ let b=ev.target.closest('[data-a]');if(!b)return;
+ let [a,v]=b.dataset.a.split(':'),n=Number(v),m=$('modal');
+ if(m.open&&['close','chapter','restore'].includes(a))m.close();
+ switch(a){
+ case 'home':init();setpage('home');break;
+ case 'map':level=next()<0?2:chapters[next()].stage;setpage('map');break;
+ case 'book':tab=due().length?'due':'base';setpage('book');break;
+ case 'scan':setpage('scan');break;
+ case 'settings':prefs();break;
+ case 'answer':answer(n);break;
+ case 'advance':advance();break;
+ case 'hint':reviewHint=true;render();break;
+ case 'resume':continueCourse();setpage('home');break;
+ case 'stage':level=n;render();break;
+ case 'chapter':openCourse(n);break;
+ case 'subject':subject(n);break;
+ case 'single':start([v],'single');setpage('home');break;
+ case 'due':review();break;
+ case 'tab':tab=v;render();break;
+ case 'pin':{let on=D.stars.includes(v);D.stars=on?D.stars.filter(i=>i!==v):D.stars.concat(v);save();if(page==='book'&&tab==='stars')render();else b.outerHTML=pin(v);toast(on?'已移出收藏':'已收藏到复习本');break}
+ case 'frame':frameStep=n;setpage('frame');break;
+ case 'snapshot':snapshot();break;
+ case 'outframe':outframe();break;
+ case 'feed':feed=n;render();break;
+ case 'mode':mode=v;render();break;
+ case 'write':writePaper(v);break;
+ case 'storepaper':savePaper();break;
+ case 'read':D.reads=D.reads.includes(v)?D.reads.filter(id=>id!==v):D.reads.concat(v);save();render();break;
+ case 'refresh':fetchPapers(feed);break;
+ case 'export':download(JSON.stringify({...D,cache:{}},null,2),'教练自习室-'+day()+'.json','application/json');break;
+ case 'import':$('upload').click();break;
+ case 'restore':if(incoming){D=incoming;incoming=null;save();init();setpage('home');toast('存档已恢复')}break;
+ }
+});
+let stamp=day();
+document.addEventListener('visibilitychange',()=>{if(!document.hidden&&day()!==stamp){stamp=day();if(page==='home'){init();render()}if(page==='book'||page==='scan')render()}});
+
+
+})();</script></body></html>
