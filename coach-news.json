@@ -1,0 +1,132 @@
+{
+ "items": [
+  {
+   "id": "43217336",
+   "title": "Resistance Training in Older Adults: A Narrative Review and Practical Recommendations for Overcoming Barriers.",
+   "date": "2026-12-19",
+   "journal": "J Aging Res",
+   "zh": "老年人的抗阻训练，哪些障碍可以克服？",
+   "finding": "这篇叙述性综述认为，老年人练力量对肌力、肌肉量和日常身体功能的益处较为一致。坚持困难也可能与交通、环境或信心有关。",
+   "limit": "对认知和心理状态的效果，研究结果没那么一致。",
+   "topic": 0,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43225244",
+   "title": "Effects of creatine supplementation combined with resistance training on physical function in middle-aged and older adults: a systematic review and meta-analysis.",
+   "date": "2026-12-07",
+   "journal": "Front Nutr",
+   "zh": "配合力量训练补充肌酸，中老年人日常活动能力会更好吗？",
+   "finding": "这项汇总比较了力量训练配合肌酸或安慰剂。加肌酸的一组在从椅子上站起的测试中可能有额外收益。",
+   "limit": "纳入研究有限，一个起坐指标不能代表所有生活能力。",
+   "topic": 0,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43236155",
+   "title": "Dietary intake, metabolic responses, and recovery during weight making in boxing: a systematic review.",
+   "date": "2026-12-09",
+   "journal": "Front Nutr",
+   "zh": "拳击运动员为称重调整体重时，饮食和恢复发生了什么？",
+   "finding": "这篇综述发现，备赛拳手记录的摄入量大幅减少，不同研究观察到的生理变化并不相同。",
+   "limit": "称重后能否完全恢复、哪种进食策略有效，证据都不足。",
+   "topic": 1,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43118392",
+   "title": "Rapid weight loss in boxing studies: a systematic review and multilevel meta-analysis of magnitude and evidence certainty.",
+   "date": "2026-12-01",
+   "journal": "J Int Soc Sports Nutr",
+   "zh": "拳击研究中的快速减重幅度可信吗？",
+   "finding": "研究合并了多种样本和实验条件。排除研究者指定的实验室方案后，只剩三项贴近真实备赛的研究。",
+   "limit": "证据确定性很低，平均变化不能当成个人安全目标。",
+   "topic": 1,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43251711",
+   "title": "Effects of whey protein compared with other protein sources on body composition in physically active adults: a systematic review and meta-analysis.",
+   "date": "2026-12-28",
+   "journal": "J Int Soc Sports Nutr",
+   "zh": "乳清蛋白比其他蛋白质更能改变体成分吗？",
+   "finding": "研究者汇总了 18 项研究。在有运动习惯的成年人中，乳清与其他蛋白质相比，体重、脂肪量和去脂体重等指标均未见明确差异。",
+   "limit": "比较的是不同蛋白来源，无法回答要不要摄入蛋白质。",
+   "topic": 2,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43154200",
+   "title": "Relationship Between 24-Hour Movement Behaviours and Energy Availability in Free-Living Athletes.",
+   "date": "2026-12-18",
+   "journal": "Int J Sports Med",
+   "zh": "能从运动员一天怎么活动，推断能量可用性吗？",
+   "finding": "研究者在日常环境观察运动员。全天不同活动所占时间与估算出的能量可用性之间，能测到的关联有限。",
+   "limit": "看步数或久坐时间不足以诊断能量不足。",
+   "topic": 2,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "42841600",
+   "title": "Acute Molecular and Chronic Vastus Lateralis Adaptations to Lengthened Partial versus Full Range of Motion Resistance Training in Trained Men.",
+   "date": "2026-10-07",
+   "journal": "Med Sci Sports Exerc",
+   "zh": "肌肉拉长时练半程和练全程，大腿外侧肌肉的反应有何不同？",
+   "finding": "有训练经验的男性用两条腿分别练两种幅度。经过 8 周，两侧股外侧肌的变化相近，急性反应的差异也有限。",
+   "limit": "这是探索性研究，不能推到每块肌肉或所有半程动作。",
+   "topic": 3,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "42589887",
+   "title": "Effects of Low-Volume Static Stretching and Full Range-of-Motion Resistance Training on Flexibility in Physically Active Young Adults: A Randomized Controlled Trial.",
+   "date": "2026-07-23",
+   "journal": "J Clin Med",
+   "zh": "全幅度力量训练也能帮助改善柔韧性吗？",
+   "finding": "48 名活跃青年参与分析。连续 6 周、每周一次的低量静态拉伸和全幅度抗阻训练，相比对照均改善了身体后侧的柔韧性。",
+   "limit": "只测了特定人群和指标，不能推出所有拉伸都可取消。",
+   "topic": 3,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43251504",
+   "title": "Individualized strength training based on the force-velocity profile for improving jump performance in adolescent basketball players.",
+   "date": "2026-12-28",
+   "journal": "J Sports Sci",
+   "zh": "按力量与速度特征定制训练，青少年篮球运动员跳得更高吗？",
+   "finding": "35 名青少年篮球运动员参加比较。个性化方案在落下后立即起跳的高度上表现更好，其他测试没有显示出同样明确的优势。",
+   "limit": "一个跳跃测试的进步不能代替对冲刺和其他跳跃表现的评估。",
+   "topic": 4,
+   "added": "2026-12-30",
+   "machine": false
+  },
+  {
+   "id": "43240556",
+   "title": "Effects of Integrative Neuromuscular Training on Inhibitory Control and Agility Performance in Adolescent Soccer Players.",
+   "date": "2026-12-24",
+   "journal": "J Strength Cond Res",
+   "zh": "综合神经肌肉训练对青少年足球运动员的注意控制和敏捷性有何影响？",
+   "finding": "这项 12 周研究在需要压住习惯性反应的认知任务中观察到额外改善。专项反应敏捷测试没有显示同样明确的组间变化。",
+   "limit": "认知测试和场上敏捷是两件事，要分别复测。",
+   "topic": 4,
+   "added": "2026-12-30",
+   "machine": false
+  }
+ ],
+ "checked": "2026-12-30",
+ "topics": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}
